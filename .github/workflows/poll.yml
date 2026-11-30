@@ -37,6 +37,17 @@ jobs:
       - name: Re-validate after poll
         run: python3 scripts/validate_data.py
 
+      - name: Poll arXiv for new paper candidates (report-only)
+        continue-on-error: true
+        run: |
+          {
+            echo "## Weekly arXiv Candidate Report (Review Required)"
+            echo ""
+            echo '```text'
+            python3 scripts/poll_arxiv.py --per-query 10 --limit 25
+            echo '```'
+          } | tee -a "$GITHUB_STEP_SUMMARY"
+
       - name: Commit updated metrics and snapshots
         run: |
           if [ -n "$(git status --porcelain data/ docs/charts/)" ]; then

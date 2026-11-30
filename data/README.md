@@ -13,6 +13,7 @@ This directory holds structured JSON data, JSON Schemas, CSV exports, dated GitH
 | `schema/papers.schema.json` | JSON Schema (Draft 2020-12) for `papers.json`. |
 | `snapshots/YYYY-MM-DD.json` | Dated GitHub metrics snapshots (`id -> {repo, stars, forks, open_issues, pushed_at, archived}`) written by `scripts/poll_github.py` for tracking growth over time. |
 | `discovery-queries.json` | Curated GitHub repository search queries used by `scripts/discover.py` to surface new candidate projects. |
+| `arxiv-queries.json` | Productive arXiv API polling queries (27 queries, date-stripped `poll_query` strings) used by `scripts/poll_arxiv.py` to surface uncataloged arXiv papers for review. |
 
 ## `catalog.json` Fields
 
@@ -73,5 +74,6 @@ python3 scripts/validate_data.py   # Enforce schemas, tag vocab, cross-refs, and
 python3 scripts/poll_github.py     # Refresh live GitHub metrics & write data/snapshots/YYYY-MM-DD.json
 python3 scripts/export.py          # Generate data/catalog.csv and data/papers.csv
 python3 scripts/discover.py        # Search GitHub for candidate repos not yet in catalog.json
+python3 scripts/poll_arxiv.py      # Poll arXiv API for uncataloged candidate papers (report-only)
 python3 scripts/charts.py          # Render SVG summary charts under docs/charts/
 ```

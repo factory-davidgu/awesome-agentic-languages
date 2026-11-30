@@ -1,0 +1,234 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-11-30",
+  "api_endpoint": "https://export.arxiv.org/api/query",
+  "rate_limit_seconds": 3.1,
+  "target_categories": [
+    "cs.PL",
+    "cs.SE",
+    "cs.AI",
+    "cs.CL",
+    "cs.CR",
+    "cs.LO",
+    "cs.LG"
+  ],
+  "note": "Productive arXiv API polling queries derived from the November 2026 sweep. scripts/poll_arxiv.py uses poll_query (date-window stripped) to surface new candidate papers for human review without auto-adding them.",
+  "queries": [
+    {
+      "id": "pl-for-agents-llms",
+      "name": "Programming Languages for LLMs & Agents",
+      "theme_hint": "Theme 1",
+      "sortBy": "submittedDate",
+      "max_results": 35,
+      "poll_query": "(ti:\"programming language\" OR abs:\"programming language for\") AND (all:\"LLM\" OR all:\"large language model\" OR all:\"AI agents\" OR all:\"coding agents\") AND (cat:cs.PL OR cat:cs.SE OR cat:cs.AI)"
+    },
+    {
+      "id": "agent-oriented-agentic-pl",
+      "name": "Agent-Oriented & Agent-Native Programming Languages",
+      "theme_hint": "Theme 1",
+      "sortBy": "submittedDate",
+      "max_results": 30,
+      "poll_query": "(all:\"agent-oriented programming\" OR all:\"agentic programming\" OR all:\"agent-native\") AND (all:\"LLM\" OR all:\"large language model\") AND (cat:cs.PL OR cat:cs.SE OR cat:cs.AI)"
+    },
+    {
+      "id": "prompt-programming-dsl",
+      "name": "Prompt Programming Languages & Prompting DSLs",
+      "theme_hint": "Theme 1",
+      "sortBy": "submittedDate",
+      "max_results": 35,
+      "poll_query": "(ti:\"prompt programming\" OR ti:\"prompting language\" OR ti:\"query language\" OR abs:\"prompt programming language\" OR ti:\"domain-specific language\") AND (all:\"LLM\" OR all:\"large language model\") AND (cat:cs.PL OR cat:cs.SE OR cat:cs.CL OR cat:cs.AI)"
+    },
+    {
+      "id": "meaning-semantic-types-llm",
+      "name": "Meaning Types, Semantic Types & Typed LLM Programming",
+      "theme_hint": "Theme 1",
+      "sortBy": "submittedDate",
+      "max_results": 35,
+      "poll_query": "(all:\"meaning-typed\" OR all:\"semantic types\" OR all:\"type system\" OR all:\"typed\") AND (all:\"LLM\" OR all:\"language model\") AND cat:cs.PL"
+    },
+    {
+      "id": "neurosymbolic-programming-llm",
+      "name": "Neurosymbolic Programming Languages & Synthesis with LLMs",
+      "theme_hint": "Theme 1",
+      "sortBy": "submittedDate",
+      "max_results": 35,
+      "poll_query": "(ti:\"neurosymbolic\" OR ti:\"neuro-symbolic\") AND (all:\"programming\" OR all:\"synthesis\" OR all:\"language\" OR all:\"agent\") AND (all:\"LLM\" OR all:\"large language model\") AND (cat:cs.PL OR cat:cs.AI OR cat:cs.SE OR cat:cs.LO)"
+    },
+    {
+      "id": "code-as-action-codeact",
+      "name": "Code-as-Action & Executable Code Actions for LLM Agents",
+      "theme_hint": "Theme 1",
+      "sortBy": "submittedDate",
+      "max_results": 30,
+      "poll_query": "(ti:\"CodeAct\" OR all:\"executable code actions\" OR all:\"code as action\" OR all:\"code-based agent\") AND (all:\"LLM\" OR all:\"large language model\") AND (cat:cs.AI OR cat:cs.CL OR cat:cs.SE OR cat:cs.LG)"
+    },
+    {
+      "id": "token-efficiency-pl-syntax",
+      "name": "Token Efficiency, Code Tokenization & Syntax Design for LLMs",
+      "theme_hint": "Theme 2",
+      "sortBy": "submittedDate",
+      "max_results": 35,
+      "poll_query": "(all:\"token efficiency\" OR all:\"token-efficient\" OR all:\"tokenization\" OR all:\"AI-oriented grammar\") AND (all:\"programming language\" OR all:\"source code\") AND (all:\"LLM\" OR all:\"large language model\" OR all:\"coding agent\") AND (cat:cs.SE OR cat:cs.PL OR cat:cs.CL)"
+    },
+    {
+      "id": "empirical-pl-comparison-llm",
+      "name": "Empirical Studies Across Programming Languages for LLMs & Agents",
+      "theme_hint": "Theme 2",
+      "sortBy": "submittedDate",
+      "max_results": 35,
+      "poll_query": "(ti:\"programming language\" OR ti:\"programming languages\" OR abs:\"across programming languages\") AND (all:\"coding agent\" OR all:\"code generation\" OR all:\"LLM\") AND (cat:cs.SE OR cat:cs.PL)"
+    },
+    {
+      "id": "compiler-diagnostics-llm",
+      "name": "Compiler Diagnostics, Error Messages & Remarks for LLMs/Agents",
+      "theme_hint": "Theme 2",
+      "sortBy": "submittedDate",
+      "max_results": 30,
+      "poll_query": "(all:\"compiler error\" OR all:\"type error\" OR all:\"compiler diagnostics\" OR all:\"compiler remarks\") AND (all:\"LLM\" OR all:\"coding agent\" OR all:\"large language model\") AND (cat:cs.PL OR cat:cs.SE)"
+    },
+    {
+      "id": "ast-structured-code-editing",
+      "name": "AST & Structural Code Editing for Coding Agents",
+      "theme_hint": "Theme 2",
+      "sortBy": "submittedDate",
+      "max_results": 30,
+      "poll_query": "(all:\"AST\" OR all:\"abstract syntax tree\" OR all:\"structural editing\" OR all:\"structured action\") AND (all:\"coding agent\" OR all:\"code agent\" OR all:\"code editing\") AND (all:\"LLM\" OR all:\"large language model\") AND (cat:cs.SE OR cat:cs.PL OR cat:cs.CL)"
+    },
+    {
+      "id": "constrained-grammar-decoding-code",
+      "name": "Grammar-Constrained & Structured Decoding for Code",
+      "theme_hint": "Theme 3",
+      "sortBy": "submittedDate",
+      "max_results": 40,
+      "poll_query": "(all:\"constrained decoding\" OR all:\"grammar-constrained\" OR all:\"structured generation\") AND (all:\"code generation\" OR all:\"programming language\" OR all:\"context-free grammar\") AND (cat:cs.PL OR cat:cs.CL OR cat:cs.LG OR cat:cs.AI)"
+    },
+    {
+      "id": "type-directed-semantic-decoding",
+      "name": "Type-Constrained, Type-Directed & Semantic Decoding/Synthesis",
+      "theme_hint": "Theme 3",
+      "sortBy": "submittedDate",
+      "max_results": 35,
+      "poll_query": "(all:\"type-constrained\" OR all:\"type-directed\" OR all:\"type-guided\" OR all:\"projectional decoding\") AND (all:\"LLM\" OR all:\"language model\") AND (cat:cs.PL OR cat:cs.SE OR cat:cs.CL OR cat:cs.AI)"
+    },
+    {
+      "id": "vericoding-dafny-verus",
+      "name": "Vericoding & LLM Formal Verification with Dafny or Verus",
+      "theme_hint": "Theme 3",
+      "sortBy": "submittedDate",
+      "max_results": 40,
+      "poll_query": "(all:\"vericoding\" OR all:\"Dafny\" OR all:\"Verus\") AND (all:\"LLM\" OR all:\"large language model\" OR all:\"agent\") AND (cat:cs.PL OR cat:cs.SE OR cat:cs.LO OR cat:cs.AI)"
+    },
+    {
+      "id": "llm-lean-coq-rocq-verification",
+      "name": "LLM/Agent Program Verification in Lean, Coq/Rocq, F*, or Isabelle",
+      "theme_hint": "Theme 3",
+      "sortBy": "submittedDate",
+      "max_results": 40,
+      "poll_query": "(all:\"Lean\" OR all:\"Coq\" OR all:\"Rocq\" OR all:\"Isabelle\") AND (all:\"program verification\" OR all:\"verified code\" OR all:\"formally verified\") AND (all:\"LLM\" OR all:\"agent\") AND (cat:cs.PL OR cat:cs.SE OR cat:cs.LO OR cat:cs.AI)"
+    },
+    {
+      "id": "spec-gen-intent-formalization",
+      "name": "Specification Generation, Refinement Types & Intent Formalization",
+      "theme_hint": "Theme 3",
+      "sortBy": "submittedDate",
+      "max_results": 35,
+      "poll_query": "(all:\"formal specification\" OR all:\"specification generation\" OR all:\"intent formalization\" OR all:\"refinement types\" OR all:\"proof-carrying\") AND (all:\"LLM\" OR all:\"coding agent\" OR all:\"large language model\") AND (cat:cs.PL OR cat:cs.SE OR cat:cs.LO)"
+    },
+    {
+      "id": "ifc-taint-capabilities-agents",
+      "name": "Capabilities, Effects & Information-Flow Control for LLM Agents",
+      "theme_hint": "Theme 4",
+      "sortBy": "submittedDate",
+      "max_results": 35,
+      "poll_query": "(all:\"information-flow control\" OR all:\"information flow control\" OR all:\"taint tracking\" OR all:\"capability-based\" OR all:\"capture checking\") AND (all:\"LLM agent\" OR all:\"AI agent\" OR all:\"agentic\") AND (cat:cs.CR OR cat:cs.PL OR cat:cs.AI OR cat:cs.SE)"
+    },
+    {
+      "id": "prompt-injection-program-analysis",
+      "name": "Prompt-Injection Defenses via Program Analysis & Privilege Control",
+      "theme_hint": "Theme 4",
+      "sortBy": "submittedDate",
+      "max_results": 40,
+      "poll_query": "(all:\"prompt injection\") AND (all:\"privilege\" OR all:\"isolation\" OR all:\"static analysis\" OR all:\"program analysis\" OR all:\"reference monitor\" OR all:\"dual LLM\") AND (cat:cs.CR OR cat:cs.PL OR cat:cs.AI OR cat:cs.SE)"
+    },
+    {
+      "id": "sandboxed-execution-agents",
+      "name": "Sandboxed Code Execution & OS/Wasm Confinement for Agents",
+      "theme_hint": "Theme 4",
+      "sortBy": "submittedDate",
+      "max_results": 35,
+      "poll_query": "(all:\"sandbox\" OR all:\"sandboxing\" OR all:\"confinement\" OR all:\"WebAssembly\") AND (all:\"AI agent\" OR all:\"LLM agent\" OR all:\"agentic\" OR all:\"coding agent\") AND (cat:cs.CR OR cat:cs.SE OR cat:cs.PL OR cat:cs.AI)"
+    },
+    {
+      "id": "aop-bdi-llm-bridge",
+      "name": "Classical AOP / BDI Meets LLM Agents",
+      "theme_hint": "Theme 5",
+      "sortBy": "submittedDate",
+      "max_results": 35,
+      "poll_query": "(all:\"BDI\" OR all:\"Belief-Desire-Intention\" OR all:\"AgentSpeak\" OR all:\"agent-oriented\") AND (all:\"LLM\" OR all:\"large language model\") AND (cat:cs.AI OR cat:cs.SE OR cat:cs.PL)"
+    },
+    {
+      "id": "pl-age-of-ai-vision",
+      "name": "Surveys & Vision Papers on PLs, Compilers & Agentic Programming",
+      "theme_hint": "Theme 5",
+      "sortBy": "submittedDate",
+      "max_results": 30,
+      "poll_query": "(ti:\"programming languages\" OR ti:\"compiler\" OR ti:\"agentic software\" OR ti:\"agentic programming\") AND (all:\"survey\" OR all:\"vision\" OR all:\"position\" OR all:\"paradigm\") AND (all:\"LLM\" OR all:\"agentic\" OR all:\"AI agent\") AND (cat:cs.PL OR cat:cs.SE OR cat:cs.AI)"
+    },
+    {
+      "id": "cs-pl-llm-direct-sweep",
+      "name": "Direct cs.PL Sweep for LLM & Coding-Agent Papers",
+      "theme_hint": "All",
+      "sortBy": "submittedDate",
+      "max_results": 50,
+      "poll_query": "cat:cs.PL AND (ti:\"LLM\" OR ti:\"Language Model\" OR ti:\"Agent\" OR ti:\"Agentic\" OR abs:\"coding agent\" OR abs:\"LLM agent\")"
+    },
+    {
+      "id": "rel-pl-for-agents-llms",
+      "name": "Programming Languages for LLMs & Agents (Relevance)",
+      "theme_hint": "Theme 1",
+      "sortBy": "relevance",
+      "max_results": 30,
+      "poll_query": "(ti:\"programming language\" OR ti:\"query language\" OR ti:\"prompt programming\") AND (all:\"LLM\" OR all:\"large language model\" OR all:\"AI agents\") AND (cat:cs.PL OR cat:cs.SE OR cat:cs.AI OR cat:cs.CL)"
+    },
+    {
+      "id": "rel-code-as-action-agents",
+      "name": "Code-as-Action, Sandboxed Execution & Agent Programming (Relevance)",
+      "theme_hint": "Theme 1",
+      "sortBy": "relevance",
+      "max_results": 30,
+      "poll_query": "(ti:\"CodeAct\" OR ti:\"Executable Code Actions\" OR ti:\"Sandbox\" OR abs:\"code as action\") AND (all:\"LLM agent\" OR all:\"LLM agents\") AND (cat:cs.AI OR cat:cs.CL OR cat:cs.SE OR cat:cs.CR OR cat:cs.LG)"
+    },
+    {
+      "id": "rel-token-syntax-diagnostics",
+      "name": "Token Efficiency, Syntax & Compiler Diagnostics for LLMs (Relevance)",
+      "theme_hint": "Theme 2",
+      "sortBy": "relevance",
+      "max_results": 30,
+      "poll_query": "(ti:\"token\" OR ti:\"syntax\" OR ti:\"grammar\" OR ti:\"compiler\" OR ti:\"type error\") AND (all:\"code generation\" OR all:\"coding agent\") AND (all:\"LLM\" OR all:\"large language model\") AND (cat:cs.PL OR cat:cs.SE OR cat:cs.CL)"
+    },
+    {
+      "id": "rel-vericoding-formal-verification",
+      "name": "Formal Verification, Dafny/Verus/Lean/F* & Refinement Types for LLMs (Relevance)",
+      "theme_hint": "Theme 3",
+      "sortBy": "relevance",
+      "max_results": 35,
+      "poll_query": "(ti:\"Dafny\" OR ti:\"Verus\" OR ti:\"F*\" OR ti:\"verified code\" OR ti:\"formal verification\" OR ti:\"vericoding\" OR ti:\"specification\") AND (all:\"LLM\" OR all:\"large language model\") AND (cat:cs.PL OR cat:cs.SE OR cat:cs.LO OR cat:cs.AI)"
+    },
+    {
+      "id": "rel-ifc-capabilities-prompt-injection",
+      "name": "IFC, Capabilities, Taint & Program-Analysis Prompt-Injection Defenses (Relevance)",
+      "theme_hint": "Theme 4",
+      "sortBy": "relevance",
+      "max_results": 35,
+      "poll_query": "(ti:\"prompt injection\" OR ti:\"information flow\" OR ti:\"information-flow\" OR ti:\"capability\" OR ti:\"privilege\" OR ti:\"taint\") AND (all:\"LLM agent\" OR all:\"AI agent\") AND (cat:cs.CR OR cat:cs.PL OR cat:cs.AI OR cat:cs.SE)"
+    },
+    {
+      "id": "rel-cs-pl-llm-core",
+      "name": "Core cs.PL Papers on LLMs & Agents (Relevance)",
+      "theme_hint": "All",
+      "sortBy": "relevance",
+      "max_results": 40,
+      "poll_query": "cat:cs.PL AND (ti:\"LLM\" OR ti:\"Language Model\" OR ti:\"Language Models\" OR ti:\"Agent\" OR ti:\"Agentic\")"
+    }
+  ]
+}

@@ -7,7 +7,8 @@ Programming languages were historically co-designed for two audiences: human aut
 > **Start Here**
 > - **[Consolidated Library of Design Ideas](docs/design-ideas.md)** - Synthesis of the core patterns, trade-offs, and open problems across token efficiency, vericoding, capabilities/effects/IFC, Code Mode, semantic types, constrained decoding, and the pretraining cold-start problem.
 > - **[Structured Comparison Matrices](docs/comparison-matrix.md)** - Side-by-side tables comparing languages, DSLs, verification backends, capability models, runtimes, licenses, and maturity across five clusters.
-> - **[Annotated Paper & Essay Bibliography](docs/papers.md)** - All 70 verified academic papers (1993-2026) and 16 influential essays/manifestos with authors, venues, and key takeaways.
+> - **[arXiv Papers Catalog](docs/arxiv.md)** - Dedicated chronological index of all 133 verified arXiv papers (newest first) with submission dates, primary categories, venues, and automated report-only polling (`scripts/poll_arxiv.py`).
+> - **[Annotated Paper & Essay Bibliography](docs/papers.md)** - All 136 verified academic papers (1993-2026, including 133 on arXiv) and 16 influential essays/manifestos with authors, venues, and key takeaways.
 > - **[Taxonomy, Inclusion Criteria & Disambiguation](docs/taxonomy.md)** - Multi-axis classification, inclusion boundaries, name-collision guide (e.g., `Tacit` vs. `TACIT`, `PACT` vs. `Pact`, `Sigil`), and archived/renamed tracking.
 > - **[Machine-Readable Catalog & Polling Scripts](data/README.md)** - Structured `data/catalog.json`, `data/papers.json`, JSON Schemas, CSV exports, dated GitHub metric snapshots, and stdlib Python polling/discovery/chart scripts.
 
@@ -19,6 +20,7 @@ Programming languages were historically co-designed for two audiences: human aut
 - [LLM-Integrated & Semantic-Typed Programming Languages](#llm-integrated--semantic-typed-programming-languages)
 - [Agentic Workflow & Multi-Agent DSLs](#agentic-workflow--multi-agent-dsls)
 - [Constrained Decoding & Grammar-Guided Generation](#constrained-decoding--grammar-guided-generation)
+- [arXiv Papers](#arxiv-papers)
 - [Core Research Papers (Highlights)](#core-research-papers-highlights)
 - [Influential Essays, Manifestos & Meta-Indexes](#influential-essays-manifestos--meta-indexes)
 - [Established Verification Ecosystems & PL Design Inspirations](#established-verification-ecosystems--pl-design-inspirations)
@@ -159,9 +161,35 @@ Token-level grammar, regex, context-free grammar (CFG), probabilistic, and stati
 
 ---
 
+## arXiv Papers
+
+This repository maintains a dedicated chronological catalog of **133 verified arXiv papers** across `cs.PL`, `cs.SE`, `cs.AI`, `cs.CL`, `cs.CR`, `cs.LO`, and `cs.LG` in **[docs/arxiv.md](docs/arxiv.md)** (newest first, with submission dates, primary categories, venues, and takeaways), synchronized with [`data/papers.json`](data/papers.json) and monitored via [`scripts/poll_arxiv.py`](scripts/poll_arxiv.py).
+
+Below are standout arXiv breakthroughs complementing the 20 landmark highlights in the next section:
+
+- [Airlock: Robust Sandboxing and Governance of Rogue Agents](https://arxiv.org/abs/2611.31010) `(2026-11-23, cs.CR)` - Pairs each agent VM with an Arm-CCA hardware-isolated Airlock VM mediating all storage and network I/O with tamper-proof audit logs.
+- [Cache the Knowledge, Not Just the Prompt: Dynamic Datalog as the Action Language for LLM Agents](https://arxiv.org/abs/2611.29709) `(2026-11-22, cs.PL, AICCC 2026)` - Uses a dynamic Datalog REPL as the agent action language, combining prompt caching with incremental rule reuse to cut output tokens by 23-82% over SQL and Python.
+- [Sightline: Calibrated Data-Flow Summaries for LLM-Integrated Applications](https://arxiv.org/abs/2611.26221) `(2026-11-19, cs.PL)` - Static taint and data-flow summaries for LLM-integrated programs calibrated against empirically measured LLM semantic propagation.
+- [Tether: Verified Stateful Policy Engine for System-Level Monitoring of Agents](https://arxiv.org/abs/2611.25599) `(2026-11-19, cs.CR)` - Compiles temporal safety policies into a formally verified stateful monitor intercepting agent syscalls and tool invocations.
+- [CompCert4Lean: Porting a Verified C Compiler to Lean in Six Weeks with Parallel Coding Agents](https://arxiv.org/abs/2611.21084) `(2026-11-16, cs.PL)` - Demonstrates parallel coding agents translating a large formally verified C compiler into Lean 4 under machine-checked proof obligations.
+- [Verified but Vacuous: Three Failure Surfaces of LLM-Driven Verified Code Generation](https://arxiv.org/abs/2611.05590) `(2026-11-03, cs.AI)` - Classifies vacuous specifications, assumed axioms, and mismatched problem semantics that let broken LLM code pass formal verifiers.
+- [AGDecode: Semantic Attribute Grammar Derivatives for Safety-Constrained Decoding of Large Language Models](https://arxiv.org/abs/2610.36105) `(2026-10-26, cs.SE)` - Enforces context-sensitive semantic and safety constraints at decode time via derivatives of attribute grammars.
+- [FlashScript: Compiling Recurring Agent Workflows into Reusable Neuro-Symbolic Programs](https://arxiv.org/abs/2610.33876) `(2026-10-24, cs.HC)` - Distills recurring agent trajectories into deterministic reusable neuro-symbolic programs that cut input tokens by ~70x and eliminate drift.
+- [Agents as Software: A Programming Languages Agenda for Agent Reliability](https://arxiv.org/abs/2609.32198) `(2026-09-26, cs.PL, Onward! at SPLASH 2026)` - Lays out a PL research roadmap treating agents as software artifacts requiring effect systems, contracts, and compositional verification.
+- [Djinnlang: Higher-Level Programming by Unambiguous Specification with an LLM in the Compiler](https://arxiv.org/abs/2609.23954) `(2026-09-21, cs.PL)` - Self-hosting specification language where an LLM inside the compiler synthesizes Dafny implementations plus proofs of correctness and unambiguity.
+- [ETAS: An Effect-Typed Language for Agent Systems](https://arxiv.org/abs/2607.17780) `(2026-07-20, cs.PL)` - Rust-implemented effect-typed agent language with compiler-checked trace specs and static effect summaries cutting input tokens by 67.8%.
+- [Token Budgets: An Empirical Catalog of 63 LLM-Agent Budget-Overrun Incidents, with an Affine-Typed Rust Mitigation as a Case Study](https://arxiv.org/abs/2606.04056) `(2026-06-02, cs.SE)` - Catalogs 63 real-world token-budget runaway failures and demonstrates affine types in Rust for compile-time resource-budget enforcement.
+- [$\lambda_A$: A Typed Lambda Calculus for LLM Agent Composition](https://arxiv.org/abs/2604.11767) `(2026-04-13, cs.PL)` - Coq-mechanized typed lambda calculus with oracle calls and bounded ReAct fixpoints that embeds five agent frameworks and catches structural bugs across 835 GitHub repos.
+- [Statically Contextualizing Large Language Models with Typed Holes](https://arxiv.org/abs/2409.00921) `(2024-09-02, cs.PL, OOPSLA 2024)` - Pairs Hazel's typed-hole live language server with ChatLSP to feed token-efficient, semantically local static type context to coding LLMs.
+- [Executable Code Actions Elicit Better LLM Agents](https://arxiv.org/abs/2402.01030) `(2024-02-01, cs.CL, ICML 2024)` - Introduces CodeAct, unifying agent tool calling into executable Python code actions for up to 20% higher task success over JSON/text formats.
+
+See **[docs/arxiv.md](docs/arxiv.md)** for all **133 verified arXiv papers** grouped by theme (newest first).
+
+---
+
 ## Core Research Papers (Highlights)
 
-Twenty landmark papers illustrating the major technical trajectories. For the complete **70-paper annotated bibliography** (with full authors, venues, and summaries), see **[docs/papers.md](docs/papers.md)**.
+Twenty landmark papers illustrating the major technical trajectories. For the complete **136-paper annotated bibliography** (152 total works including essays), see **[docs/papers.md](docs/papers.md)**; for the chronological **133-paper arXiv catalog**, see **[docs/arxiv.md](docs/arxiv.md)**.
 
 ### Language Designs & Agent Calculi
 - [The LLMbda Calculus: AI Agents, Conversations, and Information Flow](https://arxiv.org/abs/2602.20064) `(2026)` - Call-by-value agent calculus with first-class conversations, dynamic IFC labels, and a machine-checked Lean noninterference proof over an executable harness blocking 1,294/1,296 prompt-injection attacks.

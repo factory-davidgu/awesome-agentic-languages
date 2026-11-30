@@ -31,7 +31,7 @@ Please review [docs/taxonomy.md](docs/taxonomy.md) for the full multi-axis class
 3. **Disambiguate colliding names.** If a project shares a name with another language in this list (e.g., `Tacit` vs. `TACIT`, `PACT` vs. `Pact`), clarify the distinction in both `README.md` and `docs/taxonomy.md`.
 4. **Keep Markdown and structured data in sync (required):**
    - Every new language, DSL, grammar engine, ecosystem, model, or AOP entry **must** be added to both `README.md` and [data/catalog.json](data/catalog.json) (see [data/README.md](data/README.md) for field definitions and the controlled tag vocabulary). `scripts/validate_data.py` enforces 1-to-1 parity.
-   - Every new paper or essay **must** be added to both [docs/papers.md](docs/papers.md) and [data/papers.json](data/papers.json).
+   - Every new paper or essay **must** be added to both [docs/papers.md](docs/papers.md) and [data/papers.json](data/papers.json) (and arXiv papers must also be added to [docs/arxiv.md](docs/arxiv.md) with `arxiv_id`, `submitted`, and `primary_category`).
    - Add new core languages/DSLs/engines to the matching cluster table in [docs/comparison-matrix.md](docs/comparison-matrix.md), and update [docs/design-ideas.md](docs/design-ideas.md) when a new entry shifts a substantive design pattern.
 5. **Style:** Keep prose direct, factual, and free of marketing hype. Avoid em dashes; use hyphens (` - `), commas, colons, or separate sentences.
 

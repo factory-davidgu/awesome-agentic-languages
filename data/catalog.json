@@ -1399,7 +1399,9 @@
       "repo": "stephenmell/quasar-colm2026-artifact",
       "homepage": null,
       "docs": null,
-      "papers": [],
+      "papers": [
+        "quasar-llm-code-actions"
+      ],
       "year": 2025,
       "status": "research",
       "license": "CC-BY-4.0",
@@ -2503,7 +2505,9 @@
       "repo": "uiuc-focal-lab/CRANE",
       "homepage": null,
       "docs": null,
-      "papers": [],
+      "papers": [
+        "crane-constrained-reasoning"
+      ],
       "year": 2025,
       "status": "research",
       "license": "MIT",
@@ -2565,7 +2569,10 @@
       "papers": [
         "verina-benchmark",
         "vericoding-benchmark",
-        "llmbda-calculus"
+        "llmbda-calculus",
+        "compcert4lean-verified-compiler",
+        "lara-agent-native-science",
+        "automating-formal-verification-rl-recursive"
       ],
       "year": 2021,
       "status": "production",
@@ -2599,7 +2606,8 @@
       "papers": [
         "autoverus-rust-proofs",
         "alphaverus-treefinement",
-        "vericoding-benchmark"
+        "vericoding-benchmark",
+        "verus-specgym-autoformalization"
       ],
       "year": 2022,
       "status": "active",
@@ -2633,7 +2641,9 @@
       "papers": [
         "clover-closed-loop-verifiable",
         "dafnybench",
-        "vericoding-benchmark"
+        "vericoding-benchmark",
+        "djinnlang-spec-compiler",
+        "p3-joint-program-proof-planning"
       ],
       "year": 2009,
       "status": "production",
@@ -2665,7 +2675,9 @@
       "repo": "FStarLang/FStar",
       "homepage": "https://fstar-lang.org/",
       "docs": "https://fstar-lang.org/",
-      "papers": [],
+      "papers": [
+        "neural-synthesis-smt-proof-oriented"
+      ],
       "year": 2011,
       "status": "production",
       "license": "Apache-2.0",

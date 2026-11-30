@@ -6,143 +6,266 @@
       "id": "prompting-is-programming-lmql",
       "kind": "paper",
       "title": "Prompting Is Programming: A Query Language for Large Language Models",
-      "authors": ["Luca Beurer-Kellner", "Marc Fischer", "Martin Vechev"],
+      "authors": [
+        "Luca Beurer-Kellner",
+        "Marc Fischer",
+        "Martin Vechev"
+      ],
       "year": 2023,
       "venue": "PLDI 2023",
       "url": "https://arxiv.org/abs/2212.06094",
       "arxiv_id": "2212.06094",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2022-12-12",
+      "primary_category": "cs.CL",
       "theme": "language-designs-calculi",
-      "tags": ["llm-native", "prompt-dsl", "constrained-decoding", "grammar"],
-      "related": ["lmql"],
+      "tags": [
+        "llm-native",
+        "prompt-dsl",
+        "constrained-decoding",
+        "grammar"
+      ],
+      "related": [
+        "lmql"
+      ],
       "takeaway": "Introduces Language Model Programming (LMP) and LMQL, compiling declarative where constraints and control flow into eager token masks cutting API costs by 26-85%."
     },
     {
       "id": "dspy-compiling-declarative-lm-calls",
       "kind": "paper",
       "title": "DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines",
-      "authors": ["Omar Khattab", "Arnav Singhvi", "Paridhi Maheshwari", "Zhiyuan Zhang", "Keshav Santhanam", "Sri Vardhamanan", "Saiful Haq", "Ashutosh Sharma", "Thomas T. Joshi", "Hanna Moazam", "Heather Miller", "Matei Zaharia", "Christopher Potts"],
+      "authors": [
+        "Omar Khattab",
+        "Arnav Singhvi",
+        "Paridhi Maheshwari",
+        "Zhiyuan Zhang",
+        "Keshav Santhanam",
+        "Sri Vardhamanan",
+        "Saiful Haq",
+        "Ashutosh Sharma",
+        "Thomas T. Joshi",
+        "Hanna Moazam",
+        "Heather Miller",
+        "Matei Zaharia",
+        "Christopher Potts"
+      ],
       "year": 2024,
       "venue": "ICLR 2024",
       "url": "https://arxiv.org/abs/2310.03714",
       "arxiv_id": "2310.03714",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2023-10-05",
+      "primary_category": "cs.CL",
       "theme": "language-designs-calculi",
-      "tags": ["llm-native", "semantic-types", "prompt-dsl"],
-      "related": ["dspy"],
+      "tags": [
+        "llm-native",
+        "semantic-types",
+        "prompt-dsl"
+      ],
+      "related": [
+        "dspy"
+      ],
       "takeaway": "Reframes LLM pipelines as declarative graphs of typed signatures and parameterized modules compiled automatically via teleprompter optimizers against target metrics."
     },
     {
       "id": "sglang-structured-generation",
       "kind": "paper",
       "title": "SGLang: Efficient Execution of Structured Language Model Programs",
-      "authors": ["Lianmin Zheng", "Liangsheng Yin", "Zhiqiang Xie", "Chuyue Sun", "Jeff Huang", "Cody Hao Yu", "Shiyi Cao", "Christos Kozyrakis", "Ion Stoica", "Joseph E. Gonzalez", "Clark Barrett", "Ying Sheng"],
+      "authors": [
+        "Lianmin Zheng",
+        "Liangsheng Yin",
+        "Zhiqiang Xie",
+        "Chuyue Sun",
+        "Jeff Huang",
+        "Cody Hao Yu",
+        "Shiyi Cao",
+        "Christos Kozyrakis",
+        "Ion Stoica",
+        "Joseph E. Gonzalez",
+        "Clark Barrett",
+        "Ying Sheng"
+      ],
       "year": 2024,
       "venue": "NeurIPS 2024",
       "url": "https://arxiv.org/abs/2312.07104",
       "arxiv_id": "2312.07104",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2023-12-12",
+      "primary_category": "cs.AI",
       "theme": "language-designs-calculi",
-      "tags": ["llm-native", "constrained-decoding", "prompt-dsl"],
-      "related": ["sglang"],
+      "tags": [
+        "llm-native",
+        "constrained-decoding",
+        "prompt-dsl"
+      ],
+      "related": [
+        "sglang"
+      ],
       "takeaway": "Co-designs a multi-call structured generation DSL with RadixAttention prefix-tree KV-cache reuse and compressed FSM decoding for up to 6.4x higher throughput."
     },
     {
       "id": "mtp-meaning-typed-programming",
       "kind": "paper",
       "title": "MTP: A Meaning-Typed Language Abstraction for AI-Integrated Programming",
-      "authors": ["Jayanaka L. Dantanarayana", "Yiping Kang", "Kugesan Sivasothynathan", "Christopher Clarke", "Baichuan Li", "Savini Kashmira", "Krisztian Flautner", "Lingjia Tang", "Jason Mars"],
+      "authors": [
+        "Jayanaka L. Dantanarayana",
+        "Yiping Kang",
+        "Kugesan Sivasothynathan",
+        "Christopher Clarke",
+        "Baichuan Li",
+        "Savini Kashmira",
+        "Krisztian Flautner",
+        "Lingjia Tang",
+        "Jason Mars"
+      ],
       "year": 2025,
       "venue": "OOPSLA 2025",
       "url": "https://arxiv.org/abs/2405.08965",
       "arxiv_id": "2405.08965",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2024-05-14",
+      "primary_category": "cs.PL",
       "theme": "language-designs-calculi",
-      "tags": ["llm-native", "semantic-types"],
-      "related": ["jac-byllm"],
+      "tags": [
+        "llm-native",
+        "semantic-types"
+      ],
+      "related": [
+        "jac-byllm"
+      ],
       "takeaway": "Introduces Meaning-Typed Programming in Jac (by llm()), extracting semantic intent from AST types and names via MT-IR to cut LOC by 45% and speed completion by 3.2x."
     },
     {
       "id": "appl-prompt-programming-language",
       "kind": "paper",
       "title": "APPL: A Prompt Programming Language for Harmonious Integration of Programs and Large Language Model Prompts",
-      "authors": ["Honghua Dong", "Qidong Su", "Yubo Gao", "Zhaoyu Li", "Yangjun Ruan", "Gennady Pekhimenko", "Chris J. Maddison", "Xujie Si"],
+      "authors": [
+        "Honghua Dong",
+        "Qidong Su",
+        "Yubo Gao",
+        "Zhaoyu Li",
+        "Yangjun Ruan",
+        "Gennady Pekhimenko",
+        "Chris J. Maddison",
+        "Xujie Si"
+      ],
       "year": 2024,
       "venue": "arXiv",
       "url": "https://arxiv.org/abs/2406.13161",
       "arxiv_id": "2406.13161",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2024-06-19",
+      "primary_category": "cs.AI",
       "theme": "language-designs-calculi",
-      "tags": ["prompt-dsl", "llm-native", "deterministic-replay"],
-      "related": ["appl"],
+      "tags": [
+        "prompt-dsl",
+        "llm-native",
+        "deterministic-replay"
+      ],
+      "related": [
+        "appl"
+      ],
       "takeaway": "Embeds lexical prompt scopes, automatic context accumulation, asynchronous future parallelism, and deterministic trace replay natively into Python."
     },
     {
       "id": "pdl-declarative-prompt-language",
       "kind": "paper",
       "title": "PDL: A Declarative Prompt Programming Language",
-      "authors": ["Mandana Vaziri", "Louis Mandel", "Claudio Spiess", "Martin Hirzel"],
+      "authors": [
+        "Mandana Vaziri",
+        "Louis Mandel",
+        "Claudio Spiess",
+        "Martin Hirzel"
+      ],
       "year": 2024,
       "venue": "arXiv",
       "url": "https://arxiv.org/abs/2410.19135",
       "arxiv_id": "2410.19135",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2024-10-24",
+      "primary_category": "cs.AI",
       "theme": "language-designs-calculi",
-      "tags": ["prompt-dsl", "llm-native", "workflow-dsl"],
-      "related": ["pdl"],
+      "tags": [
+        "prompt-dsl",
+        "llm-native",
+        "workflow-dsl"
+      ],
+      "related": [
+        "pdl"
+      ],
       "takeaway": "Introduces IBM's YAML-based declarative prompt language keeping prompt text explicit while composing model calls, tool invocations, JSON-Schema checks, and control flow."
     },
     {
       "id": "autopdl-automatic-prompt-optimization",
       "kind": "paper",
       "title": "AutoPDL: Automatic Prompt Optimization for LLM Agents",
-      "authors": ["Claudio Spiess", "Mandana Vaziri", "Louis Mandel", "Martin Hirzel"],
+      "authors": [
+        "Claudio Spiess",
+        "Mandana Vaziri",
+        "Louis Mandel",
+        "Martin Hirzel"
+      ],
       "year": 2025,
       "venue": "AutoML 2025 Methods Track",
       "url": "https://arxiv.org/abs/2504.04365",
       "arxiv_id": "2504.04365",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2025-04-06",
+      "primary_category": "cs.LG",
       "theme": "language-designs-calculi",
-      "tags": ["prompt-dsl", "workflow-dsl"],
-      "related": ["pdl"],
+      "tags": [
+        "prompt-dsl",
+        "workflow-dsl"
+      ],
+      "related": [
+        "pdl"
+      ],
       "takeaway": "Frames agentic prompt optimization as source-to-source compilation over PDL programs, searching jointly over agentic patterns and emitting human-editable PDL (+9.2pp accuracy)."
     },
     {
       "id": "pel-orchestrating-ai-agents",
       "kind": "paper",
       "title": "Pel, A Programming Language for Orchestrating AI Agents",
-      "authors": ["Behnam Mohammadi"],
+      "authors": [
+        "Behnam Mohammadi"
+      ],
       "year": 2025,
       "venue": "arXiv",
       "url": "https://arxiv.org/abs/2505.13453",
       "arxiv_id": "2505.13453",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2025-04-03",
+      "primary_category": "cs.PL",
       "theme": "language-designs-calculi",
-      "tags": ["capabilities", "constrained-decoding", "grammar", "workflow-dsl", "repair-loop"],
-      "related": ["pel"],
+      "tags": [
+        "capabilities",
+        "constrained-decoding",
+        "grammar",
+        "workflow-dsl",
+        "repair-loop"
+      ],
+      "related": [
+        "pel"
+      ],
       "takeaway": "Proposes a minimal homoiconic Lisp-family orchestration language enforcing capability control directly at the constrained-decoding grammar level with REPeL restarts."
     },
     {
       "id": "transduction-structured-data-workflows",
       "kind": "paper",
       "title": "Transduction is All You Need for Structured Data Workflows",
-      "authors": ["Alfio Gliozzo", "Naweed Khan", "Christodoulos Constantinides", "Nandana Mihindukulasooriya", "Nahuel Defosse", "Gaetano Rossiello", "Junkyu Lee"],
+      "authors": [
+        "Alfio Gliozzo",
+        "Naweed Khan",
+        "Christodoulos Constantinides",
+        "Nandana Mihindukulasooriya",
+        "Nahuel Defosse",
+        "Gaetano Rossiello",
+        "Junkyu Lee"
+      ],
       "year": 2025,
       "venue": "arXiv",
       "url": "https://arxiv.org/abs/2508.15610",
       "arxiv_id": "2508.15610",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2025-08-21",
+      "primary_category": "cs.AI",
       "theme": "language-designs-calculi",
-      "tags": ["semantic-types", "llm-native", "workflow-dsl"],
+      "tags": [
+        "semantic-types",
+        "llm-native",
+        "workflow-dsl"
+      ],
       "related": [],
       "takeaway": "Introduces Agentics, a data-centric paradigm embedding LLM agents inside algebraic data types composed via typed logical transductions between schemas."
     },
@@ -150,47 +273,83 @@
       "id": "llmbda-calculus",
       "kind": "paper",
       "title": "The LLMbda Calculus: AI Agents, Conversations, and Information Flow",
-      "authors": ["Zac Garby", "Andrew D. Gordon", "David Sands"],
+      "authors": [
+        "Zac Garby",
+        "Andrew D. Gordon",
+        "David Sands"
+      ],
       "year": 2026,
       "venue": "arXiv",
       "url": "https://arxiv.org/abs/2602.20064",
       "arxiv_id": "2602.20064",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2026-02-23",
+      "primary_category": "cs.PL",
       "theme": "language-designs-calculi",
-      "tags": ["ifc-taint", "formal-verification", "lean", "capabilities"],
-      "related": ["lean4"],
+      "tags": [
+        "ifc-taint",
+        "formal-verification",
+        "lean",
+        "capabilities"
+      ],
+      "related": [
+        "lean4"
+      ],
       "takeaway": "Defines a call-by-value agent lambda calculus with forkable conversations and dynamic IFC labels, proving probabilistic noninterference in Lean over an executable harness."
     },
     {
       "id": "lacuna-safe-agents-program-holes",
       "kind": "paper",
       "title": "LACUNA: Safe Agents as Recursive Program Holes",
-      "authors": ["Yaoyu Zhao", "Yichen Xu", "Oliver Bračevac", "Cao Nguyen Pham", "Frank Zhengqing Wu", "Martin Odersky"],
+      "authors": [
+        "Yaoyu Zhao",
+        "Yichen Xu",
+        "Oliver Bračevac",
+        "Cao Nguyen Pham",
+        "Frank Zhengqing Wu",
+        "Martin Odersky"
+      ],
       "year": 2026,
       "venue": "arXiv",
       "url": "https://arxiv.org/abs/2605.28617",
       "arxiv_id": "2605.28617",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2026-05-27",
+      "primary_category": "cs.AI",
       "theme": "language-designs-calculi",
-      "tags": ["capabilities", "capture-checking", "semantic-types", "repair-loop"],
-      "related": ["tacit-epfl"],
-      "takeaway": "Models every agent action as a typed recursive program hole agent[T](task) statically verified for types, capabilities, and data-flow bounds before execution."
+      "tags": [
+        "capabilities",
+        "capture-checking",
+        "semantic-types",
+        "repair-loop"
+      ],
+      "related": [
+        "tacit-epfl"
+      ],
+      "takeaway": "Models every agent action as a typed recursive program hole `agent[T](task)` statically verified for types, capabilities, and data-flow bounds before execution."
     },
     {
       "id": "llm-as-code-agent-harness",
       "kind": "paper",
       "title": "LLM-as-Code: Agentic Programming for Agent Harness",
-      "authors": ["Junjia Qi", "Zichuan Fu", "Jingtong Gao", "Wenlin Zhang", "Hanyu Yan", "Xian Wu", "Xiangyu Zhao"],
+      "authors": [
+        "Junjia Qi",
+        "Zichuan Fu",
+        "Jingtong Gao",
+        "Wenlin Zhang",
+        "Hanyu Yan",
+        "Xian Wu",
+        "Xiangyu Zhao"
+      ],
       "year": 2026,
       "venue": "KDD 2026 Workshop (AgenticSE)",
       "url": "https://arxiv.org/abs/2606.15874",
       "arxiv_id": "2606.15874",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2026-06-14",
+      "primary_category": "cs.AI",
       "theme": "language-designs-calculi",
-      "tags": ["workflow-dsl", "llm-native"],
+      "tags": [
+        "workflow-dsl",
+        "llm-native"
+      ],
       "related": [],
       "takeaway": "Inverts agent control so an explicit host program owns deterministic looping and branching while invoking the LLM strictly as a scoped adaptive component."
     },
@@ -198,47 +357,82 @@
       "id": "ppdl-probabilistic-programs",
       "kind": "paper",
       "title": "PPDL: LLM-Based Flows as Probabilistic Programs",
-      "authors": ["Louis Mandel", "Guillaume Baudart", "Mandana Vaziri", "Martin Hirzel"],
+      "authors": [
+        "Louis Mandel",
+        "Guillaume Baudart",
+        "Mandana Vaziri",
+        "Martin Hirzel"
+      ],
       "year": 2026,
       "venue": "ICML 2026",
       "url": "https://arxiv.org/abs/2608.05234",
       "arxiv_id": "2608.05234",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2026-08-05",
+      "primary_category": "cs.LG",
       "theme": "language-designs-calculi",
-      "tags": ["probabilistic", "prompt-dsl", "coq-rocq"],
-      "related": ["pdl"],
+      "tags": [
+        "probabilistic",
+        "prompt-dsl",
+        "coq-rocq"
+      ],
+      "related": [
+        "pdl"
+      ],
       "takeaway": "Lifts IBM's PDL into a probabilistic programming language propagating uncertainty across multi-call flows so inference-time scaling swaps orthogonally to workflow logic."
     },
     {
       "id": "agent-native-by-design-jac",
       "kind": "paper",
       "title": "Agent-Native by Design: A Programming Language for Agentic Applications",
-      "authors": ["Jayanaka Dantanarayana", "Savini Kashmira", "Xiaoyu Ma", "Malitha Prabhashana", "Lingjia Tang", "Jason Mars"],
+      "authors": [
+        "Jayanaka Dantanarayana",
+        "Savini Kashmira",
+        "Xiaoyu Ma",
+        "Malitha Prabhashana",
+        "Lingjia Tang",
+        "Jason Mars"
+      ],
       "year": 2026,
       "venue": "arXiv",
       "url": "https://arxiv.org/abs/2611.21298",
       "arxiv_id": "2611.21298",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2026-11-16",
+      "primary_category": "cs.PL",
       "theme": "language-designs-calculi",
-      "tags": ["llm-native", "semantic-types", "graph-native"],
-      "related": ["jac-byllm"],
+      "tags": [
+        "llm-native",
+        "semantic-types",
+        "graph-native"
+      ],
+      "related": [
+        "jac-byllm"
+      ],
       "takeaway": "Extends Jac into an Agent-Native language unifying by llm(), Object-Spatial graph walkers, and model-guided routing, cutting AI-integration code by 1.8-8.7x."
     },
     {
       "id": "ai-coders-among-us-simpy",
       "kind": "paper",
       "title": "AI Coders Are Among Us: Rethinking Programming Language Grammar Towards Efficient Code Generation",
-      "authors": ["Zhensu Sun", "Xiaoning Du", "Zhou Yang", "Li Li", "David Lo"],
+      "authors": [
+        "Zhensu Sun",
+        "Xiaoning Du",
+        "Zhou Yang",
+        "Li Li",
+        "David Lo"
+      ],
       "year": 2024,
       "venue": "ISSTA 2024",
       "url": "https://arxiv.org/abs/2404.16333",
       "arxiv_id": "2404.16333",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2024-04-25",
+      "primary_category": "cs.SE",
       "theme": "token-efficiency-empirical",
-      "tags": ["token-efficient", "dual-view", "grammar", "python-subset"],
+      "tags": [
+        "token-efficient",
+        "dual-view",
+        "grammar",
+        "python-subset"
+      ],
       "related": [],
       "takeaway": "Introduces AI-oriented AST-isomorphic grammar via SimPy, reducing Python token usage by 10.4-13.5% with lossless round-tripping."
     },
@@ -246,15 +440,25 @@
       "id": "token-sugar-shorthand",
       "kind": "paper",
       "title": "Token Sugar: Making Source Code Sweeter for LLMs through Token-Efficient Shorthand",
-      "authors": ["Zhensu Sun", "Chengran Yang", "Xiaoning Du", "Zhou Yang", "Li Li", "David Lo"],
+      "authors": [
+        "Zhensu Sun",
+        "Chengran Yang",
+        "Xiaoning Du",
+        "Zhou Yang",
+        "Li Li",
+        "David Lo"
+      ],
       "year": 2025,
       "venue": "ASE 2025",
       "url": "https://arxiv.org/abs/2512.08266",
       "arxiv_id": "2512.08266",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2025-12-09",
+      "primary_category": "cs.SE",
       "theme": "token-efficiency-empirical",
-      "tags": ["token-efficient", "dual-view"],
+      "tags": [
+        "token-efficient",
+        "dual-view"
+      ],
       "related": [],
       "takeaway": "Mines 799 high-frequency token-heavy code idioms into reversible shorthand, yielding up to 15.1% source compression and 11.2% generation-token savings."
     },
@@ -262,15 +466,28 @@
       "id": "shortcoder-syntax-optimization",
       "kind": "paper",
       "title": "ShortCoder: Knowledge-Augmented Syntax Optimization for Token-Efficient Code Generation",
-      "authors": ["Sicong Liu", "Yanxian Huang", "Mingwei Liu", "Jiachi Chen", "Ensheng Shi", "Yuchi Ma", "Hongyu Zhang", "Yin Zhang", "Yanlin Wang"],
+      "authors": [
+        "Sicong Liu",
+        "Yanxian Huang",
+        "Mingwei Liu",
+        "Jiachi Chen",
+        "Ensheng Shi",
+        "Yuchi Ma",
+        "Hongyu Zhang",
+        "Yin Zhang",
+        "Yanlin Wang"
+      ],
       "year": 2026,
       "venue": "arXiv",
       "url": "https://arxiv.org/abs/2601.09703",
       "arxiv_id": "2601.09703",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2026-01-14",
+      "primary_category": "cs.SE",
       "theme": "token-efficiency-empirical",
-      "tags": ["token-efficient", "benchmark"],
+      "tags": [
+        "token-efficient",
+        "benchmark"
+      ],
       "related": [],
       "takeaway": "Combines ten AST-preserving Python simplification rules with ShorterCodeBench and conciseness-aware fine-tuning for 18.1-37.8% generation-efficiency gains."
     },
@@ -278,15 +495,20 @@
       "id": "tokka-bench-tokenizers",
       "kind": "paper",
       "title": "Tokka-Bench: Evaluating Tokenizers Across 100 Natural and 20 Programming Languages",
-      "authors": ["Ben Gubler"],
+      "authors": [
+        "Ben Gubler"
+      ],
       "year": 2026,
       "venue": "arXiv",
       "url": "https://arxiv.org/abs/2610.08794",
       "arxiv_id": "2610.08794",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2026-03-25",
+      "primary_category": "cs.CL",
       "theme": "token-efficiency-empirical",
-      "tags": ["token-efficient", "benchmark"],
+      "tags": [
+        "token-efficient",
+        "benchmark"
+      ],
       "related": [],
       "takeaway": "Benchmarks seven BPE tokenizers across 100 natural and 20 programming languages, finding frontier tokenizers have largely converged on PL tokenization efficiency."
     },
@@ -294,15 +516,26 @@
       "id": "codestruct-structured-action-spaces",
       "kind": "paper",
       "title": "CODESTRUCT: Code Agents over Structured Action Spaces",
-      "authors": ["Myeongsoo Kim", "Joe Hsu", "Dingmin Wang", "Shweta Garg", "Varun Kumar", "Murali Krishna Ramanathan"],
+      "authors": [
+        "Myeongsoo Kim",
+        "Joe Hsu",
+        "Dingmin Wang",
+        "Shweta Garg",
+        "Varun Kumar",
+        "Murali Krishna Ramanathan"
+      ],
       "year": 2026,
       "venue": "ACL 2026",
       "url": "https://arxiv.org/abs/2604.05407",
       "arxiv_id": "2604.05407",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2026-04-07",
+      "primary_category": "cs.AI",
       "theme": "token-efficiency-empirical",
-      "tags": ["ast-first", "token-efficient", "repair-loop"],
+      "tags": [
+        "ast-first",
+        "token-efficient",
+        "repair-loop"
+      ],
       "related": [],
       "takeaway": "Replaces line-matching text diffs with syntax-validated AST edits, raising SWE-Bench Verified Pass@1 by 1.2-5.0% while cutting token use by 12-38%."
     },
@@ -310,15 +543,22 @@
       "id": "better-compiler-remarks",
       "kind": "paper",
       "title": "AI Coding Agents Need Better Compiler Remarks",
-      "authors": ["Akash Deo", "Simone Campanoni", "Tommy McMichen"],
+      "authors": [
+        "Akash Deo",
+        "Simone Campanoni",
+        "Tommy McMichen"
+      ],
       "year": 2026,
       "venue": "CoDAIM 2026",
       "url": "https://arxiv.org/abs/2604.13927",
       "arxiv_id": "2604.13927",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2026-04-15",
+      "primary_category": "cs.PL",
       "theme": "token-efficiency-empirical",
-      "tags": ["repair-loop", "llvm"],
+      "tags": [
+        "repair-loop",
+        "llvm"
+      ],
       "related": [],
       "takeaway": "Shows ambiguous human-oriented compiler optimization remarks induce semantic hallucinations, whereas structured machine-actionable remarks achieve a 3.3x higher success rate."
     },
@@ -326,15 +566,21 @@
       "id": "type-error-ablation-agents",
       "kind": "paper",
       "title": "Type-Error Ablation and AI Coding Agents",
-      "authors": ["Shriram Krishnamurthi", "Matthew Flatt"],
+      "authors": [
+        "Shriram Krishnamurthi",
+        "Matthew Flatt"
+      ],
       "year": 2026,
       "venue": "arXiv",
       "url": "https://arxiv.org/abs/2606.01522",
       "arxiv_id": "2606.01522",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2026-06-01",
+      "primary_category": "cs.PL",
       "theme": "token-efficiency-empirical",
-      "tags": ["repair-loop", "benchmark"],
+      "tags": [
+        "repair-loop",
+        "benchmark"
+      ],
       "related": [],
       "takeaway": "Controlled type-error ablations prove agents repair code better with more detailed compiler diagnostics (such as full unification stacks), overturning terse human-factors rules."
     },
@@ -342,15 +588,22 @@
       "id": "metaprogramming-unfamiliar-languages",
       "kind": "paper",
       "title": "Frontier Coding Agents Use Metaprogramming to Adapt to Unfamiliar Programming Languages",
-      "authors": ["Aman Sharma", "Sushrut Thorat", "Paras Chopra"],
+      "authors": [
+        "Aman Sharma",
+        "Sushrut Thorat",
+        "Paras Chopra"
+      ],
       "year": 2026,
       "venue": "arXiv",
       "url": "https://arxiv.org/abs/2606.10933",
       "arxiv_id": "2606.10933",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2026-06-09",
+      "primary_category": "cs.AI",
       "theme": "token-efficiency-empirical",
-      "tags": ["benchmark", "repair-loop"],
+      "tags": [
+        "benchmark",
+        "repair-loop"
+      ],
       "related": [],
       "takeaway": "Discovers frontier coding agents avoid authoring unfamiliar esoteric syntax directly, instead writing Python code generators debugged against the target interpreter."
     },
@@ -358,15 +611,20 @@
       "id": "do-pls-matter-chess-engines",
       "kind": "paper",
       "title": "Do programming languages still matter to your AI coding agent teammate? Evidence at scale from chess engines",
-      "authors": ["Mathieu Acher", "Jean-Marc Jézéquel"],
+      "authors": [
+        "Mathieu Acher",
+        "Jean-Marc Jézéquel"
+      ],
       "year": 2026,
       "venue": "arXiv",
       "url": "https://arxiv.org/abs/2606.13763",
       "arxiv_id": "2606.13763",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2026-06-11",
+      "primary_category": "cs.SE",
       "theme": "token-efficiency-empirical",
-      "tags": ["benchmark"],
+      "tags": [
+        "benchmark"
+      ],
       "related": [],
       "takeaway": "Evaluates coding agents building 34 chess engines across 17 languages, showing agents are polyglot yet language choice still governs performance, cost, and verification rigor."
     },
@@ -374,15 +632,20 @@
       "id": "algebraic-manipulation-source-code",
       "kind": "paper",
       "title": "Beyond Text Editing: Algebraic Manipulation of Source Code",
-      "authors": ["Kevin Pulo"],
+      "authors": [
+        "Kevin Pulo"
+      ],
       "year": 2026,
       "venue": "ICSME 2026",
       "url": "https://arxiv.org/abs/2607.18742",
       "arxiv_id": "2607.18742",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2026-07-21",
+      "primary_category": "cs.SE",
       "theme": "token-efficiency-empirical",
-      "tags": ["ast-first", "token-efficient"],
+      "tags": [
+        "ast-first",
+        "token-efficient"
+      ],
       "related": [],
       "takeaway": "Proposes source code algebra using composable algebraic transformation operators instead of text diffs, cutting cross-file refactoring token cost by 1-2 orders of magnitude."
     },
@@ -390,15 +653,23 @@
       "id": "tokenmaxxing-agent-behavior",
       "kind": "paper",
       "title": "The Best Programming Language for Tokenmaxxing: An Investigation of Coding Agent Behavior Across Programming Languages",
-      "authors": ["Zixuan Wu", "Carolyn Jane Anderson", "Arjun Guha"],
+      "authors": [
+        "Zixuan Wu",
+        "Carolyn Jane Anderson",
+        "Arjun Guha"
+      ],
       "year": 2026,
       "venue": "arXiv",
       "url": "https://arxiv.org/abs/2607.22807",
       "arxiv_id": "2607.22807",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2026-07-24",
+      "primary_category": "cs.SE",
       "theme": "token-efficiency-empirical",
-      "tags": ["token-efficient", "benchmark", "repair-loop"],
+      "tags": [
+        "token-efficient",
+        "benchmark",
+        "repair-loop"
+      ],
       "related": [],
       "takeaway": "Full-trajectory analysis across Python, Java, Rust, and OCaml proving total token cost is dominated by failed compile-edit loops rather than surface code verbosity."
     },
@@ -406,47 +677,77 @@
       "id": "agentscript-eval",
       "kind": "paper",
       "title": "AgentScript-Eval: Benchmarking LLMs and Agents for Code Generation in an Enterprise DSL",
-      "authors": ["Dipin Khati", "Shubham Mehrotra", "Bin Bi", "Zhou Yu", "Denys Poshyvanyk", "James Zhu", "Sitaram Asur", "Phil L. Mui"],
+      "authors": [
+        "Dipin Khati",
+        "Shubham Mehrotra",
+        "Bin Bi",
+        "Zhou Yu",
+        "Denys Poshyvanyk",
+        "James Zhu",
+        "Sitaram Asur",
+        "Phil L. Mui"
+      ],
       "year": 2026,
       "venue": "NeurIPS 2026 Workshop (AABA4ET)",
       "url": "https://arxiv.org/abs/2611.13183",
       "arxiv_id": "2611.13183",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2026-11-09",
+      "primary_category": "cs.SE",
       "theme": "token-efficiency-empirical",
-      "tags": ["benchmark", "workflow-dsl", "repair-loop"],
-      "related": ["salesforce-agent-script"],
+      "tags": [
+        "benchmark",
+        "workflow-dsl",
+        "repair-loop"
+      ],
+      "related": [
+        "salesforce-agent-script"
+      ],
       "takeaway": "Benchmarks 100 tasks in Salesforce's unseen AgentScript DSL: all models score 0% zero-shot from scratch, while compile-edit loops (~2x gain) and crisp docs dominate."
     },
     {
       "id": "efficient-guided-generation-outlines",
       "kind": "paper",
       "title": "Efficient Guided Generation for Large Language Models",
-      "authors": ["Brandon T. Willard", "Rémi Louf"],
+      "authors": [
+        "Brandon T. Willard",
+        "Rémi Louf"
+      ],
       "year": 2023,
       "venue": "arXiv",
       "url": "https://arxiv.org/abs/2307.09702",
       "arxiv_id": "2307.09702",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2023-07-19",
+      "primary_category": "cs.CL",
       "theme": "constrained-type-directed-decoding",
-      "tags": ["constrained-decoding", "grammar"],
-      "related": ["outlines"],
+      "tags": [
+        "constrained-decoding",
+        "grammar"
+      ],
+      "related": [
+        "outlines"
+      ],
       "takeaway": "Formulates constrained decoding as O(1) vocabulary-indexed finite-state machine transitions (Outlines), establishing the foundation for low-latency structured generation."
     },
     {
       "id": "domino-non-invasive-constrained-generation",
       "kind": "paper",
       "title": "Guiding LLMs The Right Way: Fast, Non-Invasive Constrained Generation",
-      "authors": ["Luca Beurer-Kellner", "Marc Fischer", "Martin Vechev"],
+      "authors": [
+        "Luca Beurer-Kellner",
+        "Marc Fischer",
+        "Martin Vechev"
+      ],
       "year": 2024,
       "venue": "ICML 2024",
       "url": "https://arxiv.org/abs/2403.06988",
       "arxiv_id": "2403.06988",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2024-02-07",
+      "primary_category": "cs.LG",
       "theme": "constrained-type-directed-decoding",
-      "tags": ["constrained-decoding", "grammar"],
+      "tags": [
+        "constrained-decoding",
+        "grammar"
+      ],
       "related": [],
       "takeaway": "Introduces DOMINO, combining subword-aligned prefix trees with speculative decoding to eliminate tokenization distortion at up to ~2x speedup."
     },
@@ -454,31 +755,52 @@
       "id": "syncode-grammar-augmentation",
       "kind": "paper",
       "title": "SynCode: LLM Generation with Grammar Augmentation",
-      "authors": ["Shubham Ugare", "Tarun Suresh", "Hangoo Kang", "Sasa Misailovic", "Gagandeep Singh"],
+      "authors": [
+        "Shubham Ugare",
+        "Tarun Suresh",
+        "Hangoo Kang",
+        "Sasa Misailovic",
+        "Gagandeep Singh"
+      ],
       "year": 2025,
       "venue": "TMLR 2025",
       "url": "https://arxiv.org/abs/2403.01632",
       "arxiv_id": "2403.01632",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2024-03-03",
+      "primary_category": "cs.LG",
       "theme": "constrained-type-directed-decoding",
-      "tags": ["constrained-decoding", "grammar"],
-      "related": ["syncode"],
+      "tags": [
+        "constrained-decoding",
+        "grammar"
+      ],
+      "related": [
+        "syncode"
+      ],
       "takeaway": "Presents a sound and complete CFG-constrained decoding framework with an offline DFA mask store removing 100% of JSON and 96.07% of Python/Go syntax errors."
     },
     {
       "id": "grammar-aligned-decoding",
       "kind": "paper",
       "title": "Grammar-Aligned Decoding",
-      "authors": ["Kanghee Park", "Jiayu Wang", "Taylor Berg-Kirkpatrick", "Nadia Polikarpova", "Loris D'Antoni"],
+      "authors": [
+        "Kanghee Park",
+        "Jiayu Wang",
+        "Taylor Berg-Kirkpatrick",
+        "Nadia Polikarpova",
+        "Loris D'Antoni"
+      ],
       "year": 2024,
       "venue": "NeurIPS 2024",
       "url": "https://arxiv.org/abs/2405.21047",
       "arxiv_id": "2405.21047",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2024-05-31",
+      "primary_category": "cs.AI",
       "theme": "constrained-type-directed-decoding",
-      "tags": ["constrained-decoding", "grammar", "probabilistic"],
+      "tags": [
+        "constrained-decoding",
+        "grammar",
+        "probabilistic"
+      ],
       "related": [],
       "takeaway": "Proves greedy per-token grammar masking distorts conditional LLM probabilities and introduces ASAp to converge to the true grammar-conditioned distribution."
     },
@@ -486,63 +808,109 @@
       "id": "itergen-iterative-backtracking",
       "kind": "paper",
       "title": "IterGen: Iterative Semantic-aware Structured LLM Generation with Backtracking",
-      "authors": ["Shubham Ugare", "Rohan Gumaste", "Tarun Suresh", "Gagandeep Singh", "Sasa Misailovic"],
+      "authors": [
+        "Shubham Ugare",
+        "Rohan Gumaste",
+        "Tarun Suresh",
+        "Gagandeep Singh",
+        "Sasa Misailovic"
+      ],
       "year": 2025,
       "venue": "ICLR 2025",
       "url": "https://arxiv.org/abs/2410.07295",
       "arxiv_id": "2410.07295",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2024-10-09",
+      "primary_category": "cs.SE",
       "theme": "constrained-type-directed-decoding",
-      "tags": ["constrained-decoding", "grammar", "repair-loop"],
-      "related": ["itergen"],
+      "tags": [
+        "constrained-decoding",
+        "grammar",
+        "repair-loop"
+      ],
+      "related": [
+        "itergen"
+      ],
       "takeaway": "Maps grammar symbols directly to the KV cache so programs step forward and backward across AST non-terminals mid-generation when semantic checks fail."
     },
     {
       "id": "xgrammar-structured-generation",
       "kind": "paper",
       "title": "XGrammar: Flexible and Efficient Structured Generation Engine for Large Language Models",
-      "authors": ["Yixin Dong", "Charlie F. Ruan", "Yaxing Cai", "Ruihang Lai", "Ziyi Xu", "Yilong Zhao", "Tianqi Chen"],
+      "authors": [
+        "Yixin Dong",
+        "Charlie F. Ruan",
+        "Yaxing Cai",
+        "Ruihang Lai",
+        "Ziyi Xu",
+        "Yilong Zhao",
+        "Tianqi Chen"
+      ],
       "year": 2025,
       "venue": "MLSys 2025",
       "url": "https://arxiv.org/abs/2411.15100",
       "arxiv_id": "2411.15100",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2024-11-22",
+      "primary_category": "cs.CL",
       "theme": "constrained-type-directed-decoding",
-      "tags": ["constrained-decoding", "grammar"],
-      "related": ["xgrammar"],
+      "tags": [
+        "constrained-decoding",
+        "grammar"
+      ],
+      "related": [
+        "xgrammar"
+      ],
       "takeaway": "Splits vocabulary into precheckable context-independent tokens and persistent-stack context-dependent tokens overlapped with GPU execution for up to 100x speedup."
     },
     {
       "id": "type-constrained-code-generation",
       "kind": "paper",
       "title": "Type-Constrained Code Generation with Language Models",
-      "authors": ["Niels Mündler", "Jingxuan He", "Hao Wang", "Koushik Sen", "Dawn Song", "Martin Vechev"],
+      "authors": [
+        "Niels Mündler",
+        "Jingxuan He",
+        "Hao Wang",
+        "Koushik Sen",
+        "Dawn Song",
+        "Martin Vechev"
+      ],
       "year": 2025,
       "venue": "PLDI 2025",
       "url": "https://arxiv.org/abs/2504.09246",
       "arxiv_id": "2504.09246",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2025-04-12",
+      "primary_category": "cs.LG",
       "theme": "constrained-type-directed-decoding",
-      "tags": ["type-directed-decoding", "constrained-decoding", "typescript-subset"],
-      "related": ["type-constrained-code-gen"],
+      "tags": [
+        "type-directed-decoding",
+        "constrained-decoding",
+        "typescript-subset"
+      ],
+      "related": [
+        "type-constrained-code-gen"
+      ],
       "takeaway": "Enforces static TypeScript type soundness during decoding via prefix automata and type-inhabitation search, cutting compilation errors by over half."
     },
     {
       "id": "projectional-decoding",
       "kind": "paper",
       "title": "Projectional Decoding: Towards Semantic-Aware LLM Generation",
-      "authors": ["Boqi Chen", "José Antonio Hernández López", "Aren A. Babikian"],
+      "authors": [
+        "Boqi Chen",
+        "José Antonio Hernández López",
+        "Aren A. Babikian"
+      ],
       "year": 2026,
       "venue": "FSE 2026",
       "url": "https://arxiv.org/abs/2605.30054",
       "arxiv_id": "2605.30054",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2026-05-28",
+      "primary_category": "cs.SE",
       "theme": "constrained-type-directed-decoding",
-      "tags": ["type-directed-decoding", "graph-native", "constrained-decoding"],
+      "tags": [
+        "type-directed-decoding",
+        "graph-native",
+        "constrained-decoding"
+      ],
       "related": [],
       "takeaway": "Adapts projectional editing to LLM decoding by maintaining a live partial semantic graph alongside text for incremental semantic validation and early pruning."
     },
@@ -550,15 +918,30 @@
       "id": "decode-time-grammars-gproj",
       "kind": "paper",
       "title": "Decode-Time Grammars: Constrained LLM Generation over a Refinement Order of Grammar Fragments",
-      "authors": ["Shuoming Zhang", "Ruiyuan Xu", "Haofeng Li", "Qiuchu Yu", "Yangyu Zhang", "Chunwei Xia", "Xiaobing Feng", "Chenxi Wang", "Huimin Cui", "Jiacheng Zhao"],
+      "authors": [
+        "Shuoming Zhang",
+        "Ruiyuan Xu",
+        "Haofeng Li",
+        "Qiuchu Yu",
+        "Yangyu Zhang",
+        "Chunwei Xia",
+        "Xiaobing Feng",
+        "Chenxi Wang",
+        "Huimin Cui",
+        "Jiacheng Zhao"
+      ],
       "year": 2026,
       "venue": "arXiv",
       "url": "https://arxiv.org/abs/2607.18357",
       "arxiv_id": "2607.18357",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2026-07-20",
+      "primary_category": "cs.PL",
       "theme": "constrained-type-directed-decoding",
-      "tags": ["constrained-decoding", "grammar", "type-directed-decoding"],
+      "tags": [
+        "constrained-decoding",
+        "grammar",
+        "type-directed-decoding"
+      ],
       "related": [],
       "takeaway": "Dynamically instantiates environment-indexed grammar fragments as declarations appear, proving No-Ghost soundness to eliminate hallucinated symbols in low-resource DSLs."
     },
@@ -566,15 +949,21 @@
       "id": "semantic-prefix-oracles",
       "kind": "paper",
       "title": "Semantic Prefix Oracles for LLM Decoding: Contracts and Differential Validation",
-      "authors": ["Paul Kronlund-Drouault"],
+      "authors": [
+        "Paul Kronlund-Drouault"
+      ],
       "year": 2026,
       "venue": "arXiv",
       "url": "https://arxiv.org/abs/2609.35425",
       "arxiv_id": "2609.35425",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2026-09-28",
+      "primary_category": "cs.PL",
       "theme": "constrained-type-directed-decoding",
-      "tags": ["type-directed-decoding", "constrained-decoding", "grammar"],
+      "tags": [
+        "type-directed-decoding",
+        "constrained-decoding",
+        "grammar"
+      ],
       "related": [],
       "takeaway": "Executes declarative semantic scope and typing rules during Earley parsing under formally validated safe-pruning contracts (+15.2pt over syntax-only decoding)."
     },
@@ -582,111 +971,222 @@
       "id": "clover-closed-loop-verifiable",
       "kind": "paper",
       "title": "Clover: Closed-Loop Verifiable Code Generation",
-      "authors": ["Chuyue Sun", "Ying Sheng", "Oded Padon", "Clark Barrett"],
+      "authors": [
+        "Chuyue Sun",
+        "Ying Sheng",
+        "Oded Padon",
+        "Clark Barrett"
+      ],
       "year": 2023,
       "venue": "arXiv",
       "url": "https://arxiv.org/abs/2310.17807",
       "arxiv_id": "2310.17807",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2023-10-26",
+      "primary_category": "cs.AI",
       "theme": "formal-verification-vericoding",
-      "tags": ["formal-verification", "dafny", "smt", "contracts"],
-      "related": ["dafny"],
+      "tags": [
+        "formal-verification",
+        "dafny",
+        "smt",
+        "contracts"
+      ],
+      "related": [
+        "dafny"
+      ],
       "takeaway": "Checks triangular consistency across Dafny code, formal specs, and docstrings via SMT proofs and reconstruction checks with 0% false positives on adversarial incorrect code."
     },
     {
       "id": "dafnybench",
       "kind": "paper",
       "title": "DafnyBench: A Benchmark for Formal Software Verification",
-      "authors": ["Chloe Loughridge", "Qinyi Sun", "Seth Ahrenbach", "Federico Cassano", "Chuyue Sun", "Ying Sheng", "Anish Mudide", "Md Rakib Hossain Misu", "Nada Amin", "Max Tegmark"],
+      "authors": [
+        "Chloe Loughridge",
+        "Qinyi Sun",
+        "Seth Ahrenbach",
+        "Federico Cassano",
+        "Chuyue Sun",
+        "Ying Sheng",
+        "Anish Mudide",
+        "Md Rakib Hossain Misu",
+        "Nada Amin",
+        "Max Tegmark"
+      ],
       "year": 2024,
       "venue": "arXiv",
       "url": "https://arxiv.org/abs/2406.08467",
       "arxiv_id": "2406.08467",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2024-06-12",
+      "primary_category": "cs.SE",
       "theme": "formal-verification-vericoding",
-      "tags": ["formal-verification", "dafny", "benchmark", "smt"],
-      "related": ["dafny"],
+      "tags": [
+        "formal-verification",
+        "dafny",
+        "benchmark",
+        "smt"
+      ],
+      "related": [
+        "dafny"
+      ],
       "takeaway": "Benchmarks LLM proof-hint and invariant synthesis across 750+ Dafny programs (~53k LOC), establishing the baseline metric for verifier-guided proof loops."
     },
     {
       "id": "autoverus-rust-proofs",
       "kind": "paper",
       "title": "AutoVerus: Automated Proof Generation for Rust Code",
-      "authors": ["Chenyuan Yang", "Xuheng Li", "Md Rakib Hossain Misu", "Jianan Yao", "Weidong Cui", "Yeyun Gong", "Chris Hawblitzel", "Shuvendu Lahiri", "Jacob R. Lorch", "Shuai Lu", "Fan Yang", "Ziqiao Zhou", "Shan Lu"],
+      "authors": [
+        "Chenyuan Yang",
+        "Xuheng Li",
+        "Md Rakib Hossain Misu",
+        "Jianan Yao",
+        "Weidong Cui",
+        "Yeyun Gong",
+        "Chris Hawblitzel",
+        "Shuvendu Lahiri",
+        "Jacob R. Lorch",
+        "Shuai Lu",
+        "Fan Yang",
+        "Ziqiao Zhou",
+        "Shan Lu"
+      ],
       "year": 2025,
       "venue": "OOPSLA 2025",
       "url": "https://arxiv.org/abs/2409.13082",
       "arxiv_id": "2409.13082",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2024-09-19",
+      "primary_category": "cs.SE",
       "theme": "formal-verification-vericoding",
-      "tags": ["formal-verification", "verus", "smt", "repair-loop"],
-      "related": ["verus"],
+      "tags": [
+        "formal-verification",
+        "verus",
+        "smt",
+        "repair-loop"
+      ],
+      "related": [
+        "verus"
+      ],
       "takeaway": "Orchestrates a multi-agent LLM proof network for Rust/Verus, proving >90% of 150 non-trivial Rust verification tasks automatically."
     },
     {
       "id": "alphaverus-treefinement",
       "kind": "paper",
       "title": "AlphaVerus: Bootstrapping Formally Verified Code Generation through Self-Improving Translation and Treefinement",
-      "authors": ["Pranjal Aggarwal", "Bryan Parno", "Sean Welleck"],
+      "authors": [
+        "Pranjal Aggarwal",
+        "Bryan Parno",
+        "Sean Welleck"
+      ],
       "year": 2024,
       "venue": "arXiv",
       "url": "https://arxiv.org/abs/2412.06176",
       "arxiv_id": "2412.06176",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2024-12-09",
+      "primary_category": "cs.LG",
       "theme": "formal-verification-vericoding",
-      "tags": ["formal-verification", "verus", "smt", "spec-completeness"],
-      "related": ["verus"],
+      "tags": [
+        "formal-verification",
+        "verus",
+        "smt",
+        "spec-completeness"
+      ],
+      "related": [
+        "verus"
+      ],
       "takeaway": "Bootstraps Verus/Rust programs via translation, verifier-guided tree search (Treefinement), and misalignment filters that block specification reward hacking."
     },
     {
       "id": "verina-benchmark",
       "kind": "paper",
       "title": "VERINA: Benchmarking Verifiable Code Generation",
-      "authors": ["Zhe Ye", "Zhengxu Yan", "Jingxuan He", "Timothe Kasriel", "Kaiyu Yang", "Dawn Song"],
+      "authors": [
+        "Zhe Ye",
+        "Zhengxu Yan",
+        "Jingxuan He",
+        "Timothe Kasriel",
+        "Kaiyu Yang",
+        "Dawn Song"
+      ],
       "year": 2025,
       "venue": "arXiv",
       "url": "https://arxiv.org/abs/2505.23135",
       "arxiv_id": "2505.23135",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2025-05-29",
+      "primary_category": "cs.LG",
       "theme": "formal-verification-vericoding",
-      "tags": ["formal-verification", "lean", "benchmark", "dependent-types"],
-      "related": ["lean4"],
+      "tags": [
+        "formal-verification",
+        "lean",
+        "benchmark",
+        "dependent-types"
+      ],
+      "related": [
+        "lean4"
+      ],
       "takeaway": "189-task Lean benchmark evaluating joint code, spec, and proof generation, exposing the proof-automation cliff in dependent-type systems."
     },
     {
       "id": "vericoding-benchmark",
       "kind": "paper",
       "title": "A benchmark for vericoding: formally verified program synthesis",
-      "authors": ["Sergiu Bursuc", "Theodore Ehrenborg", "Shaowei Lin", "Lacramioara Astefanoaei", "Ionel Emilian Chiosa", "Jure Kukovec", "Alok Singh", "Oliver Butterley", "Adem Bizid", "Quinn Dougherty", "Miranda Zhao", "Max Tan", "Max Tegmark"],
+      "authors": [
+        "Sergiu Bursuc",
+        "Theodore Ehrenborg",
+        "Shaowei Lin",
+        "Lacramioara Astefanoaei",
+        "Ionel Emilian Chiosa",
+        "Jure Kukovec",
+        "Alok Singh",
+        "Oliver Butterley",
+        "Adem Bizid",
+        "Quinn Dougherty",
+        "Miranda Zhao",
+        "Max Tan",
+        "Max Tegmark"
+      ],
       "year": 2025,
       "venue": "arXiv",
       "url": "https://arxiv.org/abs/2509.22908",
       "arxiv_id": "2509.22908",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2025-09-26",
+      "primary_category": "cs.SE",
       "theme": "formal-verification-vericoding",
-      "tags": ["formal-verification", "dafny", "verus", "lean", "benchmark"],
-      "related": ["dafny", "verus", "lean4"],
+      "tags": [
+        "formal-verification",
+        "dafny",
+        "verus",
+        "lean",
+        "benchmark"
+      ],
+      "related": [
+        "dafny",
+        "verus",
+        "lean4"
+      ],
       "takeaway": "Coins vericoding across 12,504 specs (Dafny 82%, Verus/Rust 44%, Lean 27%) and tracks DafnyBench jumping from 68% to 96% within one year."
     },
     {
       "id": "agentic-verification-autorocq",
       "kind": "paper",
       "title": "Agentic Verification of Software Systems",
-      "authors": ["Haoxin Tu", "Huan Zhao", "Yahui Song", "Mehtab Zafar", "Ruijie Meng", "Abhik Roychoudhury"],
+      "authors": [
+        "Haoxin Tu",
+        "Huan Zhao",
+        "Yahui Song",
+        "Mehtab Zafar",
+        "Ruijie Meng",
+        "Abhik Roychoudhury"
+      ],
       "year": 2026,
       "venue": "FSE 2026",
       "url": "https://arxiv.org/abs/2511.17330",
       "arxiv_id": "2511.17330",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2025-11-21",
+      "primary_category": "cs.SE",
       "theme": "formal-verification-vericoding",
-      "tags": ["formal-verification", "coq-rocq", "repair-loop"],
+      "tags": [
+        "formal-verification",
+        "coq-rocq",
+        "repair-loop"
+      ],
       "related": [],
       "takeaway": "Introduces AutoRocq, an autonomous agent interacting iteratively with the Rocq proof assistant to verify SV-COMP benchmarks and Linux kernel modules."
     },
@@ -694,15 +1194,21 @@
       "id": "intent-formalization-grand-challenge",
       "kind": "paper",
       "title": "Intent Formalization: A Grand Challenge for Reliable Coding in the Age of AI Agents",
-      "authors": ["Shuvendu K. Lahiri"],
+      "authors": [
+        "Shuvendu K. Lahiri"
+      ],
       "year": 2026,
       "venue": "arXiv",
       "url": "https://arxiv.org/abs/2603.17150",
       "arxiv_id": "2603.17150",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2026-03-17",
+      "primary_category": "cs.SE",
       "theme": "formal-verification-vericoding",
-      "tags": ["formal-verification", "spec-completeness", "contracts"],
+      "tags": [
+        "formal-verification",
+        "spec-completeness",
+        "contracts"
+      ],
       "related": [],
       "takeaway": "Identifies translating informal human intent into validated formal specifications without circularity as the decisive reliability bottleneck once proofs scale."
     },
@@ -710,15 +1216,23 @@
       "id": "formal-verification-agent-skills",
       "kind": "paper",
       "title": "Methods for Formal Verification of Agent Skills: Three Layers Toward a Mechanically Checkable Capability-Containment Proof",
-      "authors": ["Alfredo Metere"],
+      "authors": [
+        "Alfredo Metere"
+      ],
       "year": 2026,
       "venue": "arXiv",
       "url": "https://arxiv.org/abs/2605.23951",
       "arxiv_id": "2605.23951",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2026-05-09",
+      "primary_category": "cs.AI",
       "theme": "formal-verification-vericoding",
-      "tags": ["formal-verification", "proof-carrying", "capabilities", "refinement-types", "smt"],
+      "tags": [
+        "formal-verification",
+        "proof-carrying",
+        "capabilities",
+        "refinement-types",
+        "smt"
+      ],
       "related": [],
       "takeaway": "Applies proof-carrying code directly to reusable agent skill manifests (SKILL.md), combining abstract interpretation, refinement types, and Z3 into capability-containment proofs."
     },
@@ -726,15 +1240,24 @@
       "id": "isolategpt",
       "kind": "paper",
       "title": "IsolateGPT: An Execution Isolation Architecture for LLM-Based Agentic Systems",
-      "authors": ["Yuhao Wu", "Franziska Roesner", "Tadayoshi Kohno", "Ning Zhang", "Umar Iqbal"],
+      "authors": [
+        "Yuhao Wu",
+        "Franziska Roesner",
+        "Tadayoshi Kohno",
+        "Ning Zhang",
+        "Umar Iqbal"
+      ],
       "year": 2025,
       "venue": "NDSS 2025",
       "url": "https://arxiv.org/abs/2403.04960",
       "arxiv_id": "2403.04960",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2024-03-08",
+      "primary_category": "cs.CR",
       "theme": "capabilities-effects-ifc-sandboxing",
-      "tags": ["sandbox", "capabilities"],
+      "tags": [
+        "sandbox",
+        "capabilities"
+      ],
       "related": [],
       "takeaway": "Introduces a hub-and-spoke execution-isolation architecture separating untrusted third-party LLM extensions into isolated spokes mediated by a privileged hub."
     },
@@ -742,15 +1265,31 @@
       "id": "camel-defeating-prompt-injections",
       "kind": "paper",
       "title": "Defeating Prompt Injections by Design",
-      "authors": ["Edoardo Debenedetti", "Ilia Shumailov", "Tianqi Fan", "Jamie Hayes", "Nicholas Carlini", "Daniel Fabian", "Christoph Kern", "Chongyang Shi", "Andreas Terzis", "Florian Tramèr"],
+      "authors": [
+        "Edoardo Debenedetti",
+        "Ilia Shumailov",
+        "Tianqi Fan",
+        "Jamie Hayes",
+        "Nicholas Carlini",
+        "Daniel Fabian",
+        "Christoph Kern",
+        "Chongyang Shi",
+        "Andreas Terzis",
+        "Florian Tramèr"
+      ],
       "year": 2025,
       "venue": "arXiv",
       "url": "https://arxiv.org/abs/2503.18813",
       "arxiv_id": "2503.18813",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2025-03-24",
+      "primary_category": "cs.CR",
       "theme": "capabilities-effects-ifc-sandboxing",
-      "tags": ["capabilities", "ifc-taint", "python-subset", "provenance"],
+      "tags": [
+        "capabilities",
+        "ifc-taint",
+        "python-subset",
+        "provenance"
+      ],
       "related": [],
       "takeaway": "Introduces CaMeL, compiling trusted user queries into restricted Python plans with value-level provenance capabilities while isolating untrusted data in a Quarantined LLM."
     },
@@ -758,15 +1297,27 @@
       "id": "progent-privilege-control",
       "kind": "paper",
       "title": "Progent: Securing AI Agents with Privilege Control",
-      "authors": ["Tianneng Shi", "Jingxuan He", "Zhun Wang", "Hongwei Li", "Linyu Wu", "Wenbo Guo", "Dawn Song"],
+      "authors": [
+        "Tianneng Shi",
+        "Jingxuan He",
+        "Zhun Wang",
+        "Hongwei Li",
+        "Linyu Wu",
+        "Wenbo Guo",
+        "Dawn Song"
+      ],
       "year": 2025,
       "venue": "arXiv",
       "url": "https://arxiv.org/abs/2504.11703",
       "arxiv_id": "2504.11703",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2025-04-16",
+      "primary_category": "cs.CR",
       "theme": "capabilities-effects-ifc-sandboxing",
-      "tags": ["policy-dsl", "capabilities", "smt"],
+      "tags": [
+        "policy-dsl",
+        "capabilities",
+        "smt"
+      ],
       "related": [],
       "takeaway": "Defines a programmable least-privilege policy DSL over tool calls and uses an SMT solver to enforce monotonic privilege confinement on dynamic policy updates."
     },
@@ -774,15 +1325,26 @@
       "id": "ace-security-architecture",
       "kind": "paper",
       "title": "ACE: A Security Architecture for LLM-Integrated App Systems",
-      "authors": ["Evan Li", "Tushin Mallick", "Evan Rose", "William Robertson", "Alina Oprea", "Cristina Nita-Rotaru"],
+      "authors": [
+        "Evan Li",
+        "Tushin Mallick",
+        "Evan Rose",
+        "William Robertson",
+        "Alina Oprea",
+        "Cristina Nita-Rotaru"
+      ],
       "year": 2026,
       "venue": "NDSS 2026",
       "url": "https://arxiv.org/abs/2504.20984",
       "arxiv_id": "2504.20984",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2025-04-29",
+      "primary_category": "cs.CR",
       "theme": "capabilities-effects-ifc-sandboxing",
-      "tags": ["ifc-taint", "capabilities", "sandbox"],
+      "tags": [
+        "ifc-taint",
+        "capabilities",
+        "sandbox"
+      ],
       "related": [],
       "takeaway": "Synthesizes an abstract plan strictly from trusted user intent, statically verifies IFC constraints over the concrete app plan, and enforces runtime capability barriers."
     },
@@ -790,15 +1352,28 @@
       "id": "fides-information-flow-control",
       "kind": "paper",
       "title": "Securing AI Agents with Information-Flow Control",
-      "authors": ["Manuel Costa", "Boris Köpf", "Aashish Kolluri", "Andrew Paverd", "Mark Russinovich", "Ahmed Salem", "Shruti Tople", "Lukas Wutschitz", "Santiago Zanella-Béguelin"],
+      "authors": [
+        "Manuel Costa",
+        "Boris Köpf",
+        "Aashish Kolluri",
+        "Andrew Paverd",
+        "Mark Russinovich",
+        "Ahmed Salem",
+        "Shruti Tople",
+        "Lukas Wutschitz",
+        "Santiago Zanella-Béguelin"
+      ],
       "year": 2025,
       "venue": "arXiv",
       "url": "https://arxiv.org/abs/2505.23643",
       "arxiv_id": "2505.23643",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2025-05-29",
+      "primary_category": "cs.CR",
       "theme": "capabilities-effects-ifc-sandboxing",
-      "tags": ["ifc-taint", "capabilities"],
+      "tags": [
+        "ifc-taint",
+        "capabilities"
+      ],
       "related": [],
       "takeaway": "Formalizes dynamic confidentiality/integrity lattice IFC for LLM planners in Microsoft's FIDES with selective variable hiding."
     },
@@ -806,15 +1381,34 @@
       "id": "design-patterns-securing-llm-agents",
       "kind": "paper",
       "title": "Design Patterns for Securing LLM Agents against Prompt Injections",
-      "authors": ["Luca Beurer-Kellner", "Beat Buesser", "Ana-Maria Creţu", "Edoardo Debenedetti", "Daniel Dobos", "Daniel Fabian", "Marc Fischer", "David Froelicher", "Kathrin Grosse", "Daniel Naeff", "Ezinwanne Ozoani", "Andrew Paverd", "Florian Tramèr", "Václav Volhejn"],
+      "authors": [
+        "Luca Beurer-Kellner",
+        "Beat Buesser",
+        "Ana-Maria Creţu",
+        "Edoardo Debenedetti",
+        "Daniel Dobos",
+        "Daniel Fabian",
+        "Marc Fischer",
+        "David Froelicher",
+        "Kathrin Grosse",
+        "Daniel Naeff",
+        "Ezinwanne Ozoani",
+        "Andrew Paverd",
+        "Florian Tramèr",
+        "Václav Volhejn"
+      ],
       "year": 2025,
       "venue": "arXiv",
       "url": "https://arxiv.org/abs/2506.08837",
       "arxiv_id": "2506.08837",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2025-06-10",
+      "primary_category": "cs.LG",
       "theme": "capabilities-effects-ifc-sandboxing",
-      "tags": ["capabilities", "ifc-taint", "sandbox"],
+      "tags": [
+        "capabilities",
+        "ifc-taint",
+        "sandbox"
+      ],
       "related": [],
       "takeaway": "Systematizes six architectural defense patterns (including Dual LLM, Plan-Then-Execute, and Code-Then-Execute) and analyzes security-vs.-utility trade-offs."
     },
@@ -822,15 +1416,22 @@
       "id": "deterministic-architectural-boundaries",
       "kind": "paper",
       "title": "Trustworthy Agentic AI Requires Deterministic Architectural Boundaries",
-      "authors": ["Manish Bhattarai", "Minh Vu"],
+      "authors": [
+        "Manish Bhattarai",
+        "Minh Vu"
+      ],
       "year": 2026,
       "venue": "arXiv",
       "url": "https://arxiv.org/abs/2602.09947",
       "arxiv_id": "2602.09947",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2026-02-10",
+      "primary_category": "cs.CR",
       "theme": "capabilities-effects-ifc-sandboxing",
-      "tags": ["ifc-taint", "capabilities", "sandbox"],
+      "tags": [
+        "ifc-taint",
+        "capabilities",
+        "sandbox"
+      ],
       "related": [],
       "takeaway": "Argues probabilistic alignment cannot guarantee authorization over flat token streams and proposes the Trinity Defense Architecture combining action calculus, IFC, and privilege separation."
     },
@@ -838,31 +1439,52 @@
       "id": "tracking-capabilities-for-safer-agents",
       "kind": "paper",
       "title": "Tracking Capabilities for Safer Agents",
-      "authors": ["Martin Odersky", "Yaoyu Zhao", "Yichen Xu", "Oliver Bračevac", "Cao Nguyen Pham"],
+      "authors": [
+        "Martin Odersky",
+        "Yaoyu Zhao",
+        "Yichen Xu",
+        "Oliver Bračevac",
+        "Cao Nguyen Pham"
+      ],
       "year": 2026,
       "venue": "CAIS 2026 (Best Paper)",
       "url": "https://arxiv.org/abs/2603.00991",
       "arxiv_id": "2603.00991",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2026-03-01",
+      "primary_category": "cs.AI",
       "theme": "capabilities-effects-ifc-sandboxing",
-      "tags": ["capabilities", "capture-checking", "effects"],
-      "related": ["tacit-epfl"],
+      "tags": [
+        "capabilities",
+        "capture-checking",
+        "effects"
+      ],
+      "related": [
+        "tacit-epfl"
+      ],
       "takeaway": "Demonstrates Scala 3 Capture Checking (EPFL TACIT) as a zero-trust agent harness statically enforcing lexical capability tracking and local purity around secrets."
     },
     {
       "id": "ghost-in-the-agent-neurotaint",
       "kind": "paper",
       "title": "Ghost in the Agent: Redefining Information Flow Tracking for LLM Agents",
-      "authors": ["Yuandao Cai", "Wensheng Tang", "Cheng Wen", "Shengchao Qin"],
+      "authors": [
+        "Yuandao Cai",
+        "Wensheng Tang",
+        "Cheng Wen",
+        "Shengchao Qin"
+      ],
       "year": 2026,
       "venue": "arXiv",
       "url": "https://arxiv.org/abs/2604.23374",
       "arxiv_id": "2604.23374",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2026-04-25",
+      "primary_category": "cs.CR",
       "theme": "capabilities-effects-ifc-sandboxing",
-      "tags": ["ifc-taint", "provenance", "benchmark"],
+      "tags": [
+        "ifc-taint",
+        "provenance",
+        "benchmark"
+      ],
       "related": [],
       "takeaway": "Exposes implicit semantic taint and cross-session memory leaks that evade syntactic IFC, introducing NeuroTaint and the 400-scenario TaintBench."
     },
@@ -870,15 +1492,21 @@
       "id": "sandlock-linux-agent-sandbox",
       "kind": "paper",
       "title": "Sandlock: Confining AI Agent Code with Unprivileged Linux Primitives",
-      "authors": ["Cong Wang", "Yusheng Zheng"],
+      "authors": [
+        "Cong Wang",
+        "Yusheng Zheng"
+      ],
       "year": 2026,
       "venue": "arXiv",
       "url": "https://arxiv.org/abs/2605.26298",
       "arxiv_id": "2605.26298",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2026-05-25",
+      "primary_category": "cs.CR",
       "theme": "capabilities-effects-ifc-sandboxing",
-      "tags": ["sandbox", "capabilities"],
+      "tags": [
+        "sandbox",
+        "capabilities"
+      ],
       "related": [],
       "takeaway": "Designs an unprivileged Linux sandbox (~5ms startup) pairing static kernel policies with HTTP-level supervision, TOCTOU-safe execve inspection, and reversible filesystem effects."
     },
@@ -886,15 +1514,25 @@
       "id": "appa-recoverable-ifc",
       "kind": "paper",
       "title": "APPA: Recoverable Information-Flow Control for Real-World LLM Agents",
-      "authors": ["Arseny Kravchenko", "Vadim Liventsev", "Innokentii Konstantinov", "Ildar Iskhakov", "Matvey Kukuy"],
+      "authors": [
+        "Arseny Kravchenko",
+        "Vadim Liventsev",
+        "Innokentii Konstantinov",
+        "Ildar Iskhakov",
+        "Matvey Kukuy"
+      ],
       "year": 2026,
       "venue": "arXiv",
       "url": "https://arxiv.org/abs/2607.24625",
       "arxiv_id": "2607.24625",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2026-07-27",
+      "primary_category": "cs.CR",
       "theme": "capabilities-effects-ifc-sandboxing",
-      "tags": ["ifc-taint", "policy-dsl", "mcp-native"],
+      "tags": [
+        "ifc-taint",
+        "policy-dsl",
+        "mcp-native"
+      ],
       "related": [],
       "takeaway": "Solves monotone taint poisoning at MCP gateways via gradual security typing and disposable tainted child trajectories exiting strictly through schema-attested channels."
     },
@@ -902,7 +1540,9 @@
       "id": "shoham-agent-oriented-programming-1993",
       "kind": "paper",
       "title": "Agent-oriented programming",
-      "authors": ["Yoav Shoham"],
+      "authors": [
+        "Yoav Shoham"
+      ],
       "year": 1993,
       "venue": "Artificial Intelligence 60(1):51-92",
       "url": "https://www.sciencedirect.com/science/article/pii/0004370293900349",
@@ -910,15 +1550,23 @@
       "submitted": null,
       "primary_category": null,
       "theme": "aop-classics",
-      "tags": ["classical-aop", "capabilities", "multi-agent"],
-      "related": ["agent-0"],
+      "tags": [
+        "classical-aop",
+        "capabilities",
+        "multi-agent"
+      ],
+      "related": [
+        "agent-0"
+      ],
       "takeaway": "Founding paper of AOP introducing AGENT-0, mentalistic agent state (beliefs, capabilities, commitments), and speech-act communication protocols."
     },
     {
       "id": "rao-agentspeak-l-1996",
       "kind": "paper",
       "title": "AgentSpeak(L): BDI Agents Speak Out in a Logical Computable Language",
-      "authors": ["Anand S. Rao"],
+      "authors": [
+        "Anand S. Rao"
+      ],
       "year": 1996,
       "venue": "MAAMAW 1996 (Springer LNAI)",
       "url": "https://link.springer.com/chapter/10.1007/BFb0031845",
@@ -926,15 +1574,24 @@
       "submitted": null,
       "primary_category": null,
       "theme": "aop-classics",
-      "tags": ["classical-aop", "bdi"],
-      "related": ["agentspeak-jason-jacamo"],
+      "tags": [
+        "classical-aop",
+        "bdi"
+      ],
+      "related": [
+        "agentspeak-jason-jacamo"
+      ],
       "takeaway": "Operationalizes Belief-Desire-Intention (BDI) modal logic into an executable reactive-plan programming language."
     },
     {
       "id": "bordini-jason-book-2007",
       "kind": "paper",
       "title": "Programming Multi-Agent Systems in AgentSpeak using Jason",
-      "authors": ["Rafael H. Bordini", "Jomi Fred Hübner", "Michael Wooldridge"],
+      "authors": [
+        "Rafael H. Bordini",
+        "Jomi Fred Hübner",
+        "Michael Wooldridge"
+      ],
       "year": 2007,
       "venue": "John Wiley & Sons (Book)",
       "url": "https://onlinelibrary.wiley.com/doi/book/10.1002/9780470061848",
@@ -942,23 +1599,40 @@
       "submitted": null,
       "primary_category": null,
       "theme": "aop-classics",
-      "tags": ["classical-aop", "bdi", "provenance", "multi-agent"],
-      "related": ["agentspeak-jason-jacamo"],
+      "tags": [
+        "classical-aop",
+        "bdi",
+        "provenance",
+        "multi-agent"
+      ],
+      "related": [
+        "agentspeak-jason-jacamo"
+      ],
       "takeaway": "Definitive reference on practical BDI programming in Jason, including provenance-annotated beliefs, speech acts, and plan-failure recovery."
     },
     {
       "id": "automatic-programming-llms-beyond",
       "kind": "paper",
       "title": "Automatic Programming: Large Language Models and Beyond",
-      "authors": ["Michael R. Lyu", "Baishakhi Ray", "Abhik Roychoudhury", "Shin Hwei Tan", "Patanamon Thongtanunam"],
+      "authors": [
+        "Michael R. Lyu",
+        "Baishakhi Ray",
+        "Abhik Roychoudhury",
+        "Shin Hwei Tan",
+        "Patanamon Thongtanunam"
+      ],
       "year": 2025,
       "venue": "ACM TOSEM 2025",
       "url": "https://arxiv.org/abs/2405.02213",
       "arxiv_id": "2405.02213",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2024-05-03",
+      "primary_category": "cs.SE",
       "theme": "surveys-vision",
-      "tags": ["survey", "formal-verification", "repair-loop"],
+      "tags": [
+        "survey",
+        "formal-verification",
+        "repair-loop"
+      ],
       "related": [],
       "takeaway": "Argues trustworthy automatic programming requires tightly coupling LLMs with static program analysis, automated program repair, and formal specifications."
     },
@@ -966,15 +1640,23 @@
       "id": "programming-with-trust-cacm",
       "kind": "paper",
       "title": "Agentic AI Software Engineers: Programming with Trust",
-      "authors": ["Abhik Roychoudhury", "Corina Pasareanu", "Michael Pradel", "Baishakhi Ray"],
+      "authors": [
+        "Abhik Roychoudhury",
+        "Corina Pasareanu",
+        "Michael Pradel",
+        "Baishakhi Ray"
+      ],
       "year": 2026,
       "venue": "Communications of the ACM (May 2026)",
       "url": "https://cacm.acm.org/opinion/agentic-ai-software-engineers-programming-with-trust/",
       "arxiv_id": "2502.13767",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2025-02-19",
+      "primary_category": "cs.SE",
       "theme": "surveys-vision",
-      "tags": ["survey", "formal-verification"],
+      "tags": [
+        "survey",
+        "formal-verification"
+      ],
       "related": [],
       "takeaway": "Positions programming with trust (combining coding agents with static analysis, testing, and formal verification) as software engineering's defining post-scale challenge."
     },
@@ -982,15 +1664,24 @@
       "id": "ai-agentic-programming-survey",
       "kind": "paper",
       "title": "AI Agentic Programming: A Survey of Techniques, Challenges, and Opportunities",
-      "authors": ["Huanting Wang", "Jingzhi Gong", "Huawei Zhang", "Jie Xu", "Zheng Wang"],
+      "authors": [
+        "Huanting Wang",
+        "Jingzhi Gong",
+        "Huawei Zhang",
+        "Jie Xu",
+        "Zheng Wang"
+      ],
       "year": 2025,
       "venue": "arXiv",
       "url": "https://arxiv.org/abs/2508.11126",
       "arxiv_id": "2508.11126",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2025-08-15",
+      "primary_category": "cs.SE",
       "theme": "surveys-vision",
-      "tags": ["survey", "repair-loop"],
+      "tags": [
+        "survey",
+        "repair-loop"
+      ],
       "related": [],
       "takeaway": "Surveys 141+ papers on autonomous coding agents, cataloging context management, tool/compiler feedback loops, and execution grounding frontiers."
     },
@@ -998,31 +1689,60 @@
       "id": "contemporary-agent-tech-vs-classic-mas",
       "kind": "paper",
       "title": "Contemporary Agent Technology: LLM-Driven Advancements vs Classic Multi-Agent Systems",
-      "authors": ["Costin Bădică", "Amelia Bădică", "Maria Ganzha", "Mirjana Ivanović", "Marcin Paprzycki", "Dan Selişteanu", "Zofia Wrona"],
+      "authors": [
+        "Costin Bădică",
+        "Amelia Bădică",
+        "Maria Ganzha",
+        "Mirjana Ivanović",
+        "Marcin Paprzycki",
+        "Dan Selişteanu",
+        "Zofia Wrona"
+      ],
       "year": 2025,
       "venue": "arXiv",
       "url": "https://arxiv.org/abs/2509.02515",
       "arxiv_id": "2509.02515",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2025-09-02",
+      "primary_category": "cs.MA",
       "theme": "surveys-vision",
-      "tags": ["survey", "classical-aop", "multi-agent", "bdi"],
-      "related": ["agent-0", "agentspeak-jason-jacamo", "jade-jadex"],
+      "tags": [
+        "survey",
+        "classical-aop",
+        "multi-agent",
+        "bdi"
+      ],
+      "related": [
+        "agent-0",
+        "agentspeak-jason-jacamo",
+        "jade-jadex"
+      ],
       "takeaway": "Compares modern LLM agent frameworks against three decades of classical MAS/AOP (BDI, FIPA-ACL, commitments, norms), showing what modern stacks rediscover or omit."
     },
     {
       "id": "beyond-pipelines-model-native-agents",
       "kind": "paper",
       "title": "Beyond Pipelines: A Survey of the Paradigm Shift toward Model-native Agentic AI",
-      "authors": ["Jitao Sang", "Jinlin Xiao", "Jiarun Han", "Jilin Chen", "Xiaoyi Chen", "Shuyu Wei", "Yongjie Sun", "Yuhang Wang"],
+      "authors": [
+        "Jitao Sang",
+        "Jinlin Xiao",
+        "Jiarun Han",
+        "Jilin Chen",
+        "Xiaoyi Chen",
+        "Shuyu Wei",
+        "Yongjie Sun",
+        "Yuhang Wang"
+      ],
       "year": 2025,
       "venue": "arXiv",
       "url": "https://arxiv.org/abs/2510.16720",
       "arxiv_id": "2510.16720",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2025-10-19",
+      "primary_category": "cs.AI",
       "theme": "surveys-vision",
-      "tags": ["survey", "workflow-dsl"],
+      "tags": [
+        "survey",
+        "workflow-dsl"
+      ],
       "related": [],
       "takeaway": "Analyzes the structural tension between externally scripted agent orchestration DSLs and outcome-driven RL models that internalize planning, tool use, and memory."
     },
@@ -1030,15 +1750,19 @@
       "id": "agentic-se-beyond-code",
       "kind": "paper",
       "title": "Toward Agentic Software Engineering Beyond Code: Framing Vision, Values, and Vocabulary",
-      "authors": ["Rashina Hoda"],
+      "authors": [
+        "Rashina Hoda"
+      ],
       "year": 2026,
       "venue": "ICSE 2026 AGENT Workshop",
       "url": "https://arxiv.org/abs/2510.19692",
       "arxiv_id": "2510.19692",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2025-10-22",
+      "primary_category": "cs.SE",
       "theme": "surveys-vision",
-      "tags": ["survey"],
+      "tags": [
+        "survey"
+      ],
       "related": [],
       "takeaway": "Proposes shared socio-technical vocabulary, values, and human-agent accountability principles for Agentic Software Engineering beyond raw code generation."
     },
@@ -1046,31 +1770,52 @@
       "id": "integrating-ml-into-bdi-agents",
       "kind": "paper",
       "title": "Integrating Machine Learning into Belief-Desire-Intention Agents: Current Advances and Open Challenges",
-      "authors": ["Andrea Agiollo", "Andrea Omicini"],
+      "authors": [
+        "Andrea Agiollo",
+        "Andrea Omicini"
+      ],
       "year": 2025,
       "venue": "arXiv",
       "url": "https://arxiv.org/abs/2510.20641",
       "arxiv_id": "2510.20641",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2025-10-23",
+      "primary_category": "cs.AI",
       "theme": "surveys-vision",
-      "tags": ["survey", "bdi", "classical-aop"],
-      "related": ["agentspeak-jason-jacamo"],
+      "tags": [
+        "survey",
+        "bdi",
+        "classical-aop"
+      ],
+      "related": [
+        "agentspeak-jason-jacamo"
+      ],
       "takeaway": "Systematizes 98 papers embedding ML/LLMs inside classical BDI rational agent loops for stronger explainability, verifiability, and safety."
     },
     {
       "id": "new-compiler-stack-llms-compilers",
       "kind": "paper",
       "title": "The New Compiler Stack: A Survey on the Synergy of LLMs and Compilers",
-      "authors": ["Shuoming Zhang", "Jiacheng Zhao", "Qiuchu Yu", "Chunwei Xia", "Zheng Wang", "Xiaobing Feng", "Huimin Cui"],
+      "authors": [
+        "Shuoming Zhang",
+        "Jiacheng Zhao",
+        "Qiuchu Yu",
+        "Chunwei Xia",
+        "Zheng Wang",
+        "Xiaobing Feng",
+        "Huimin Cui"
+      ],
       "year": 2026,
       "venue": "CCF Transactions on High Performance Computing",
       "url": "https://arxiv.org/abs/2601.02045",
       "arxiv_id": "2601.02045",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2026-01-05",
+      "primary_category": "cs.PL",
       "theme": "surveys-vision",
-      "tags": ["survey", "llvm", "formal-verification"],
+      "tags": [
+        "survey",
+        "llvm",
+        "formal-verification"
+      ],
       "related": [],
       "takeaway": "Maps bidirectional LLM-compiler synergy and identifies hybrid neuro-symbolic compiler stacks (LLM proposals checked by deterministic compiler verifiers) as the viable path forward."
     },
@@ -1078,15 +1823,28 @@
       "id": "attack-defense-landscape-agentic-ai",
       "kind": "paper",
       "title": "The Attack and Defense Landscape of Agentic AI: A Comprehensive Survey",
-      "authors": ["Juhee Kim", "Xiaoyuan Liu", "Zhun Wang", "Shi Qiu", "Bo Li", "Wenbo Guo", "Dawn Song"],
+      "authors": [
+        "Juhee Kim",
+        "Xiaoyuan Liu",
+        "Zhun Wang",
+        "Shi Qiu",
+        "Bo Li",
+        "Wenbo Guo",
+        "Dawn Song"
+      ],
       "year": 2026,
       "venue": "USENIX Security 2026",
       "url": "https://arxiv.org/abs/2603.11088",
       "arxiv_id": "2603.11088",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2026-03-11",
+      "primary_category": "cs.CR",
       "theme": "surveys-vision",
-      "tags": ["survey", "ifc-taint", "capabilities", "sandbox"],
+      "tags": [
+        "survey",
+        "ifc-taint",
+        "capabilities",
+        "sandbox"
+      ],
       "related": [],
       "takeaway": "SoK-style security map of agentic attacks (tool misuse, memory poisoning, multi-agent propagation) and system/language defenses (IFC, capabilities, sandboxing)."
     },
@@ -1094,15 +1852,25 @@
       "id": "human-interfaces-to-agent-interfaces",
       "kind": "paper",
       "title": "From Human Interfaces to Agent Interfaces: Rethinking Software Design in the Age of AI-Native Systems",
-      "authors": ["Shaolin Wang", "Yi Mei", "Haoyang Che", "He Jiang", "Shui Yu", "Ying Gu"],
+      "authors": [
+        "Shaolin Wang",
+        "Yi Mei",
+        "Haoyang Che",
+        "He Jiang",
+        "Shui Yu",
+        "Ying Gu"
+      ],
       "year": 2026,
       "venue": "arXiv",
       "url": "https://arxiv.org/abs/2603.20300",
       "arxiv_id": "2603.20300",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2026-03-19",
+      "primary_category": "cs.SE",
       "theme": "surveys-vision",
-      "tags": ["survey", "capabilities"],
+      "tags": [
+        "survey",
+        "capabilities"
+      ],
       "related": [],
       "takeaway": "Formalizes the shift from human GUIs/APIs to machine-interpretable, composable agent interfaces built around invocable capabilities."
     },
@@ -1110,15 +1878,20 @@
       "id": "agentic-software-paradigm",
       "kind": "paper",
       "title": "Agentic Software: How AI Agents Are Restructuring the Software Paradigm",
-      "authors": ["Zhenfeng Cao"],
+      "authors": [
+        "Zhenfeng Cao"
+      ],
       "year": 2026,
       "venue": "arXiv",
       "url": "https://arxiv.org/abs/2606.05608",
       "arxiv_id": "2606.05608",
-      "submitted": null,
-      "primary_category": null,
+      "submitted": "2026-06-04",
+      "primary_category": "cs.SE",
       "theme": "surveys-vision",
-      "tags": ["survey", "llm-native"],
+      "tags": [
+        "survey",
+        "llm-native"
+      ],
       "related": [],
       "takeaway": "Distinguishes traditional deterministic software from agentic software, where code becomes a dynamically synthesized resource and humans act as intent architects."
     },
@@ -1126,7 +1899,9 @@
       "id": "willison-dual-llm-pattern",
       "kind": "essay",
       "title": "The Dual LLM pattern for building AI assistants that can resist prompt injection",
-      "authors": ["Simon Willison"],
+      "authors": [
+        "Simon Willison"
+      ],
       "year": 2023,
       "venue": "simonwillison.net",
       "url": "https://simonwillison.net/2023/Apr/25/dual-llm-pattern/",
@@ -1134,7 +1909,11 @@
       "submitted": null,
       "primary_category": null,
       "theme": "essays-manifestos",
-      "tags": ["ifc-taint", "capabilities", "sandbox"],
+      "tags": [
+        "ifc-taint",
+        "capabilities",
+        "sandbox"
+      ],
       "related": [],
       "takeaway": "Proposes privilege separation between a Privileged LLM (plans/tools) and a tool-less Quarantined LLM handling untrusted text via symbolic handles."
     },
@@ -1142,7 +1921,12 @@
       "id": "sigplan-prompts-are-programs",
       "kind": "essay",
       "title": "Prompts are Programs",
-      "authors": ["Tommy Guy", "Peli de Halleux", "Reshabh K Sharma", "Ben Zorn"],
+      "authors": [
+        "Tommy Guy",
+        "Peli de Halleux",
+        "Reshabh K Sharma",
+        "Ben Zorn"
+      ],
       "year": 2024,
       "venue": "ACM SIGPLAN Blog",
       "url": "https://blog.sigplan.org/2024/10/22/prompts-are-programs/",
@@ -1150,7 +1934,10 @@
       "submitted": null,
       "primary_category": null,
       "theme": "essays-manifestos",
-      "tags": ["prompt-dsl", "llm-native"],
+      "tags": [
+        "prompt-dsl",
+        "llm-native"
+      ],
       "related": [],
       "takeaway": "Calls on the PL community to treat LLM prompts as first-class programs requiring static typing, modularity, versioned specs, testing, and compilers."
     },
@@ -1158,7 +1945,9 @@
       "id": "willison-lethal-trifecta",
       "kind": "essay",
       "title": "The lethal trifecta for AI agents: private data, untrusted content, and external communication",
-      "authors": ["Simon Willison"],
+      "authors": [
+        "Simon Willison"
+      ],
       "year": 2025,
       "venue": "simonwillison.net",
       "url": "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
@@ -1166,7 +1955,10 @@
       "submitted": null,
       "primary_category": null,
       "theme": "essays-manifestos",
-      "tags": ["ifc-taint", "capabilities"],
+      "tags": [
+        "ifc-taint",
+        "capabilities"
+      ],
       "related": [],
       "takeaway": "Articulates the foundational agent security invariant (private data + untrusted content + external communication) driving PL-level capability and IFC architectures."
     },
@@ -1174,7 +1966,15 @@
       "id": "sigplan-ai-models-need-vm",
       "kind": "essay",
       "title": "AI Models Need a Virtual Machine",
-      "authors": ["Shraddha Barke", "Betül Durak", "Dan Grossman", "Peli de Halleux", "Emre Kıcıman", "Reshabh K Sharma", "Ben Zorn"],
+      "authors": [
+        "Shraddha Barke",
+        "Betül Durak",
+        "Dan Grossman",
+        "Peli de Halleux",
+        "Emre Kıcıman",
+        "Reshabh K Sharma",
+        "Ben Zorn"
+      ],
       "year": 2025,
       "venue": "ACM SIGPLAN Blog",
       "url": "https://blog.sigplan.org/2025/08/29/ai-models-need-a-virtual-machine/",
@@ -1182,7 +1982,10 @@
       "submitted": null,
       "primary_category": null,
       "theme": "essays-manifestos",
-      "tags": ["sandbox", "capabilities"],
+      "tags": [
+        "sandbox",
+        "capabilities"
+      ],
       "related": [],
       "takeaway": "Argues ad-hoc agent harnesses must evolve into a standardized governed Virtual Machine providing OS-grade isolation, access control, and portability around LLM inference."
     },
@@ -1190,7 +1993,9 @@
       "id": "nedelcu-pls-age-of-ai-agents",
       "kind": "essay",
       "title": "Programming Languages in the Age of AI Agents",
-      "authors": ["Alexandru Nedelcu"],
+      "authors": [
+        "Alexandru Nedelcu"
+      ],
       "year": 2025,
       "venue": "alexn.org",
       "url": "https://alexn.org/blog/2025/11/16/programming-languages-in-the-age-of-ai-agents/",
@@ -1198,7 +2003,10 @@
       "submitted": null,
       "primary_category": null,
       "theme": "essays-manifestos",
-      "tags": ["formal-verification", "repair-loop"],
+      "tags": [
+        "formal-verification",
+        "repair-loop"
+      ],
       "related": [],
       "takeaway": "Counters Python-monoculture fears by arguing expressive static type systems shrink agent feedback loops and raise post-compile confidence."
     },
@@ -1206,7 +2014,9 @@
       "id": "kleppmann-ai-formal-verification",
       "kind": "essay",
       "title": "Prediction: AI will make formal verification go mainstream",
-      "authors": ["Martin Kleppmann"],
+      "authors": [
+        "Martin Kleppmann"
+      ],
       "year": 2025,
       "venue": "martin.kleppmann.com",
       "url": "https://martin.kleppmann.com/2025/12/08/ai-formal-verification.html",
@@ -1214,15 +2024,26 @@
       "submitted": null,
       "primary_category": null,
       "theme": "essays-manifestos",
-      "tags": ["formal-verification", "lean", "verus", "dafny"],
-      "related": ["lean4", "verus", "dafny"],
+      "tags": [
+        "formal-verification",
+        "lean",
+        "verus",
+        "dafny"
+      ],
+      "related": [
+        "lean4",
+        "verus",
+        "dafny"
+      ],
       "takeaway": "Predicts LLMs will invert formal-methods economics by automating proof labor while incorruptible proof assistants replace manual line-by-line code review."
     },
     {
       "id": "ronacher-language-for-agents",
       "kind": "essay",
       "title": "A Language For Agents",
-      "authors": ["Armin Ronacher"],
+      "authors": [
+        "Armin Ronacher"
+      ],
       "year": 2026,
       "venue": "lucumr.pocoo.org",
       "url": "https://lucumr.pocoo.org/2026/2/9/a-language-for-agents/",
@@ -1230,15 +2051,22 @@
       "submitted": null,
       "primary_category": null,
       "theme": "essays-manifestos",
-      "tags": ["canonical-syntax", "repair-loop"],
-      "related": ["roc"],
+      "tags": [
+        "canonical-syntax",
+        "repair-loop"
+      ],
+      "related": [
+        "roc"
+      ],
       "takeaway": "Enumerates concrete agent-friendly PL traits (local reasoning, greppable context-free syntax, Result types, minimal diffs) vs. anti-patterns (heavy macros, barrel files)."
     },
     {
       "id": "akita-best-pl-for-llms",
       "kind": "essay",
       "title": "AI Agents: What Would Be the Best Programming Language for LLMs?",
-      "authors": ["Fabio Akita"],
+      "authors": [
+        "Fabio Akita"
+      ],
       "year": 2026,
       "venue": "akitaonrails.com",
       "url": "https://akitaonrails.com/en/2026/02/09/ai-agents-best-programming-language-for-llms/",
@@ -1246,7 +2074,10 @@
       "submitted": null,
       "primary_category": null,
       "theme": "essays-manifestos",
-      "tags": ["ast-first", "formal-verification"],
+      "tags": [
+        "ast-first",
+        "formal-verification"
+      ],
       "related": [],
       "takeaway": "Contrasts human ergonomics with LLM optimality, arguing an ideal LLM language resembles an explicit, strongly typed, immutable AST-like representation."
     },
@@ -1254,7 +2085,9 @@
       "id": "seemann-pls-for-ai",
       "kind": "essay",
       "title": "Programming languages for AI",
-      "authors": ["Mark Seemann"],
+      "authors": [
+        "Mark Seemann"
+      ],
       "year": 2026,
       "venue": "blog.ploeh.dk",
       "url": "https://blog.ploeh.dk/2026/03/30/programming-languages-for-ai/",
@@ -1262,7 +2095,9 @@
       "submitted": null,
       "primary_category": null,
       "theme": "essays-manifestos",
-      "tags": ["formal-verification"],
+      "tags": [
+        "formal-verification"
+      ],
       "related": [],
       "takeaway": "Rebuts claims that LLMs should emit assembly directly, arguing high-level languages provide portability plus mechanical static type and verification guardrails."
     },
@@ -1270,7 +2105,11 @@
       "id": "sigplan-repos-knowledge-factories",
       "kind": "essay",
       "title": "Repositories Are Human/Agent Knowledge Factories",
-      "authors": ["Peli de Halleux", "Don Syme", "Ben Zorn"],
+      "authors": [
+        "Peli de Halleux",
+        "Don Syme",
+        "Ben Zorn"
+      ],
       "year": 2026,
       "venue": "ACM SIGPLAN Blog",
       "url": "https://blog.sigplan.org/2026/04/21/repositories-are-human-agent-knowledge-factories/",
@@ -1278,7 +2117,10 @@
       "submitted": null,
       "primary_category": null,
       "theme": "essays-manifestos",
-      "tags": ["formal-verification", "repair-loop"],
+      "tags": [
+        "formal-verification",
+        "repair-loop"
+      ],
       "related": [],
       "takeaway": "Argues repositories must become structured human-agent knowledge bases with machine-readable invariants, specifications, and verification feedback loops."
     },
@@ -1286,7 +2128,9 @@
       "id": "valim-evolving-pls-ai-era",
       "kind": "essay",
       "title": "Evolving programming languages in the AI era",
-      "authors": ["José Valim"],
+      "authors": [
+        "José Valim"
+      ],
       "year": 2026,
       "venue": "Dashbit Blog",
       "url": "https://dashbit.co/blog/evolving-ai-era",
@@ -1294,7 +2138,10 @@
       "submitted": null,
       "primary_category": null,
       "theme": "essays-manifestos",
-      "tags": ["graph-native", "repair-loop"],
+      "tags": [
+        "graph-native",
+        "repair-loop"
+      ],
       "related": [],
       "takeaway": "Identifies three shifts in PL priorities for coding agents: stronger compiler guarantees, queryable program databases over interactive LSPs, and rich runtime observability."
     },
@@ -1302,7 +2149,11 @@
       "id": "anthropic-theorem-formal-verification",
       "kind": "essay",
       "title": "LLMs are making formal software verification feasible at a much larger scale",
-      "authors": ["Keane Lucas", "Anthropic Frontier Red Team", "Theorem"],
+      "authors": [
+        "Keane Lucas",
+        "Anthropic Frontier Red Team",
+        "Theorem"
+      ],
       "year": 2026,
       "venue": "anthropic.com",
       "url": "https://www.anthropic.com/research/formal-verification",
@@ -1310,7 +2161,10 @@
       "submitted": null,
       "primary_category": null,
       "theme": "essays-manifestos",
-      "tags": ["formal-verification", "proof-carrying"],
+      "tags": [
+        "formal-verification",
+        "proof-carrying"
+      ],
       "related": [],
       "takeaway": "Documents production formal verification of memory/crash safety at compiled RISC-V assembly level across 123 open-source libraries, finding bugs missed by trillions of tests."
     },
@@ -1318,7 +2172,9 @@
       "id": "sigplan-whats-going-on-verification",
       "kind": "essay",
       "title": "What's going on with program verification?",
-      "authors": ["Noam Zilberstein"],
+      "authors": [
+        "Noam Zilberstein"
+      ],
       "year": 2026,
       "venue": "ACM SIGPLAN Blog",
       "url": "https://blog.sigplan.org/2026/11/17/whats-going-on-with-program-verification/",
@@ -1326,7 +2182,10 @@
       "submitted": null,
       "primary_category": null,
       "theme": "essays-manifestos",
-      "tags": ["formal-verification", "survey"],
+      "tags": [
+        "formal-verification",
+        "survey"
+      ],
       "related": [],
       "takeaway": "Analyzes the 2026 industrial surge in AI-powered formal verification across Theorem, Harmonic, &Truth, and Anthropic."
     },
@@ -1334,7 +2193,9 @@
       "id": "agentlanguages-dev-index",
       "kind": "essay",
       "title": "agentlanguages.dev - Programming languages designed for AI agents to write",
-      "authors": ["Community Catalog / Negroni Venture Studios"],
+      "authors": [
+        "Community Catalog / Negroni Venture Studios"
+      ],
       "year": 2026,
       "venue": "agentlanguages.dev",
       "url": "https://agentlanguages.dev/",
@@ -1342,7 +2203,9 @@
       "submitted": null,
       "primary_category": null,
       "theme": "essays-manifestos",
-      "tags": ["survey"],
+      "tags": [
+        "survey"
+      ],
       "related": [],
       "takeaway": "Catalogs 52 nascent agent-designed languages and frames the field's split across syntactic/representational, verification/semantic, and orchestration camps."
     },
@@ -1350,7 +2213,9 @@
       "id": "tornhill-case-for-clojure",
       "kind": "essay",
       "title": "What Makes a Programming Language AI-First? My Case for Clojure",
-      "authors": ["Adam Tornhill"],
+      "authors": [
+        "Adam Tornhill"
+      ],
       "year": 2026,
       "venue": "Substack",
       "url": "https://adamtornhill.substack.com/p/what-makes-a-programming-language",
@@ -1358,7 +2223,9 @@
       "submitted": null,
       "primary_category": null,
       "theme": "essays-manifestos",
-      "tags": ["token-efficient"],
+      "tags": [
+        "token-efficient"
+      ],
       "related": [],
       "takeaway": "Argues for optimizing the joint human-agent loop with Clojure's immutability, homoiconic S-expressions, compact context footprint, and instant REPL feedback."
     },
@@ -1366,7 +2233,9 @@
       "id": "danilafe-mainstream-verifiable-language",
       "kind": "essay",
       "title": "So You Want to Build a Mainstream Formally Verifiable Language",
-      "authors": ["Daniel (danilafe)"],
+      "authors": [
+        "Daniel (danilafe)"
+      ],
       "year": 2026,
       "venue": "danilafe.com",
       "url": "https://danilafe.com/blog/verifiable_language/",
@@ -1374,9 +2243,1673 @@
       "submitted": null,
       "primary_category": null,
       "theme": "essays-manifestos",
-      "tags": ["formal-verification", "smt", "dependent-types"],
+      "tags": [
+        "formal-verification",
+        "smt",
+        "dependent-types"
+      ],
       "related": [],
       "takeaway": "Technical design guide mapping trade-offs across logical foundations (SMT vs. dependent types vs. separation logic), proof automation, and gradual verification adoption."
+    },
+    {
+      "id": "airlock-hardware-sandbox-rogue-agents",
+      "kind": "paper",
+      "title": "Airlock: Robust Sandboxing and Governance of Rogue Agents",
+      "authors": [
+        "Sina Abdollahi",
+        "Amir Al Sadi",
+        "Marios Kogias",
+        "Hamed Haddadi",
+        "Adrien Ghosn",
+        "Antoine Delignat-Lavaud",
+        "Manuel Costa",
+        "Mark Russinovich"
+      ],
+      "year": 2026,
+      "venue": "arXiv:2611.31010",
+      "url": "https://arxiv.org/abs/2611.31010",
+      "arxiv_id": "2611.31010",
+      "submitted": "2026-11-23",
+      "primary_category": "cs.CR",
+      "theme": "capabilities-effects-ifc-sandboxing",
+      "tags": [
+        "sandbox",
+        "audit-trail",
+        "capabilities"
+      ],
+      "related": [],
+      "takeaway": "Introduces Airlock, pairing each agent VM with an Arm-CCA hardware-isolated Airlock VM that mediates all storage/network I/O without host involvement and produces tamper-proof audit logs."
+    },
+    {
+      "id": "dynamic-datalog-action-lang",
+      "kind": "paper",
+      "title": "Cache the Knowledge, Not Just the Prompt: Dynamic Datalog as the Action Language for LLM Agents",
+      "authors": [
+        "Bruno Rucy Carneiro Alves de Lima",
+        "Victor Henrique Cabral Pinheiro"
+      ],
+      "year": 2026,
+      "venue": "AICCC 2026",
+      "url": "https://arxiv.org/abs/2611.29709",
+      "arxiv_id": "2611.29709",
+      "submitted": "2026-11-22",
+      "primary_category": "cs.PL",
+      "theme": "language-designs-calculi",
+      "tags": [
+        "llm-native",
+        "token-efficient",
+        "workflow-dsl"
+      ],
+      "related": [],
+      "takeaway": "Equips LLM agents with a dynamic Datalog REPL as their action language, pairing prompt caching with incremental rule/fact reuse to cut output tokens by 23-82% over SQL and Python baselines."
+    },
+    {
+      "id": "sightline-data-flow-summaries",
+      "kind": "paper",
+      "title": "Sightline: Calibrated Data-Flow Summaries for LLM-Integrated Applications",
+      "authors": [
+        "Zihao Xu",
+        "Yuekang Li",
+        "Ruitao Feng",
+        "Haifeng Shen"
+      ],
+      "year": 2026,
+      "venue": "arXiv:2611.26221",
+      "url": "https://arxiv.org/abs/2611.26221",
+      "arxiv_id": "2611.26221",
+      "submitted": "2026-11-19",
+      "primary_category": "cs.PL",
+      "theme": "capabilities-effects-ifc-sandboxing",
+      "tags": [
+        "ifc-taint",
+        "provenance"
+      ],
+      "related": [],
+      "takeaway": "Proves in Lean 4 that prompt placeholders flow to transformer outputs only via attention reads and builds Sightline to prune 44-66% of spurious IFC taint labels across NL/PL boundaries in one forward pass."
+    },
+    {
+      "id": "tether-verified-stateful-policy",
+      "kind": "paper",
+      "title": "Tether: Verified Stateful Policy Engine for System-Level Monitoring of Agents",
+      "authors": [
+        "Meghana Aparna Sistla",
+        "Alaia Solko-Breslin",
+        "Somesh Jha",
+        "Aditya Kanade",
+        "Krishnamurthy Dj Dvijotham"
+      ],
+      "year": 2026,
+      "venue": "arXiv:2611.25599",
+      "url": "https://arxiv.org/abs/2611.25599",
+      "arxiv_id": "2611.25599",
+      "submitted": "2026-11-19",
+      "primary_category": "cs.CR",
+      "theme": "capabilities-effects-ifc-sandboxing",
+      "tags": [
+        "policy-dsl",
+        "formal-verification",
+        "sandbox"
+      ],
+      "related": [],
+      "takeaway": "Presents Tether, executing agent shell actions in ephemeral sandboxes to infer syscall semantics and enforce Lean-4-verified stateful IFC and access policies with 100% attack blocking and <5% false positives."
+    },
+    {
+      "id": "control-flow-integrity-agent-skills",
+      "kind": "paper",
+      "title": "Guarding the Kingdom of Skill-Based Agents in the AI Dynasty of Computation: Control-Flow Integrity for Agent Skills",
+      "authors": [
+        "Bonan Ruan",
+        "Yuhao Sun",
+        "Jiahao Liu",
+        "Qixiao Lin",
+        "Jian Mao",
+        "Zhenkai Liang"
+      ],
+      "year": 2026,
+      "venue": "arXiv:2611.24185",
+      "url": "https://arxiv.org/abs/2611.24185",
+      "arxiv_id": "2611.24185",
+      "submitted": "2026-11-18",
+      "primary_category": "cs.CR",
+      "theme": "capabilities-effects-ifc-sandboxing",
+      "tags": [
+        "sandbox",
+        "policy-dsl",
+        "capabilities"
+      ],
+      "related": [],
+      "takeaway": "Introduces SkillCFI, compiling procedural agent skills into deterministic runtime CFI contracts that block all 240 tested order/validation violations and reject unenforceable public skills with diagnostic guidance."
+    },
+    {
+      "id": "compcert4lean-verified-compiler",
+      "kind": "paper",
+      "title": "CompCert4Lean: Porting a Verified C Compiler to Lean in Six Weeks with Parallel Coding Agents",
+      "authors": [
+        "Cong Wang",
+        "Zhiyang Chen",
+        "Fan Long",
+        "Martin Rinard"
+      ],
+      "year": 2026,
+      "venue": "arXiv:2611.21084",
+      "url": "https://arxiv.org/abs/2611.21084",
+      "arxiv_id": "2611.21084",
+      "submitted": "2026-11-16",
+      "primary_category": "cs.PL",
+      "theme": "formal-verification-vericoding",
+      "tags": [
+        "formal-verification",
+        "lean",
+        "proof-carrying"
+      ],
+      "related": [
+        "lean4"
+      ],
+      "takeaway": "Ports CompCert 3.17's verified C-to-x86-64 compiler core from Rocq to Lean in six weeks using parallel coding agents, discharging all 4,908 proof obligations without project-specific axioms."
+    },
+    {
+      "id": "flowplan-token-cost-abstraction",
+      "kind": "paper",
+      "title": "FlowPlan: Reducing the Token Cost of Coding Agents with Abstraction-Guided Planning and Verification",
+      "authors": [
+        "Melika Sepidband",
+        "Jiho Shin",
+        "Song Wang",
+        "Hadi Hemmati"
+      ],
+      "year": 2026,
+      "venue": "arXiv:2611.13241",
+      "url": "https://arxiv.org/abs/2611.13241",
+      "arxiv_id": "2611.13241",
+      "submitted": "2026-11-09",
+      "primary_category": "cs.SE",
+      "theme": "token-efficiency-empirical",
+      "tags": [
+        "token-efficient",
+        "graph-native",
+        "formal-verification"
+      ],
+      "related": [],
+      "takeaway": "Reduces coding-agent token consumption by 24-68% across SWE-bench and SecBench without hurting resolution rates by planning and verifying edits over per-function control- and data-flow graph deltas."
+    },
+    {
+      "id": "relative-security-prompt-injection-mechanised",
+      "kind": "paper",
+      "title": "On the Relative Security of Prompt Injection: Mechanised Definitions, Defences and Verdicts for LLM Agents",
+      "authors": [
+        "Brijesh Dongol"
+      ],
+      "year": 2026,
+      "venue": "arXiv:2611.11506",
+      "url": "https://arxiv.org/abs/2611.11506",
+      "arxiv_id": "2611.11506",
+      "submitted": "2026-11-08",
+      "primary_category": "cs.CR",
+      "theme": "capabilities-effects-ifc-sandboxing",
+      "tags": [
+        "ifc-taint",
+        "formal-verification"
+      ],
+      "related": [],
+      "takeaway": "Adapts relative security from speculative execution into PlanTERS (mechanized in Isabelle/HOL), proving a fence theorem and analyzing budgets, approvals, loops, and dual-LLM defenses against prompt injection."
+    },
+    {
+      "id": "limits-of-ifc-enforcement-agents",
+      "kind": "paper",
+      "title": "The Limits of Information-Flow Control Enforcement for Agentic Systems",
+      "authors": [
+        "Jonathan Gregory",
+        "Kyle Domico",
+        "Kunyang Li",
+        "Jean-Charles Noirot Ferrand",
+        "Patrick McDaniel"
+      ],
+      "year": 2026,
+      "venue": "arXiv:2611.10395",
+      "url": "https://arxiv.org/abs/2611.10395",
+      "arxiv_id": "2611.10395",
+      "submitted": "2026-11-07",
+      "primary_category": "cs.CR",
+      "theme": "capabilities-effects-ifc-sandboxing",
+      "tags": [
+        "ifc-taint",
+        "capabilities"
+      ],
+      "related": [],
+      "takeaway": "Quantifies how agent graph topology, scale, and tool allocation drive monotonic label creep (|rho| up to 0.96), proving system design alone cannot eliminate IFC utility loss without principled declassification."
+    },
+    {
+      "id": "verified-but-vacuous-failure-surfaces",
+      "kind": "paper",
+      "title": "Verified but Vacuous: Three Failure Surfaces of LLM-Driven Verified Code Generation",
+      "authors": [
+        "Aditya Vempaty",
+        "Himaneesh Sompalle",
+        "Manan Tayal",
+        "Mowafak Allaham",
+        "Prasenjit Dey",
+        "Ashish Jagmohan",
+        "Ravi Kokku"
+      ],
+      "year": 2026,
+      "venue": "arXiv:2611.05590",
+      "url": "https://arxiv.org/abs/2611.05590",
+      "arxiv_id": "2611.05590",
+      "submitted": "2026-11-03",
+      "primary_category": "cs.AI",
+      "theme": "formal-verification-vericoding",
+      "tags": [
+        "formal-verification",
+        "spec-completeness",
+        "contracts"
+      ],
+      "related": [],
+      "takeaway": "Separates verified code generation into verifier acceptance, syntactic spec binding, and semantic fidelity, showing a 99.1%-verified Dafny pipeline had only 1.9% non-vacuous spec-bound proofs."
+    },
+    {
+      "id": "dsl-bench-llm-code-gen",
+      "kind": "paper",
+      "title": "DSL-Bench: Evaluating and Explaining LLM Code Generation Across Domain-Specific Languages",
+      "authors": [
+        "Zihan Zhou",
+        "Mingxi Ye",
+        "Yan Gao",
+        "Guipeng Wei",
+        "Zibin Zheng"
+      ],
+      "year": 2026,
+      "venue": "arXiv:2611.05168",
+      "url": "https://arxiv.org/abs/2611.05168",
+      "arxiv_id": "2611.05168",
+      "submitted": "2026-11-03",
+      "primary_category": "cs.SE",
+      "theme": "token-efficiency-empirical",
+      "tags": [
+        "benchmark",
+        "canonical-syntax"
+      ],
+      "related": [],
+      "takeaway": "Evaluates 7 LLMs across 18 executable DSLs with syntax and semantic oracles, finding 31.4% syntax vs. 11.6% semantic pass rates with 77% of variance driven by DSL knowledge demand rather than model choice."
+    },
+    {
+      "id": "agentcap-capability-runtime-auth",
+      "kind": "paper",
+      "title": "AgentCap: Capability-Based Runtime Authorization for Secure LLM Agent Execution",
+      "authors": [
+        "Aravinda Kashyap Kabbinamakki Suresh",
+        "Peng Gao"
+      ],
+      "year": 2026,
+      "venue": "NeurIPS 2026 Workshop (Agents in the Wild)",
+      "url": "https://arxiv.org/abs/2611.00729",
+      "arxiv_id": "2611.00729",
+      "submitted": "2026-10-31",
+      "primary_category": "cs.CR",
+      "theme": "capabilities-effects-ifc-sandboxing",
+      "tags": [
+        "capabilities",
+        "policy-dsl",
+        "sandbox"
+      ],
+      "related": [],
+      "takeaway": "Presents AgentCap, externalizing tool authorization into an MCP policy wrapper that issues short-lived, budget-bounded, strictly attenuable capability tokens achieving 0% ASR across AgentDojo and InjecAgent."
+    },
+    {
+      "id": "agdecode-attribute-grammar-decoding",
+      "kind": "paper",
+      "title": "AGDecode: Semantic Attribute Grammar Derivatives for Safety-Constrained Decoding of Large Language Models",
+      "authors": [
+        "Rajan Maghera",
+        "Asher Tempest Arya",
+        "Aren A. Babikian",
+        "Marsha Chechik",
+        "Maryam Mehri Dehnavi"
+      ],
+      "year": 2026,
+      "venue": "arXiv:2610.36105",
+      "url": "https://arxiv.org/abs/2610.36105",
+      "arxiv_id": "2610.36105",
+      "submitted": "2026-10-26",
+      "primary_category": "cs.SE",
+      "theme": "constrained-type-directed-decoding",
+      "tags": [
+        "constrained-decoding",
+        "grammar",
+        "type-directed-decoding"
+      ],
+      "related": [],
+      "takeaway": "Introduces AGDecode, a Rocq-mechanized semantic constrained decoding framework using attribute-grammar derivatives over partial ASTs discharged by SMT/CHC solvers to guarantee null-pointer and div-by-zero safety."
+    },
+    {
+      "id": "flashscript-neuro-symbolic-workflows",
+      "kind": "paper",
+      "title": "FlashScript: Compiling Recurring Agent Workflows into Reusable Neuro-Symbolic Programs",
+      "authors": [
+        "Sadra Sabouri",
+        "Hosein Hasanbeig",
+        "Adam Sage",
+        "Shreya Sinha",
+        "Cale Darling",
+        "Ashish Tiwari",
+        "Katie Garms",
+        "Souti Chattopadhyay",
+        "Sumit Gulwani"
+      ],
+      "year": 2026,
+      "venue": "arXiv:2610.33876",
+      "url": "https://arxiv.org/abs/2610.33876",
+      "arxiv_id": "2610.33876",
+      "submitted": "2026-10-24",
+      "primary_category": "cs.HC",
+      "theme": "language-designs-calculi",
+      "tags": [
+        "workflow-dsl",
+        "token-efficient",
+        "deterministic-replay"
+      ],
+      "related": [],
+      "takeaway": "Compiles recurring agent trajectories into deterministic reusable neuro-symbolic programs that localize model judgment calls, cutting input tokens by ~70x and eliminating run-to-run drift."
+    },
+    {
+      "id": "responsibility-boundaries-agentic-systems",
+      "kind": "paper",
+      "title": "Responsibility Boundaries for Agentic Systems: A Comparative Evaluation of Probabilistic Agentic Programming",
+      "authors": [
+        "Khadim Lo",
+        "Soukaina Alaoui Ismaili",
+        "Jean-Sébastien Dessureault"
+      ],
+      "year": 2026,
+      "venue": "arXiv:2610.33312",
+      "url": "https://arxiv.org/abs/2610.33312",
+      "arxiv_id": "2610.33312",
+      "submitted": "2026-10-23",
+      "primary_category": "cs.SE",
+      "theme": "surveys-vision",
+      "tags": [
+        "probabilistic",
+        "survey",
+        "contracts"
+      ],
+      "related": [],
+      "takeaway": "Compares Probabilistic Agentic Programming (Touba) against classical AOP/BDI and workflow languages across seven dimensions, formalizing a mediation kernel connecting mandate, authority, effects, and evidence."
+    },
+    {
+      "id": "spides-ifc-browser-agents",
+      "kind": "paper",
+      "title": "SPIDES: Information-Flow Control for Browser Agents",
+      "authors": [
+        "Egor Zverev",
+        "Juhee Kim",
+        "Leon Trampert",
+        "Boris Köpf",
+        "Aashish Kolluri",
+        "Shruti Tople",
+        "Santiago Zanella-Béguelin"
+      ],
+      "year": 2026,
+      "venue": "arXiv:2610.24277",
+      "url": "https://arxiv.org/abs/2610.24277",
+      "arxiv_id": "2610.24277",
+      "submitted": "2026-10-16",
+      "primary_category": "cs.CR",
+      "theme": "capabilities-effects-ifc-sandboxing",
+      "tags": [
+        "ifc-taint",
+        "sandbox"
+      ],
+      "related": [],
+      "takeaway": "Introduces Microsoft's SPIDES, gating browser-agent actions via element-level HTML confidentiality and integrity labels propagated across origins to achieve 0% attack success rate by design."
+    },
+    {
+      "id": "delegateguard-purpose-bound-capabilities",
+      "kind": "paper",
+      "title": "DelegateGuard: Purpose-Bound Capabilities for Delegated LLM Agent Workflows",
+      "authors": [
+        "Phat T. Tran-Truong",
+        "Ha Vo",
+        "Nhut Tran",
+        "Khang Vo",
+        "Thai-Minh Truong"
+      ],
+      "year": 2026,
+      "venue": "SecAssure@ESORICS 2026",
+      "url": "https://arxiv.org/abs/2610.16005",
+      "arxiv_id": "2610.16005",
+      "submitted": "2026-10-12",
+      "primary_category": "cs.CR",
+      "theme": "capabilities-effects-ifc-sandboxing",
+      "tags": [
+        "capabilities",
+        "multi-agent",
+        "policy-dsl"
+      ],
+      "related": [],
+      "takeaway": "Presents DelegateGuard, a reference monitor converting user authorization into attenuable, revocable purpose-bound capabilities across multi-agent delegation graphs with microsecond overhead."
+    },
+    {
+      "id": "api-secrets-vault-execution-boundary",
+      "kind": "paper",
+      "title": "API Secrets Should Never Become Tokens in the LLM's Vocabulary: A Threat Analysis of API Credential Handling in LLM Agent Systems and an Empirical Evaluation of a Vault-Mediated Execution Boundary",
+      "authors": [
+        "Patrick Kenney",
+        "Hadi Ahmadi",
+        "Denis Lusson",
+        "Donald Nguyen",
+        "Gurbinder Gill"
+      ],
+      "year": 2026,
+      "venue": "arXiv:2609.33371",
+      "url": "https://arxiv.org/abs/2609.33371",
+      "arxiv_id": "2609.33371",
+      "submitted": "2026-09-27",
+      "primary_category": "cs.CR",
+      "theme": "capabilities-effects-ifc-sandboxing",
+      "tags": [
+        "capabilities",
+        "sandbox",
+        "ifc-taint"
+      ],
+      "related": [],
+      "takeaway": "Formalizes API-credential leakage through LLM contexts and evaluates a vault-mediated execution boundary where models emit opaque connector IDs while trusted infrastructure injects secrets outside the token stream."
+    },
+    {
+      "id": "agents-as-software-pl-agenda",
+      "kind": "paper",
+      "title": "Agents as Software: A Programming Languages Agenda for Agent Reliability",
+      "authors": [
+        "Shraddha Barke",
+        "Adithya Murali"
+      ],
+      "year": 2026,
+      "venue": "Onward! at SPLASH 2026",
+      "url": "https://arxiv.org/abs/2609.32198",
+      "arxiv_id": "2609.32198",
+      "submitted": "2026-09-26",
+      "primary_category": "cs.PL",
+      "theme": "surveys-vision",
+      "tags": [
+        "survey",
+        "effects",
+        "capabilities",
+        "formal-verification"
+      ],
+      "related": [],
+      "takeaway": "Sets out an Onward! 2026 programming-languages research agenda recasting scattered prompts, tools, memories, and traces as programmable software artifacts that can be specified, checked, and monitored."
+    },
+    {
+      "id": "lara-agent-native-science",
+      "kind": "paper",
+      "title": "Beyond Natural Language: An Agent-Native Language for Autonomous Science",
+      "authors": [
+        "Yifeng He",
+        "Jiachen Liu"
+      ],
+      "year": 2026,
+      "venue": "arXiv:2609.25421",
+      "url": "https://arxiv.org/abs/2609.25421",
+      "arxiv_id": "2609.25421",
+      "submitted": "2026-09-21",
+      "primary_category": "cs.PL",
+      "theme": "language-designs-calculi",
+      "tags": [
+        "llm-native",
+        "lean",
+        "formal-verification",
+        "audit-trail"
+      ],
+      "related": [
+        "lean4"
+      ],
+      "takeaway": "Introduces Lara, a Lean-4-mechanized machine-checkable language and protocol encoding scientific claims, assumptions, and objections as executable artifacts auditable in milliseconds."
+    },
+    {
+      "id": "djinnlang-spec-compiler",
+      "kind": "paper",
+      "title": "Djinnlang: Higher-Level Programming by Unambiguous Specification with an LLM in the Compiler",
+      "authors": [
+        "Simon Henniger",
+        "Stephen Chong",
+        "Nada Amin"
+      ],
+      "year": 2026,
+      "venue": "arXiv:2609.23954",
+      "url": "https://arxiv.org/abs/2609.23954",
+      "arxiv_id": "2609.23954",
+      "submitted": "2026-09-21",
+      "primary_category": "cs.PL",
+      "theme": "language-designs-calculi",
+      "tags": [
+        "llm-native",
+        "formal-verification",
+        "dafny",
+        "contracts"
+      ],
+      "related": [
+        "dafny"
+      ],
+      "takeaway": "Introduces Djinnlang, a self-hosting specification-only programming language where an LLM inside the compiler synthesizes Dafny implementations and proofs of both correctness and semantic unambiguity."
+    },
+    {
+      "id": "schwarz-solver-aware-verification",
+      "kind": "paper",
+      "title": "Schwarz: Solver-Aware Agentic Program Verification",
+      "authors": [
+        "Jingyu Ke",
+        "Ling-I Wu",
+        "Guoqiang Li"
+      ],
+      "year": 2026,
+      "venue": "arXiv:2608.30803",
+      "url": "https://arxiv.org/abs/2608.30803",
+      "arxiv_id": "2608.30803",
+      "submitted": "2026-08-31",
+      "primary_category": "cs.LO",
+      "theme": "formal-verification-vericoding",
+      "tags": [
+        "formal-verification",
+        "smt",
+        "repair-loop"
+      ],
+      "related": [],
+      "takeaway": "Introduces Schwarz, exposing obligation-local SMT snapshots, helper-lemma hooks, and theory-aware solver policies to coding agents - solving 95.2% of verification benchmarks and 91.5% of SV-COMP tasks."
+    },
+    {
+      "id": "spa-plan-first-ifc-persistent-agents",
+      "kind": "paper",
+      "title": "SPA: Securing Persistent LLM Agents Across Queries with Plan-First Information-Flow Control",
+      "authors": [
+        "Dylan Girrens",
+        "Guangjing Wang"
+      ],
+      "year": 2026,
+      "venue": "arXiv:2608.27234",
+      "url": "https://arxiv.org/abs/2608.27234",
+      "arxiv_id": "2608.27234",
+      "submitted": "2026-08-27",
+      "primary_category": "cs.CR",
+      "theme": "capabilities-effects-ifc-sandboxing",
+      "tags": [
+        "ifc-taint",
+        "provenance"
+      ],
+      "related": [],
+      "takeaway": "Introduces SPA, compiling queries into declarative-DSL plans checked under dual-lattice confidentiality/integrity IFC with label-preserving persistent artifacts to block cross-query delayed injections."
+    },
+    {
+      "id": "vero-verified-software-repos",
+      "kind": "paper",
+      "title": "Vero: Can AI Agents Build Formally Verified Software Repositories?",
+      "authors": [
+        "Zhe Ye",
+        "Hantao Lou",
+        "Yuechun Sun",
+        "Peiyang Song",
+        "Zhengxu Yan",
+        "Timothe Kasriel",
+        "Qingyang Zhang",
+        "Kaiyu Yang",
+        "Soonho Kong",
+        "Jingxuan He",
+        "Dawn Song"
+      ],
+      "year": 2026,
+      "venue": "arXiv:2608.13522",
+      "url": "https://arxiv.org/abs/2608.13522",
+      "arxiv_id": "2608.13522",
+      "submitted": "2026-08-13",
+      "primary_category": "cs.LG",
+      "theme": "formal-verification-vericoding",
+      "tags": [
+        "formal-verification",
+        "benchmark",
+        "proof-carrying"
+      ],
+      "related": [],
+      "takeaway": "Introduces Vero, the first multi-module repository-scale verified code generation benchmark (43 Lean 4 repositories with spec-audit mechanisms), where the strongest frontier agent solves 27/43."
+    },
+    {
+      "id": "p3-joint-program-proof-planning",
+      "kind": "paper",
+      "title": "$P^3$: Joint Program-and-Proof Planning for Verified Code Generation",
+      "authors": [
+        "Zenan Li",
+        "Ziran Yang",
+        "Peiyang Song",
+        "Zhaoyu Li",
+        "Kaiyu Yang"
+      ],
+      "year": 2026,
+      "venue": "arXiv:2608.09277",
+      "url": "https://arxiv.org/abs/2608.09277",
+      "arxiv_id": "2608.09277",
+      "submitted": "2026-08-10",
+      "primary_category": "cs.AI",
+      "theme": "formal-verification-vericoding",
+      "tags": [
+        "formal-verification",
+        "proof-carrying",
+        "dafny"
+      ],
+      "related": [
+        "dafny"
+      ],
+      "takeaway": "Proposes P^3, jointly planning program structure and proof scaffolds before synthesis, lifting solve rates by 4.6-11.2pp and cutting API costs ~40% across Verina, AlgoVeri, and Lean4Commit0."
+    },
+    {
+      "id": "langchoicebench-pl-choice",
+      "kind": "paper",
+      "title": "LangChoiceBench: Measuring and Explaining Programming-Language Choice in LLMs",
+      "authors": [
+        "Lukas Twist",
+        "Twm Stone",
+        "Helen Yannakoudakis",
+        "Jie M. Zhang"
+      ],
+      "year": 2026,
+      "venue": "EACL 2027",
+      "url": "https://arxiv.org/abs/2608.06041",
+      "arxiv_id": "2608.06041",
+      "submitted": "2026-08-06",
+      "primary_category": "cs.SE",
+      "theme": "token-efficiency-empirical",
+      "tags": [
+        "benchmark"
+      ],
+      "related": [],
+      "takeaway": "Benchmarks 25 LLMs across 28 project areas where Python is a poor default, revealing pervasive automatic Python over-selection, 'phantom evidence' rationalizations, and reasoning-implementation contradictions."
+    },
+    {
+      "id": "learning-cfg-grammar-decoding",
+      "kind": "paper",
+      "title": "Learning Context-Free Grammars for Grammar-Constrained Decoding via Declarative Agentic Programming with Guarantees",
+      "authors": [
+        "Kevin Cheang",
+        "Geoff Hulette",
+        "Rahul Kumar",
+        "Felipe R. Monteiro",
+        "Federico Mora",
+        "Robin Salkeld",
+        "Lin Tan",
+        "Serdar Tasiran"
+      ],
+      "year": 2026,
+      "venue": "arXiv:2608.05493",
+      "url": "https://arxiv.org/abs/2608.05493",
+      "arxiv_id": "2608.05493",
+      "submitted": "2026-08-06",
+      "primary_category": "cs.PL",
+      "theme": "constrained-type-directed-decoding",
+      "tags": [
+        "constrained-decoding",
+        "grammar"
+      ],
+      "related": [],
+      "takeaway": "Introduces Autogrammar, an LTL-constrained declarative agent that automatically learns high-precision CFGs for low-resource enterprise DSLs from execution traces to power grammar-constrained decoding."
+    },
+    {
+      "id": "refinement-proofs-evm-bytecode-tokens",
+      "kind": "paper",
+      "title": "Foundational Refinement Proofs for EVM Bytecode, at the Price of Tokens",
+      "authors": [
+        "Lefteris Lazaropoulos",
+        "Zoe Paraskevopoulou"
+      ],
+      "year": 2026,
+      "venue": "arXiv:2607.26306",
+      "url": "https://arxiv.org/abs/2607.26306",
+      "arxiv_id": "2607.26306",
+      "submitted": "2026-07-28",
+      "primary_category": "cs.PL",
+      "theme": "formal-verification-vericoding",
+      "tags": [
+        "formal-verification",
+        "refinement-types",
+        "proof-carrying",
+        "token-efficient"
+      ],
+      "related": [],
+      "takeaway": "Builds EquiVM and the Stele spec language in Lean so LLM agents prove 35 production DeFi smart contracts (Safe, Uniswap, Compound, Morpho) directly at the compiled EVM bytecode level."
+    },
+    {
+      "id": "etas-effect-typed-agents",
+      "kind": "paper",
+      "title": "ETAS: An Effect-Typed Language for Agent Systems",
+      "authors": [
+        "Huiri Tan",
+        "Yikun Wang",
+        "Puyang Zhang",
+        "Shangyu Li",
+        "Jiasi Shen"
+      ],
+      "year": 2026,
+      "venue": "arXiv:2607.17780",
+      "url": "https://arxiv.org/abs/2607.17780",
+      "arxiv_id": "2607.17780",
+      "submitted": "2026-07-20",
+      "primary_category": "cs.PL",
+      "theme": "language-designs-calculi",
+      "tags": [
+        "effects",
+        "token-efficient",
+        "workflow-dsl",
+        "audit-trail"
+      ],
+      "related": [],
+      "takeaway": "Introduces ETAS, a Rust-implemented effect-typed language elevating agents, tools, workflows, and trace specs to compiler-checked constructs with static effect summaries and token-saving compiler passes (-67.8% input tokens)."
+    },
+    {
+      "id": "imprompt-prompt-programming",
+      "kind": "paper",
+      "title": "Imprompt: A Language Framework for Prompt Programming",
+      "authors": [
+        "Chentian Wu",
+        "Shengyuan Yang",
+        "Adithya Murali"
+      ],
+      "year": 2026,
+      "venue": "arXiv:2607.22683",
+      "url": "https://arxiv.org/abs/2607.22683",
+      "arxiv_id": "2607.22683",
+      "submitted": "2026-07-13",
+      "primary_category": "cs.AI",
+      "theme": "language-designs-calculi",
+      "tags": [
+        "prompt-dsl",
+        "constrained-decoding",
+        "semantic-types"
+      ],
+      "related": [],
+      "takeaway": "Develops Imprompt, a foundational prompt programming framework separating task descriptions from execution via formal prompt compilers and a correspondence between static typing and constrained decoding."
+    },
+    {
+      "id": "compile-then-page-sop",
+      "kind": "paper",
+      "title": "Compile, Then Page: Executable SOP Programs and a Capability-Gated Runtime for Procedural LLM Agents",
+      "authors": [
+        "Chenglin Yu",
+        "Li Yin",
+        "Qingxin Fan",
+        "Ying Yu",
+        "RunyangRay Zhong",
+        "Ming Li"
+      ],
+      "year": 2026,
+      "venue": "arXiv:2607.11346",
+      "url": "https://arxiv.org/abs/2607.11346",
+      "arxiv_id": "2607.11346",
+      "submitted": "2026-07-13",
+      "primary_category": "cs.AI",
+      "theme": "language-designs-calculi",
+      "tags": [
+        "workflow-dsl",
+        "capabilities",
+        "sandbox"
+      ],
+      "related": [],
+      "takeaway": "Compiles enterprise standard operating procedures into executable pseudo-code run on a program-guided stack machine that pages active frames while gating runtime guidance by model discipline."
+    },
+    {
+      "id": "untrusted-authors-fidelity-graded-translations",
+      "kind": "paper",
+      "title": "Untrusted Authors, Trusted Answers: A Calculus of Fidelity-Graded Translations",
+      "authors": [
+        "Christoph Kirsch"
+      ],
+      "year": 2026,
+      "venue": "arXiv:2607.14137",
+      "url": "https://arxiv.org/abs/2607.14137",
+      "arxiv_id": "2607.14137",
+      "submitted": "2026-07-10",
+      "primary_category": "cs.PL",
+      "theme": "formal-verification-vericoding",
+      "tags": [
+        "formal-verification",
+        "proof-carrying",
+        "contracts"
+      ],
+      "related": [],
+      "takeaway": "Formalizes a Lean-4-mechanized calculus of fidelity-graded program translations (`hurdy-gurdy`) allowing untrusted LLM translators to produce self-certifying answers via witness replay and verified checkers."
+    },
+    {
+      "id": "capability-gates-not-authorization",
+      "kind": "paper",
+      "title": "Capability Gates Are Not Authorization: Confused-Deputy Failures in LLM Agent Frameworks",
+      "authors": [
+        "David Mellafe Zuvic"
+      ],
+      "year": 2026,
+      "venue": "arXiv:2606.28679",
+      "url": "https://arxiv.org/abs/2606.28679",
+      "arxiv_id": "2606.28679",
+      "submitted": "2026-06-27",
+      "primary_category": "cs.CR",
+      "theme": "capabilities-effects-ifc-sandboxing",
+      "tags": [
+        "capabilities",
+        "policy-dsl"
+      ],
+      "related": [],
+      "takeaway": "Audits LangChain, LlamaIndex, and Stripe Agent Toolkit to show capability gating lacks fail-closed argument authorization, introducing ScopeGate's five-stage deterministic tool-call authorization gate."
+    },
+    {
+      "id": "alignment-problem-constrained-codegen",
+      "kind": "paper",
+      "title": "The Alignment Problem in Constrained Code Generation",
+      "authors": [
+        "Matteo Biagiola",
+        "Jahrim Gabriele Cesario",
+        "Luca Di Grazia",
+        "George Zakhour",
+        "Guido Salvaneschi"
+      ],
+      "year": 2026,
+      "venue": "arXiv:2606.21619",
+      "url": "https://arxiv.org/abs/2606.21619",
+      "arxiv_id": "2606.21619",
+      "submitted": "2026-06-19",
+      "primary_category": "cs.SE",
+      "theme": "constrained-type-directed-decoding",
+      "tags": [
+        "constrained-decoding",
+        "grammar",
+        "benchmark"
+      ],
+      "related": [],
+      "takeaway": "Demonstrates empirically across seven LLMs that incomplete syntax/type constrainers push models into low-probability regions and can slash functional correctness by up to 97% versus unconstrained decoding."
+    },
+    {
+      "id": "xflow-protocol-programming",
+      "kind": "paper",
+      "title": "XFlow: An Executable Protocol Programming System for Reliable Multi-Agent Workflows",
+      "authors": [
+        "Hanqi Li",
+        "Jing Peng",
+        "Zijian Wang",
+        "Lu Chen",
+        "Kai Yu"
+      ],
+      "year": 2026,
+      "venue": "arXiv:2606.14790",
+      "url": "https://arxiv.org/abs/2606.14790",
+      "arxiv_id": "2606.14790",
+      "submitted": "2026-06-11",
+      "primary_category": "cs.PL",
+      "theme": "language-designs-calculi",
+      "tags": [
+        "workflow-dsl",
+        "multi-agent",
+        "contracts"
+      ],
+      "related": [],
+      "takeaway": "Introduces XFlow and its literate compiled protocol language XPF, formalizing the prompt-harness boundary with lifecycle-governed typed state cells that mediate actor outputs before committing shared state."
+    },
+    {
+      "id": "token-budgets-affine-rust",
+      "kind": "paper",
+      "title": "Token Budgets: An Empirical Catalog of 63 LLM-Agent Budget-Overrun Incidents, with an Affine-Typed Rust Mitigation as a Case Study",
+      "authors": [
+        "Sajjad Khan"
+      ],
+      "year": 2026,
+      "venue": "arXiv:2606.04056",
+      "url": "https://arxiv.org/abs/2606.04056",
+      "arxiv_id": "2606.04056",
+      "submitted": "2026-06-02",
+      "primary_category": "cs.SE",
+      "theme": "capabilities-effects-ifc-sandboxing",
+      "tags": [
+        "linear-affine-types",
+        "capabilities",
+        "token-efficient"
+      ],
+      "related": [],
+      "takeaway": "Catalogs 63 production LLM-agent budget-overrun incidents across 21 frameworks and demonstrates an affine-typed Rust budget library rejecting double-spend and delegation-fanout races at compile time."
+    },
+    {
+      "id": "automating-formal-verification-rl-recursive",
+      "kind": "paper",
+      "title": "Automating Formal Verification with Reinforcement Learning and Recursive Inference",
+      "authors": [
+        "Max Tan"
+      ],
+      "year": 2026,
+      "venue": "arXiv:2605.30914",
+      "url": "https://arxiv.org/abs/2605.30914",
+      "arxiv_id": "2605.30914",
+      "submitted": "2026-05-29",
+      "primary_category": "cs.LG",
+      "theme": "formal-verification-vericoding",
+      "tags": [
+        "formal-verification",
+        "lean",
+        "proof-carrying"
+      ],
+      "related": [
+        "lean4"
+      ],
+      "takeaway": "Studies RL from verifiable rewards (GRPO) in Dafny and decomposed verifier-guided proof search in Lean, exposing specification hacking under weak specs and lifting verified pass rates once filtered."
+    },
+    {
+      "id": "verus-specgym-autoformalization",
+      "kind": "paper",
+      "title": "Verus-SpecGym: An Agentic Environment for Evaluating Specification Autoformalization",
+      "authors": [
+        "Anmol Agarwal",
+        "Natalie Neamtu",
+        "Pranjal Aggarwal",
+        "Seungone Kim",
+        "Jannis Limperg",
+        "Cedric Flamant",
+        "Kanna Shimizu",
+        "Bryan Parno",
+        "Sean Welleck"
+      ],
+      "year": 2026,
+      "venue": "arXiv:2605.26457",
+      "url": "https://arxiv.org/abs/2605.26457",
+      "arxiv_id": "2605.26457",
+      "submitted": "2026-05-26",
+      "primary_category": "cs.SE",
+      "theme": "formal-verification-vericoding",
+      "tags": [
+        "formal-verification",
+        "verus",
+        "spec-completeness",
+        "benchmark"
+      ],
+      "related": [
+        "verus"
+      ],
+      "takeaway": "Introduces Verus-SpecGym and 581 Verus spec-writing tasks validated via executable Rust specs against adversarial hacks, finding frontier agents reach 77.8% while LLM judges miss 26% of spec errors."
+    },
+    {
+      "id": "syntax-without-semantics-unseen-lang",
+      "kind": "paper",
+      "title": "Syntax Without Semantics: Teaching Large Language Models to Code in an Unseen Language",
+      "authors": [
+        "Vinayshekhar Bannihatti Kumar",
+        "Disha Makhija",
+        "Manoj Ghuhan Arivazhagan",
+        "Rashmi Gangadharaiah"
+      ],
+      "year": 2026,
+      "venue": "COLM 2026",
+      "url": "https://arxiv.org/abs/2605.15607",
+      "arxiv_id": "2605.15607",
+      "submitted": "2026-05-15",
+      "primary_category": "cs.CL",
+      "theme": "token-efficiency-empirical",
+      "tags": [
+        "benchmark",
+        "canonical-syntax"
+      ],
+      "related": [],
+      "takeaway": "Evaluates frontier and fine-tuned models on PyLang, a minimal language absent from pretraining, uncovering an 'implementation fidelity gap' where models learn syntax and select correct algorithms yet trail Python by up to 19%."
+    },
+    {
+      "id": "lambda-a-agent-calculus",
+      "kind": "paper",
+      "title": "$\\lambda_A$: A Typed Lambda Calculus for LLM Agent Composition",
+      "authors": [
+        "Qin Liu"
+      ],
+      "year": 2026,
+      "venue": "arXiv:2604.11767",
+      "url": "https://arxiv.org/abs/2604.11767",
+      "arxiv_id": "2604.11767",
+      "submitted": "2026-04-13",
+      "primary_category": "cs.PL",
+      "theme": "language-designs-calculi",
+      "tags": [
+        "coq-rocq",
+        "formal-verification",
+        "workflow-dsl"
+      ],
+      "related": [],
+      "takeaway": "Presents lambda_A, a Coq-mechanized typed lambda calculus with oracle calls, bounded ReAct fixpoints, and mutable environments that embeds five major agent frameworks and detects structural config bugs across 835 GitHub repos."
+    },
+    {
+      "id": "compact-constraint-encoding-tokens",
+      "kind": "paper",
+      "title": "Compact Constraint Encoding for LLM Code Generation: An Empirical Study of Token Economics and Constraint Compliance",
+      "authors": [
+        "Hanzhang Tang"
+      ],
+      "year": 2026,
+      "venue": "arXiv:2604.07192",
+      "url": "https://arxiv.org/abs/2604.07192",
+      "arxiv_id": "2604.07192",
+      "submitted": "2026-04-08",
+      "primary_category": "cs.SE",
+      "theme": "token-efficiency-empirical",
+      "tags": [
+        "token-efficient",
+        "contracts",
+        "benchmark"
+      ],
+      "related": [],
+      "takeaway": "Measures compact structured constraint headers across 11 models and 830+ runs, achieving 71% constraint-token and 25-30% total-prompt savings with unchanged compliance while counter-intuitive constraints remain brittle."
+    },
+    {
+      "id": "cangjiebench-low-resource-pl",
+      "kind": "paper",
+      "title": "CangjieBench: Benchmarking LLMs on a Low-Resource General-Purpose Programming Language",
+      "authors": [
+        "Junhang Cheng",
+        "Fang Liu",
+        "Jia Li",
+        "Chengru Wu",
+        "Nanxiang Jiang",
+        "Li Zhang"
+      ],
+      "year": 2026,
+      "venue": "ESEM 2026",
+      "url": "https://arxiv.org/abs/2603.14501",
+      "arxiv_id": "2603.14501",
+      "submitted": "2026-03-15",
+      "primary_category": "cs.SE",
+      "theme": "token-efficiency-empirical",
+      "tags": [
+        "benchmark"
+      ],
+      "related": [],
+      "takeaway": "Evaluates direct, syntax-constrained, RAG, and agentic generation on the low-resource general-purpose language Cangjie (248 tasks), finding syntax constraints optimize cost-accuracy while agents maximize accuracy at high token cost."
+    },
+    {
+      "id": "esolang-bench-reasoning",
+      "kind": "paper",
+      "title": "EsoLang-Bench: Evaluating Genuine Reasoning in Large Language Models via Esoteric Programming Languages",
+      "authors": [
+        "Aman Sharma",
+        "Paras Chopra"
+      ],
+      "year": 2026,
+      "venue": "arXiv:2603.09678",
+      "url": "https://arxiv.org/abs/2603.09678",
+      "arxiv_id": "2603.09678",
+      "submitted": "2026-03-10",
+      "primary_category": "cs.AI",
+      "theme": "token-efficiency-empirical",
+      "tags": [
+        "benchmark",
+        "canonical-syntax"
+      ],
+      "related": [],
+      "takeaway": "Introduces EsoLang-Bench across five Turing-complete esoteric languages, showing frontier models drop from 100% in Python/JS to 0-11% on identical algorithms outside their pretraining distribution."
+    },
+    {
+      "id": "bridging-knowledge-void-unfamiliar-pl",
+      "kind": "paper",
+      "title": "Bridging the Knowledge Void: Inference-time Acquisition of Unfamiliar Programming Languages for Coding Tasks",
+      "authors": [
+        "Chen Shen",
+        "Wei Cheng",
+        "Jingyue Yang",
+        "Huan Zhang",
+        "Yuhan Wu",
+        "Wei Hu"
+      ],
+      "year": 2026,
+      "venue": "arXiv:2602.06976",
+      "url": "https://arxiv.org/abs/2602.06976",
+      "arxiv_id": "2602.06976",
+      "submitted": "2026-01-16",
+      "primary_category": "cs.CL",
+      "theme": "token-efficiency-empirical",
+      "tags": [
+        "benchmark",
+        "repair-loop"
+      ],
+      "related": [],
+      "takeaway": "Investigates Inference-time Language Acquisition via ILA-agent, equipping LLMs with documentation-exploration and execution-verification tools to master the unfamiliar statically typed language Cangjie."
+    },
+    {
+      "id": "anka-reliable-llm-dsl",
+      "kind": "paper",
+      "title": "Anka: A Domain-Specific Language for Reliable LLM Code Generation",
+      "authors": [
+        "Saif Khalfan Saif Al Mazrouei"
+      ],
+      "year": 2025,
+      "venue": "arXiv:2512.23214",
+      "url": "https://arxiv.org/abs/2512.23214",
+      "arxiv_id": "2512.23214",
+      "submitted": "2025-12-29",
+      "primary_category": "cs.CL",
+      "theme": "language-designs-calculi",
+      "tags": [
+        "canonical-syntax",
+        "workflow-dsl"
+      ],
+      "related": [],
+      "takeaway": "Designs Anka, an explicit, low-ambiguity DSL for data pipelines that zero-shot LLMs learn in-context with 99.9% parse validity and a +40pp multi-step accuracy gain over Python."
+    },
+    {
+      "id": "enforcing-temporal-constraints-agents",
+      "kind": "paper",
+      "title": "Enforcing Temporal Constraints for LLM Agents",
+      "authors": [
+        "Adharsh Kamath",
+        "Sishen Zhang",
+        "Calvin Xu",
+        "Shubham Ugare",
+        "Gagandeep Singh",
+        "Sasa Misailovic"
+      ],
+      "year": 2025,
+      "venue": "arXiv:2512.23738",
+      "url": "https://arxiv.org/abs/2512.23738",
+      "arxiv_id": "2512.23738",
+      "submitted": "2025-12-25",
+      "primary_category": "cs.PL",
+      "theme": "capabilities-effects-ifc-sandboxing",
+      "tags": [
+        "policy-dsl",
+        "formal-verification",
+        "contracts"
+      ],
+      "related": [],
+      "takeaway": "Presents Agent-C, compiling formal temporal action-ordering policies from a DSL into first-order logic checked by an SMT solver during constrained decoding to achieve 100% policy conformance."
+    },
+    {
+      "id": "typepilot-scala-type-system",
+      "kind": "paper",
+      "title": "TypePilot: Leveraging the Scala Type System for Secure LLM-generated Code",
+      "authors": [
+        "Alexander Sternfeld",
+        "Andrei Kucharavy",
+        "Ljiljana Dolamic"
+      ],
+      "year": 2025,
+      "venue": "arXiv:2510.11151",
+      "url": "https://arxiv.org/abs/2510.11151",
+      "arxiv_id": "2510.11151",
+      "submitted": "2025-10-13",
+      "primary_category": "cs.CL",
+      "theme": "constrained-type-directed-decoding",
+      "tags": [
+        "type-directed-decoding",
+        "repair-loop"
+      ],
+      "related": [],
+      "takeaway": "Presents TypePilot, an agentic pipeline pairing Scala's static type system with Stainless formal verification to systematically prevent input-validation and injection bugs in LLM-generated code."
+    },
+    {
+      "id": "type-guided-program-synthesis-guarantee",
+      "kind": "paper",
+      "title": "Learning to Guarantee Type Correctness in Code Generation through Type-Guided Program Synthesis",
+      "authors": [
+        "Zhechong Huang",
+        "Zhao Zhang",
+        "Ruyi Ji",
+        "Tingxuan Xia",
+        "Qihao Zhu",
+        "Qinxiang Cao",
+        "Zeyu Sun",
+        "Wiggin Zhou",
+        "Yingfei Xiong"
+      ],
+      "year": 2025,
+      "venue": "arXiv:2510.10216",
+      "url": "https://arxiv.org/abs/2510.10216",
+      "arxiv_id": "2510.10216",
+      "submitted": "2025-10-11",
+      "primary_category": "cs.PL",
+      "theme": "constrained-type-directed-decoding",
+      "tags": [
+        "type-directed-decoding",
+        "constrained-decoding"
+      ],
+      "related": [],
+      "takeaway": "Introduces TyFlow, representing code as type-derivation-isomorphic synthesis decision sequences so language models internalize type reasoning rather than relying solely on external rejection masking."
+    },
+    {
+      "id": "llms-lean-on-priors-not-semantics",
+      "kind": "paper",
+      "title": "LLMs Lean on Priors, Not Programming Language Semantics",
+      "authors": [
+        "Aditya Thimmaiah",
+        "Jiyang Zhang",
+        "Jayanth Srinivasa",
+        "Junyi Jessy Li",
+        "Milos Gligoric"
+      ],
+      "year": 2025,
+      "venue": "ICML 2026",
+      "url": "https://arxiv.org/abs/2510.03415",
+      "arxiv_id": "2510.03415",
+      "submitted": "2025-10-03",
+      "primary_category": "cs.PL",
+      "theme": "token-efficiency-empirical",
+      "tags": [
+        "benchmark"
+      ],
+      "related": [],
+      "takeaway": "Introduces PLSemanticsBench to test small-step and K semantics execution under mutated operators, showing frontier LLM accuracy plunges 40-60pp when supplied formal semantics conflict with pretrained priors."
+    },
+    {
+      "id": "correctness-guaranteed-constrained-decoding",
+      "kind": "paper",
+      "title": "Correctness-Guaranteed Code Generation via Constrained Decoding",
+      "authors": [
+        "Lingxiao Li",
+        "Salar Rahili",
+        "Yiwei Zhao"
+      ],
+      "year": 2025,
+      "venue": "COLM 2025",
+      "url": "https://arxiv.org/abs/2508.15866",
+      "arxiv_id": "2508.15866",
+      "submitted": "2025-08-20",
+      "primary_category": "cs.PL",
+      "theme": "constrained-type-directed-decoding",
+      "tags": [
+        "constrained-decoding",
+        "type-directed-decoding",
+        "formal-verification"
+      ],
+      "related": [],
+      "takeaway": "Introduces a dynamic Tree of Parsers (ToP) context-sensitive constrained decoder enforcing scoping, typing, and runtime API invariants for one-shot correct code generation in strongly typed sLua."
+    },
+    {
+      "id": "type-driven-prompt-calculus",
+      "kind": "paper",
+      "title": "Type-Driven Prompt Programming: From Typed Interfaces to a Calculus of Constraints",
+      "authors": [
+        "Abhijit Paul"
+      ],
+      "year": 2025,
+      "venue": "TyDe 2025 (ICFP Workshop)",
+      "url": "https://arxiv.org/abs/2508.12475",
+      "arxiv_id": "2508.12475",
+      "submitted": "2025-08-17",
+      "primary_category": "cs.PL",
+      "theme": "language-designs-calculi",
+      "tags": [
+        "prompt-dsl",
+        "dependent-types",
+        "probabilistic"
+      ],
+      "related": [],
+      "takeaway": "Surveys typed prompt programming systems and outlines Lambda Prompt, a dependently typed calculus with probabilistic refinements and constraint-preserving optimizations for prompt compilers."
+    },
+    {
+      "id": "pl-techniques-bridging-semantic-gaps",
+      "kind": "paper",
+      "title": "Position Paper: Programming Language Techniques for Bridging LLM Code Generation Semantic Gaps",
+      "authors": [
+        "Yalong Du",
+        "Chaozheng Wang",
+        "Huaijin Wang"
+      ],
+      "year": 2025,
+      "venue": "arXiv:2507.09135",
+      "url": "https://arxiv.org/abs/2507.09135",
+      "arxiv_id": "2507.09135",
+      "submitted": "2025-07-12",
+      "primary_category": "cs.SE",
+      "theme": "surveys-vision",
+      "tags": [
+        "survey",
+        "formal-verification",
+        "constrained-decoding"
+      ],
+      "related": [],
+      "takeaway": "Argues that closing LLM code generation's syntactic and semantic reliability gaps requires principled integration of structured program representations, static analysis, and formal verification."
+    },
+    {
+      "id": "quasar-llm-code-actions",
+      "kind": "paper",
+      "title": "Quasar: A Programming Language Specialized for LLM Code Actions",
+      "authors": [
+        "Stephen Mell",
+        "Botong Zhang",
+        "David Mell",
+        "Shuo Li",
+        "Ramya Ramalingam",
+        "Nathan Yu",
+        "Stephan Zdancewic",
+        "Osbert Bastani"
+      ],
+      "year": 2025,
+      "venue": "COLM 2026",
+      "url": "https://arxiv.org/abs/2506.12202",
+      "arxiv_id": "2506.12202",
+      "submitted": "2025-06-13",
+      "primary_category": "cs.PL",
+      "theme": "language-designs-calculi",
+      "tags": [
+        "code-mode",
+        "effects",
+        "capabilities",
+        "probabilistic"
+      ],
+      "related": [
+        "quasar"
+      ],
+      "takeaway": "Introduces Quasar, a programming language specialized for LLM code actions that separates internal logic from effect-annotated external tool calls to enable access control, autoparallelization, and conformal uncertainty tracking."
+    },
+    {
+      "id": "prompt-flow-integrity-privilege-escalation",
+      "kind": "paper",
+      "title": "Prompt Flow Integrity to Prevent Privilege Escalation in LLM Agents",
+      "authors": [
+        "Juhee Kim",
+        "Woohyuk Choi",
+        "Byoungyoung Lee"
+      ],
+      "year": 2025,
+      "venue": "arXiv:2503.15547",
+      "url": "https://arxiv.org/abs/2503.15547",
+      "arxiv_id": "2503.15547",
+      "submitted": "2025-03-17",
+      "primary_category": "cs.CR",
+      "theme": "capabilities-effects-ifc-sandboxing",
+      "tags": [
+        "ifc-taint",
+        "capabilities"
+      ],
+      "related": [],
+      "takeaway": "Introduces Prompt Flow Integrity (PFI), applying control-flow-integrity principles via agent isolation, untrusted-data sanitization, and privilege-escalation guardrails to secure tool-using agents."
+    },
+    {
+      "id": "programming-language-confusion",
+      "kind": "paper",
+      "title": "Programming Language Confusion: When Code LLMs Can't Keep their Languages Straight",
+      "authors": [
+        "Micheline Bénédicte Moumoula",
+        "Serge Lionel Nikiema",
+        "Abdoul Kader Kabore",
+        "Jacques Klein",
+        "Tegawendé F. Bissyande"
+      ],
+      "year": 2025,
+      "venue": "SANER 2026",
+      "url": "https://arxiv.org/abs/2503.13620",
+      "arxiv_id": "2503.13620",
+      "submitted": "2025-03-17",
+      "primary_category": "cs.SE",
+      "theme": "token-efficiency-empirical",
+      "tags": [
+        "benchmark"
+      ],
+      "related": [],
+      "takeaway": "Identifies and measures Programming Language Confusion across 10 LLMs and six datasets, showing systematic defaults toward Python, cross-syntax drift (C#/Java), and amplification under quantization."
+    },
+    {
+      "id": "ann-arbor-architecture-aop",
+      "kind": "paper",
+      "title": "The Ann Arbor Architecture for Agent-Oriented Programming",
+      "authors": [
+        "Wei Dong"
+      ],
+      "year": 2025,
+      "venue": "arXiv:2502.09903",
+      "url": "https://arxiv.org/abs/2502.09903",
+      "arxiv_id": "2502.09903",
+      "submitted": "2025-02-14",
+      "primary_category": "cs.AI",
+      "theme": "surveys-vision",
+      "tags": [
+        "classical-aop",
+        "bdi",
+        "survey"
+      ],
+      "related": [],
+      "takeaway": "Reexamines LLM prompting through automata theory, proposing the Ann Arbor Architecture for agent-oriented programming over the unified natural-and-formal languages accepted by LMs."
+    },
+    {
+      "id": "crane-constrained-reasoning",
+      "kind": "paper",
+      "title": "CRANE: Reasoning with constrained LLM generation",
+      "authors": [
+        "Debangshu Banerjee",
+        "Tarun Suresh",
+        "Shubham Ugare",
+        "Sasa Misailovic",
+        "Gagandeep Singh"
+      ],
+      "year": 2025,
+      "venue": "ICML 2025",
+      "url": "https://arxiv.org/abs/2502.09061",
+      "arxiv_id": "2502.09061",
+      "submitted": "2025-02-13",
+      "primary_category": "cs.PL",
+      "theme": "constrained-type-directed-decoding",
+      "tags": [
+        "constrained-decoding",
+        "grammar"
+      ],
+      "related": [
+        "crane"
+      ],
+      "takeaway": "Explains theoretically why overly restrictive grammars degrade LLM reasoning and introduces CRANE to augment grammars with reasoning windows, improving constrained accuracy by up to 10pp."
+    },
+    {
+      "id": "flexible-efficient-gcd",
+      "kind": "paper",
+      "title": "Flexible and Efficient Grammar-Constrained Decoding",
+      "authors": [
+        "Kanghee Park",
+        "Timothy Zhou",
+        "Loris D'Antoni"
+      ],
+      "year": 2025,
+      "venue": "arXiv:2502.05111",
+      "url": "https://arxiv.org/abs/2502.05111",
+      "arxiv_id": "2502.05111",
+      "submitted": "2025-02-07",
+      "primary_category": "cs.CL",
+      "theme": "constrained-type-directed-decoding",
+      "tags": [
+        "constrained-decoding",
+        "grammar"
+      ],
+      "related": [],
+      "takeaway": "Introduces a flexible CFG constrained-decoding algorithm cutting offline grammar-tokenizer preprocessing time by 17.7x while preserving state-of-the-art online token masking speed."
+    },
+    {
+      "id": "survey-llm-codegen-low-resource-dsl",
+      "kind": "paper",
+      "title": "A Survey on LLM-based Code Generation for Low-Resource and Domain-Specific Programming Languages",
+      "authors": [
+        "Sathvik Joel",
+        "Jie JW Wu",
+        "Fatemeh H. Fard"
+      ],
+      "year": 2024,
+      "venue": "ACM TOSEM",
+      "url": "https://arxiv.org/abs/2410.03981",
+      "arxiv_id": "2410.03981",
+      "submitted": "2024-10-04",
+      "primary_category": "cs.SE",
+      "theme": "surveys-vision",
+      "tags": [
+        "survey",
+        "benchmark",
+        "constrained-decoding"
+      ],
+      "related": [],
+      "takeaway": "Systematically surveys 111 studies on LLM code generation for low-resource programming languages and DSLs, categorizing dataset curation, evaluation metrics, and six performance-improvement strategies."
+    },
+    {
+      "id": "typed-holes-chatlsp-hazel",
+      "kind": "paper",
+      "title": "Statically Contextualizing Large Language Models with Typed Holes",
+      "authors": [
+        "Andrew Blinn",
+        "Xiang Li",
+        "June Hyung Kim",
+        "Cyrus Omar"
+      ],
+      "year": 2024,
+      "venue": "OOPSLA 2024",
+      "url": "https://arxiv.org/abs/2409.00921",
+      "arxiv_id": "2409.00921",
+      "submitted": "2024-09-02",
+      "primary_category": "cs.PL",
+      "theme": "language-designs-calculi",
+      "tags": [
+        "ast-first",
+        "token-efficient",
+        "repair-loop"
+      ],
+      "related": [],
+      "takeaway": "Integrates LLMs with Hazel's typed-hole live language server and proposes ChatLSP to supply token-efficient, semantically local static type and binding context during code synthesis."
+    },
+    {
+      "id": "toward-pl-for-reasoning-bosque",
+      "kind": "paper",
+      "title": "Toward Programming Languages for Reasoning: Humans, Symbolic Systems, and AI Agents",
+      "authors": [
+        "Mark Marron"
+      ],
+      "year": 2024,
+      "venue": "arXiv:2407.06356",
+      "url": "https://arxiv.org/abs/2407.06356",
+      "arxiv_id": "2407.06356",
+      "submitted": "2024-07-08",
+      "primary_category": "cs.PL",
+      "theme": "language-designs-calculi",
+      "tags": [
+        "canonical-syntax",
+        "formal-verification"
+      ],
+      "related": [],
+      "takeaway": "Argues that humans, symbolic tools, and AI agents share the same semantic-reasoning bottleneck and proposes radical language simplification via the Bosque platform to eliminate reasoning anti-features."
+    },
+    {
+      "id": "neural-synthesis-smt-proof-oriented",
+      "kind": "paper",
+      "title": "Towards Neural Synthesis for SMT-Assisted Proof-Oriented Programming",
+      "authors": [
+        "Saikat Chakraborty",
+        "Gabriel Ebner",
+        "Siddharth Bhat",
+        "Sarah Fakhoury",
+        "Sakina Fatima",
+        "Shuvendu Lahiri",
+        "Nikhil Swamy"
+      ],
+      "year": 2024,
+      "venue": "ICSE 2025",
+      "url": "https://arxiv.org/abs/2405.01787",
+      "arxiv_id": "2405.01787",
+      "submitted": "2024-05-03",
+      "primary_category": "cs.PL",
+      "theme": "formal-verification-vericoding",
+      "tags": [
+        "formal-verification",
+        "smt",
+        "dependent-types",
+        "refinement-types"
+      ],
+      "related": [
+        "fstar"
+      ],
+      "takeaway": "Releases up to 940K LOC (54K definitions) of production F* programs and proofs with a fragment checker, showing type-based retrieval and fine-tuned smaller models rival GPT-4 on SMT-assisted synthesis."
+    },
+    {
+      "id": "compiler-generated-feedback-llms",
+      "kind": "paper",
+      "title": "Compiler generated feedback for Large Language Models",
+      "authors": [
+        "Dejan Grubisic",
+        "Chris Cummins",
+        "Volker Seeker",
+        "Hugh Leather"
+      ],
+      "year": 2024,
+      "venue": "arXiv:2403.14714",
+      "url": "https://arxiv.org/abs/2403.14714",
+      "arxiv_id": "2403.14714",
+      "submitted": "2024-03-18",
+      "primary_category": "cs.PL",
+      "theme": "token-efficiency-empirical",
+      "tags": [
+        "repair-loop",
+        "benchmark"
+      ],
+      "related": [],
+      "takeaway": "Evaluates feeding compiler verification and instruction-count feedback back to an LLM optimizing LLVM IR code size, finding modest gains over -Oz compared to multi-sample generation."
+    },
+    {
+      "id": "codeact-executable-code-actions",
+      "kind": "paper",
+      "title": "Executable Code Actions Elicit Better LLM Agents",
+      "authors": [
+        "Xingyao Wang",
+        "Yangyi Chen",
+        "Lifan Yuan",
+        "Yizhe Zhang",
+        "Yunzhu Li",
+        "Hao Peng",
+        "Heng Ji"
+      ],
+      "year": 2024,
+      "venue": "ICML 2024",
+      "url": "https://arxiv.org/abs/2402.01030",
+      "arxiv_id": "2402.01030",
+      "submitted": "2024-02-01",
+      "primary_category": "cs.CL",
+      "theme": "language-designs-calculi",
+      "tags": [
+        "code-mode",
+        "python-subset"
+      ],
+      "related": [],
+      "takeaway": "Proposes CodeAct, consolidating LLM agent tool use and multi-turn environment interaction into executable Python code actions rather than rigid JSON/text formats for up to 20% higher task success."
+    },
+    {
+      "id": "askit-unified-llm-interface",
+      "kind": "paper",
+      "title": "AskIt: Unified Programming Interface for Programming with Large Language Models",
+      "authors": [
+        "Katsumi Okuda",
+        "Saman Amarasinghe"
+      ],
+      "year": 2023,
+      "venue": "CGO 2024",
+      "url": "https://arxiv.org/abs/2308.15645",
+      "arxiv_id": "2308.15645",
+      "submitted": "2023-08-29",
+      "primary_category": "cs.PL",
+      "theme": "language-designs-calculi",
+      "tags": [
+        "llm-native",
+        "semantic-types",
+        "typescript-subset",
+        "python-subset"
+      ],
+      "related": [],
+      "takeaway": "Introduces AskIt, a TypeScript/Python DSL unifying direct LLM task invocation and LLM-driven code generation through type-guided output control and template-based function definitions."
+    },
+    {
+      "id": "grammar-prompting-dsl",
+      "kind": "paper",
+      "title": "Grammar Prompting for Domain-Specific Language Generation with Large Language Models",
+      "authors": [
+        "Bailin Wang",
+        "Zi Wang",
+        "Xuezhi Wang",
+        "Yuan Cao",
+        "Rif A. Saurous",
+        "Yoon Kim"
+      ],
+      "year": 2023,
+      "venue": "arXiv:2305.19234",
+      "url": "https://arxiv.org/abs/2305.19234",
+      "arxiv_id": "2305.19234",
+      "submitted": "2023-05-30",
+      "primary_category": "cs.CL",
+      "theme": "constrained-type-directed-decoding",
+      "tags": [
+        "constrained-decoding",
+        "grammar"
+      ],
+      "related": [],
+      "takeaway": "Introduces grammar prompting, having LLMs predict minimal task-specific BNF grammar subsets before generating constrained DSL programs for semantic parsing and PDDL planning."
     }
   ]
 }

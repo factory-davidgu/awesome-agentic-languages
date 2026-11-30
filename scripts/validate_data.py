@@ -19,6 +19,7 @@ DATE_RE = re.compile(r"^[0-9]{4}-[0-9]{2}-[0-9]{2}$")
 
 README_BULLET_RE = re.compile(r"^\s*-\s+\[([^\]]+)\]\((https?://[^)\s]+)\)")
 PAPERS_ITEM_RE = re.compile(r"^\s*\d+\.\s+\*\*\[([^\]]+)\]\((https?://[^)\s]+)\)\*\*")
+ARXIV_MD_ITEM_RE = re.compile(r"^\s*-\s+\*\*\[([^\]]+)\]\((https?://arxiv\.org/abs/[^)\s]+)\)\*\*")
 
 # Map README ## / ### headings to catalog.json category enums
 README_SECTION_TO_CATEGORY = {
@@ -312,6 +313,12 @@ def validate_papers(
         if pcat is not None and (not isinstance(pcat, str) or not pcat.strip()):
             errors.append(f"{ctx}: invalid primary_category '{pcat}'")
 
+        if arxiv_id is not None:
+            if not submitted:
+                errors.append(f"{ctx}: arXiv entry missing 'submitted' date")
+            if not pcat:
+                errors.append(f"{ctx}: arXiv entry missing 'primary_category'")
+
         tags = item.get("tags")
         if not isinstance(tags, list) or not tags:
             errors.append(f"{ctx}: tags must be a non-empty list")
@@ -399,6 +406,45 @@ def main() -> int:
     for nu, p_item in papers_by_url.items():
         if nu not in papers_md_by_url:
             errors.append(f"papers.json ({p_item['id']}): missing from docs/papers.md ({p_item['url']})")
+
+    # Check docs/arxiv.md <-> papers.json arXiv entries 1-to-1 parity
+    arxiv_md_path = root / "docs" / "arxiv.md"
+    arxiv_md_by_url: Dict[str, Tuple[int, str]] = {}
+    if not arxiv_md_path.exists():
+        errors.append("docs/arxiv.md: file is missing")
+    else:
+        for idx, line in enumerate(arxiv_md_path.read_text(encoding="utf-8").splitlines(), start=1):
+            m = ARXIV_MD_ITEM_RE.match(line)
+            if m:
+                nu = norm_url(m.group(2))
+                if nu in arxiv_md_by_url:
+                    errors.append(f"docs/arxiv.md:{idx} ({m.group(1)}): duplicate arXiv URL {m.group(2)}")
+                arxiv_md_by_url[nu] = (idx, m.group(1))
+        expected_arxiv = {
+            norm_url(f"https://arxiv.org/abs/{p['arxiv_id'].split('v')[0]}"): p
+            for p in papers.get("entries", [])
+            if isinstance(p, dict) and p.get("arxiv_id")
+        }
+        for nu, (ln, title) in arxiv_md_by_url.items():
+            if nu not in expected_arxiv:
+                errors.append(f"docs/arxiv.md:{ln} ({title}): missing from data/papers.json ({nu})")
+        for nu, p_item in expected_arxiv.items():
+            if nu not in arxiv_md_by_url:
+                errors.append(f"papers.json ({p_item['id']}): arXiv paper missing from docs/arxiv.md ({p_item['url']})")
+
+    # Check data/arxiv-queries.json
+    arxiv_queries_path = root / "data" / "arxiv-queries.json"
+    if not arxiv_queries_path.exists():
+        errors.append("data/arxiv-queries.json: file is missing")
+    else:
+        aq_doc = load_json(arxiv_queries_path)
+        aq_list = aq_doc.get("queries")
+        if not isinstance(aq_list, list) or not aq_list:
+            errors.append("data/arxiv-queries.json: queries must be a non-empty list")
+        else:
+            for qi, q in enumerate(aq_list):
+                if not isinstance(q, dict) or not q.get("poll_query"):
+                    errors.append(f"data/arxiv-queries.json[{qi}]: missing poll_query")
 
     # Summary counts
     cat_counts: Dict[str, int] = {}
