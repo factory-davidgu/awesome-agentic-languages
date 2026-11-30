@@ -6,23 +6,23 @@ Every entry is synchronized 1-to-1 with [`data/papers.json`](../data/papers.json
 
 ## Contents
 
-- [Part 1: Academic Papers (394 Works)](#part-1-academic-papers-394-works)
-  - [1. Language Designs & Calculi for LLMs and Agents (65 papers)](#1-language-designs--calculi-for-llms-and-agents-65-papers)
-  - [2. Token Efficiency, Syntax Design & Empirical PL-for-LLM Studies (49 papers)](#2-token-efficiency-syntax-design--empirical-pl-for-llm-studies-49-papers)
-  - [3. Formal Verification, Type-Directed & Proof-Carrying Agent Coding (167 papers)](#3-formal-verification-type-directed--proof-carrying-agent-coding-167-papers)
-    - [3A. Constrained, Type-Directed & Semantic Decoding (58 papers)](#3a-constrained-type-directed--semantic-decoding-58-papers)
-    - [3B. Formal Verification, Vericoding & Proof-Carrying Agent Coding (109 papers)](#3b-formal-verification-vericoding--proof-carrying-agent-coding-109-papers)
-  - [4. Agent Capability, Effect Management, Information-Flow & Sandboxing (84 papers)](#4-agent-capability-effect-management-information-flow--sandboxing-84-papers)
-  - [5. Surveys, Vision Papers, Workshops & Foundational AOP Classics (29 works)](#5-surveys-vision-papers-workshops--foundational-aop-classics-29-works)
-    - [5A. Foundational Agent-Oriented Programming (AOP) Classics (3 works)](#5a-foundational-agent-oriented-programming-aop-classics-3-works)
-    - [5B. Modern Surveys & Vision Papers (26 papers)](#5b-modern-surveys--vision-papers-26-papers)
-- [Part 2: Essays, Manifestos & Technical Posts (52 Works)](#part-2-essays-manifestos--technical-posts-52-works)
+- [Part 1: Academic Papers](#part-1-academic-papers)
+  - [1. Language Designs & Calculi for LLMs and Agents](#1-language-designs--calculi-for-llms-and-agents)
+  - [2. Token Efficiency, Syntax Design & Empirical PL-for-LLM Studies](#2-token-efficiency-syntax-design--empirical-pl-for-llm-studies)
+  - [3. Formal Verification, Type-Directed & Proof-Carrying Agent Coding](#3-formal-verification-type-directed--proof-carrying-agent-coding)
+    - [3A. Constrained, Type-Directed & Semantic Decoding](#3a-constrained-type-directed--semantic-decoding)
+    - [3B. Formal Verification, Vericoding & Proof-Carrying Agent Coding](#3b-formal-verification-vericoding--proof-carrying-agent-coding)
+  - [4. Agent Capability, Effect Management, Information-Flow & Sandboxing](#4-agent-capability-effect-management-information-flow--sandboxing)
+  - [5. Surveys, Vision Papers, Workshops & Foundational AOP Classics](#5-surveys-vision-papers-workshops--foundational-aop-classics)
+    - [5A. Foundational Agent-Oriented Programming (AOP) Classics](#5a-foundational-agent-oriented-programming-aop-classics)
+    - [5B. Modern Surveys & Vision Papers](#5b-modern-surveys--vision-papers)
+- [Part 2: Essays, Manifestos & Technical Posts](#part-2-essays-manifestos--technical-posts)
 
 ---
 
-## Part 1: Academic Papers (394 Works)
+## Part 1: Academic Papers
 
-### 1. Language Designs & Calculi for LLMs and Agents (65 papers)
+### 1. Language Designs & Calculi for LLMs and Agents
 
 1. **[Cache the Knowledge, Not Just the Prompt: Dynamic Datalog as the Action Language for LLM Agents](https://arxiv.org/abs/2611.29709)**
    - **Authors:** Bruno Rucy Carneiro Alves de Lima, Victor Henrique Cabral Pinheiro | **Venue:** AICCC 2026 | `arXiv:2611.29709` (2026-11-22, `cs.PL`) | HN: 2 pts (1 story)
@@ -284,7 +284,7 @@ Every entry is synchronized 1-to-1 with [`data/papers.json`](../data/papers.json
    - **Authors:** Luca Beurer-Kellner, Marc Fischer, Martin Vechev | **Venue:** PLDI 2023 | `arXiv:2212.06094` (2022-12-12, `cs.CL`) | HN: 2 pts (1 story)
    - **Takeaway:** Introduces Language Model Programming (LMP) and LMQL, compiling declarative where constraints and control flow into eager token masks cutting API costs by 26-85%.
 
-### 2. Token Efficiency, Syntax Design & Empirical PL-for-LLM Studies (49 papers)
+### 2. Token Efficiency, Syntax Design & Empirical PL-for-LLM Studies
 
 1. **[FlowPlan: Reducing the Token Cost of Coding Agents with Abstraction-Guided Planning and Verification](https://arxiv.org/abs/2611.13241)**
    - **Authors:** Melika Sepidband, Jiho Shin, Song Wang, Hadi Hemmati | **Venue:** arXiv:2611.13241, 2026 | `arXiv:2611.13241` (2026-11-09, `cs.SE`)
@@ -482,9 +482,9 @@ Every entry is synchronized 1-to-1 with [`data/papers.json`](../data/papers.json
    - **Authors:** Zhilong Wang, Lan Zhang, Chen Cao et al. (6 authors) | **Venue:** 2023 | `arXiv:2307.12488` (2023-07-24, `cs.CR`)
    - **Takeaway:** This paper investigates how naming affects LLMs on code analysis tasks.
 
-### 3. Formal Verification, Type-Directed & Proof-Carrying Agent Coding (167 papers)
+### 3. Formal Verification, Type-Directed & Proof-Carrying Agent Coding
 
-#### 3A. Constrained, Type-Directed & Semantic Decoding (58 papers)
+#### 3A. Constrained, Type-Directed & Semantic Decoding
 
 1. **[From Grammar Deltas to Token Masks: Incremental Constrained Decoding under Runtime Grammar Evolution](https://arxiv.org/abs/2611.32807)**
    - **Authors:** Hantao Hua, Jiming Su, Yonggang Che, Feng Zhu | **Venue:** arXiv:2611.32807, 2026 | `arXiv:2611.32807` (2026-11-24, `cs.CL`)
@@ -718,7 +718,7 @@ Every entry is synchronized 1-to-1 with [`data/papers.json`](../data/papers.json
    - **Authors:** Gabriel Poesia, Oleksandr Polozov, Vu Le et al. (7 authors) | **Venue:** 2022 | `arXiv:2201.11227` (2022-01-26, `cs.LG`)
    - **Takeaway:** In this paper, we propose Synchromesh: a framework for substantially improving the reliability of pre-trained models for code generation.
 
-#### 3B. Formal Verification, Vericoding & Proof-Carrying Agent Coding (109 papers)
+#### 3B. Formal Verification, Vericoding & Proof-Carrying Agent Coding
 
 1. **[CompCert4Lean: Porting a Verified C Compiler to Lean in Six Weeks with Parallel Coding Agents](https://arxiv.org/abs/2611.21084)**
    - **Authors:** Cong Wang, Zhiyang Chen, Fan Long, Martin Rinard | **Venue:** arXiv:2611.21084, 2026 | `arXiv:2611.21084` (2026-11-16, `cs.PL`)
@@ -1156,7 +1156,7 @@ Every entry is synchronized 1-to-1 with [`data/papers.json`](../data/papers.json
    - **Authors:** Emily First, Markus N. Rabe, Talia Ringer, Yuriy Brun | **Venue:** 2023 | `arXiv:2303.04910` (2023-03-08, `cs.LG`) | HN: 4 pts (3 stories)
    - **Takeaway:** This paper introduces a new method to automate formal verification: We use large language models, trained on natural language text and code and fine-tuned on proofs, to generate whole proofs for theorems at once, rather than one step at a time.
 
-### 4. Agent Capability, Effect Management, Information-Flow & Sandboxing (84 papers)
+### 4. Agent Capability, Effect Management, Information-Flow & Sandboxing
 
 1. **[TideSand: Performance-Accurate Sandbox Multiplexing for LLM Agents](https://arxiv.org/abs/2611.31118)**
    - **Authors:** Shulu Li, Hanchen Li, Xiaokun Chen et al. (11 authors) | **Venue:** arXiv:2611.31118, 2026 | `arXiv:2611.31118` (2026-11-23, `cs.OS`)
@@ -1494,9 +1494,9 @@ Every entry is synchronized 1-to-1 with [`data/papers.json`](../data/papers.json
    - **Authors:** Maxwell Crouse, Ibrahim Abdelaziz, Ramon Astudillo et al. (10 authors) | **Venue:** 2023 | `arXiv:2310.08535` (2023-10-12, `cs.AI`)
    - **Takeaway:** In this work we aim to alleviate the difficulty of designing and implementing new agents by proposing a minimalistic generation framework that simplifies the process of building agents.
 
-### 5. Surveys, Vision Papers, Workshops & Foundational AOP Classics (29 works)
+### 5. Surveys, Vision Papers, Workshops & Foundational AOP Classics
 
-#### 5A. Foundational Agent-Oriented Programming (AOP) Classics (3 works)
+#### 5A. Foundational Agent-Oriented Programming (AOP) Classics
 
 1. **[Programming Multi-Agent Systems in AgentSpeak using Jason](https://onlinelibrary.wiley.com/doi/book/10.1002/9780470061848)**
    - **Authors:** Rafael H. Bordini, Jomi Fred Hübner, Michael Wooldridge | **Venue:** John Wiley & Sons (Book), 2007
@@ -1510,7 +1510,7 @@ Every entry is synchronized 1-to-1 with [`data/papers.json`](../data/papers.json
    - **Authors:** Yoav Shoham | **Venue:** Artificial Intelligence 60(1):51-92, 1993
    - **Takeaway:** Founding paper of AOP introducing AGENT-0, mentalistic agent state (beliefs, capabilities, commitments), and speech-act communication protocols.
 
-#### 5B. Modern Surveys & Vision Papers (26 papers)
+#### 5B. Modern Surveys & Vision Papers
 
 1. **[Anatomy of an Agent Harness: Decisions, Invariants and Corner Cases](https://arxiv.org/abs/2611.19960)**
    - **Authors:** Resham Joshi | **Venue:** arXiv:2611.19960, 2026 | `arXiv:2611.19960` (2026-11-15, `cs.CL`) | HN: 6 pts (1 story)
@@ -1618,7 +1618,7 @@ Every entry is synchronized 1-to-1 with [`data/papers.json`](../data/papers.json
 
 ---
 
-## Part 2: Essays, Manifestos & Technical Posts (52 Works)
+## Part 2: Essays, Manifestos & Technical Posts
 
 1. **[X Article on Programming Languages and AI Agents](https://x.com/josevalim/status/2103133294317445290)**
    - **Authors:** Jose Valim | **Venue:** X (2026)

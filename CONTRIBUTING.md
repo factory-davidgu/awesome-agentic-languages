@@ -22,7 +22,11 @@ Please review [docs/taxonomy.md](docs/taxonomy.md) for the full multi-axis class
 
 ## Documentation Boundary Rule
 
-Keep `README.md` strictly reader-facing. Do **not** mention internal data files (`data/catalog.json`, `data/papers.json`, `data/discovery/*`), internal tier keys (`tier: "featured"`, `tier: "watchlist"`), automation scripts (`scripts/*`), or CLI commands in `README.md`. All data architecture, schema details, and maintainer workflows belong in this file, [data/README.md](data/README.md), and [AGENTS.md](AGENTS.md).
+Keep `README.md` strictly reader-facing and timeless:
+
+- Do **not** mention internal data files (`data/catalog.json`, `data/papers.json`, `data/discovery/*`), internal tier keys (`tier: "featured"`, `tier: "watchlist"`), automation scripts (`scripts/*`), or CLI commands in `README.md`.
+- Do **not** hardcode dynamic project, paper, or essay counts in `README.md` or in Markdown heading anchors; counts belong in the live Interactive Explorer and generated data files so prose and cross-document links stay static as listings change.
+- Put all data architecture, schema details, and maintainer workflows in this file, [data/README.md](data/README.md), and [AGENTS.md](AGENTS.md).
 
 ## Tiers and Promotion Criteria
 

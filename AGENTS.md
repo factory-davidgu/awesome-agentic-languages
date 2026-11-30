@@ -31,6 +31,7 @@ Repository guide for AI coding agents working in `awesome-agentic-languages`.
 `README.md` must stay strictly reader-facing:
 
 - Never mention internal data paths (`data/catalog.json`, `data/papers.json`, `data/discovery/*`, `data/README.md`), internal tier names (`tier: "featured"`, `tier: "watchlist"`), script paths (`scripts/*`), or CLI commands in `README.md`.
+- Never hardcode dynamic listing, project, paper, or essay counts in `README.md` or in Markdown heading anchors; live counts belong in the Interactive Explorer and generated data files so prose and cross-document anchors stay permanently static as the catalog evolves.
 - Put all schema details, contributor workflows, and automation instructions in `CONTRIBUTING.md`, `data/README.md`, and this `AGENTS.md`.
 
 ## Validation & Parity Invariants

@@ -5,12 +5,12 @@ A curated library of nascent programming languages, DSLs, formal-verification an
 Programming languages were historically co-designed for two audiences: human authors and deterministic machines. Coding and tool-using AI agents introduce a third audience with radically different economics, strengths, and failure modes. This repository tracks the emerging PL landscape (concentrated in 2024-2026) alongside the formal methods, capability systems, and classical Agent-Oriented Programming (AOP) lineage shaping it.
 
 > **Start Here**
-> - **[Interactive Explorer](https://factory-davidgu.github.io/awesome-agentic-languages/)** - Filter, sort, and chart all 471 projects and 446 papers/essays by GitHub stars, activity, citations, Hacker News discussion, category, and capability signals.
+> - **[Interactive Explorer](https://factory-davidgu.github.io/awesome-agentic-languages/)** - Filter, sort, and chart tracked projects, papers, and essays by GitHub stars, activity, citations, Hacker News discussion, category, and capability signals.
 > - **[Consolidated Library of Design Ideas](docs/design-ideas.md)** - Synthesis of the core patterns, trade-offs, and open problems across token efficiency, vericoding, capabilities/effects/IFC, Code Mode, semantic types, constrained decoding, and the pretraining cold-start problem.
-> - **[Structured Comparison Matrices](docs/comparison-matrix.md)** - Side-by-side tables comparing languages, DSLs, verification backends, capability models, runtimes, licenses, and maturity across five clusters.
-> - **[Watchlist of Emerging & Borderline Projects](docs/watchlist.md)** - 303 early-stage, dormant, and borderline agentic language projects monitored alongside the 168 featured entries in this README (471 tracked projects total).
-> - **[arXiv Papers Catalog](docs/arxiv.md)** - Dedicated chronological index of all 393 verified arXiv entries (391 papers and 2 arXiv manifestos, newest first) with submission dates, primary categories, venues, and takeaways.
-> - **[Annotated Paper & Essay Bibliography](docs/papers.md)** - All 394 verified academic papers (1993-2026, including 391 on arXiv) and 52 influential essays/manifestos (446 total works) with authors, venues, HN discussion counts, and key takeaways.
+> - **[Structured Comparison Matrices](docs/comparison-matrix.md)** - Side-by-side tables comparing languages, DSLs, verification backends, capability models, runtimes, licenses, and maturity across core clusters.
+> - **[Watchlist of Emerging & Borderline Projects](docs/watchlist.md)** - Early-stage, dormant, and borderline agentic language projects monitored alongside the featured entries in this README.
+> - **[arXiv Papers Catalog](docs/arxiv.md)** - Dedicated chronological index of verified arXiv papers and manifestos (newest first) with submission dates, primary categories, venues, and takeaways.
+> - **[Annotated Paper & Essay Bibliography](docs/papers.md)** - Complete bibliography of verified academic papers (1993-2026) and influential essays and manifestos with authors, venues, HN discussion counts, and key takeaways.
 > - **[Taxonomy, Inclusion Criteria & Disambiguation](docs/taxonomy.md)** - Multi-axis classification, inclusion boundaries, name-collision guide (e.g., `Tacit` vs. `TACIT`, `PACT` vs. `Pact`, `Marvin` vs. `Marvin (Prefect)`, `Sigil`), and archived/renamed tracking.
 
 ## Contents
@@ -213,9 +213,9 @@ Token-level grammar, regex, context-free grammar (CFG), probabilistic, and stati
 
 ## arXiv Papers
 
-This repository maintains a dedicated chronological catalog of **393 verified arXiv entries** (391 academic papers and 2 arXiv manifestos) across `cs.PL`, `cs.SE`, `cs.AI`, `cs.CL`, `cs.CR`, `cs.LO`, and `cs.LG` in **[docs/arxiv.md](docs/arxiv.md)**, sorted newest first with submission dates, primary categories, venues, and takeaways.
+This repository maintains a dedicated chronological catalog of verified arXiv papers and manifestos across `cs.PL`, `cs.SE`, `cs.AI`, `cs.CL`, `cs.CR`, `cs.LO`, and `cs.LG` in **[docs/arxiv.md](docs/arxiv.md)**, sorted newest first with submission dates, primary categories, venues, and takeaways.
 
-Below are 20 standout arXiv breakthroughs complementing the 20 landmark highlights in the next section:
+Below are standout arXiv breakthroughs complementing the landmark highlights in the next section:
 
 - [Airlock: Robust Sandboxing and Governance of Rogue Agents](https://arxiv.org/abs/2611.31010) `(2026-11-23, cs.CR)` - Pairs each agent VM with an Arm-CCA hardware-isolated Airlock VM mediating all storage and network I/O with tamper-proof audit logs.
 - [Cache the Knowledge, Not Just the Prompt: Dynamic Datalog as the Action Language for LLM Agents](https://arxiv.org/abs/2611.29709) `(2026-11-22, cs.PL, AICCC 2026)` - Uses a dynamic Datalog REPL as the agent action language, combining prompt caching with incremental rule reuse to cut output tokens by 23-82% over SQL and Python.
@@ -238,13 +238,13 @@ Below are 20 standout arXiv breakthroughs complementing the 20 landmark highligh
 - [Prompt Orchestration Markup Language](https://arxiv.org/abs/2508.13948) `(2025-08-19, cs.HC)` - Formalizes Microsoft POML, separating structured prompt components, data bindings, and presentation styling for maintainable LLM orchestration.
 - [Executable Code Actions Elicit Better LLM Agents](https://arxiv.org/abs/2402.01030) `(2024-02-01, cs.CL, ICML 2024)` - Introduces CodeAct, unifying agent tool calling into executable Python code actions for up to 20% higher task success over JSON/text formats.
 
-See **[docs/arxiv.md](docs/arxiv.md)** for all **393 verified arXiv entries** grouped by theme (newest first).
+See **[docs/arxiv.md](docs/arxiv.md)** for the full chronological arXiv catalog grouped by theme (newest first).
 
 ---
 
 ## Core Research Papers (Highlights)
 
-Twenty landmark papers illustrating the major technical trajectories. For the complete **394-paper annotated bibliography** (446 total works including 52 essays), see **[docs/papers.md](docs/papers.md)**; for the chronological **393-entry arXiv catalog**, see **[docs/arxiv.md](docs/arxiv.md)**.
+Landmark papers illustrating the major technical trajectories. For the complete annotated bibliography of papers and essays, see **[docs/papers.md](docs/papers.md)**; for the chronological arXiv catalog, see **[docs/arxiv.md](docs/arxiv.md)**.
 
 ### Language Designs & Agent Calculi
 - [The LLMbda Calculus: AI Agents, Conversations, and Information Flow](https://arxiv.org/abs/2602.20064) `(2026)` - Call-by-value agent calculus with first-class conversations, dynamic IFC labels, and a machine-checked Lean noninterference proof over an executable harness blocking 1,294/1,296 prompt-injection attacks.
@@ -278,7 +278,7 @@ Twenty landmark papers illustrating the major technical trajectories. For the co
 
 ## Influential Essays, Manifestos & Meta-Indexes
 
-Selected essays shaping the agentic PL debate. See **[docs/papers.md](docs/papers.md#part-2-essays-manifestos--technical-posts-52-works)** for all 52 verified essays, manifestos, and technical posts.
+Selected essays shaping the agentic PL debate. See **[docs/papers.md](docs/papers.md#part-2-essays-manifestos--technical-posts)** for the full list of verified essays, manifestos, and technical posts.
 
 - [agentlanguages.dev](https://agentlanguages.dev/) `(2026)` - Community catalog tracking 50+ nascent agent-designed languages across syntactic/representational, verification/semantic, and orchestration camps.
 - [A Language For Agents](https://lucumr.pocoo.org/2026/2/9/a-language-for-agents/) `(Armin Ronacher, Feb 2026)` - Enumerates concrete PL traits coding agents thrive on (local reasoning, greppable context-free syntax, `Result` types, minimal diffs) and traits they fight (heavy macros, implicit re-exports).
