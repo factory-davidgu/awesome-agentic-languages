@@ -20,6 +20,17 @@ Please review [docs/taxonomy.md](docs/taxonomy.md) for the full multi-axis class
   - General-purpose host-language agent SDKs, chat wrappers, or prompt-string helper libraries without a distinct language, grammar, type system, or compiler paradigm (e.g., generic orchestration SDKs).
   - Unverified vaporware without a public specification, working artifact, or paper.
 
+## Documentation Boundary Rule
+
+Keep `README.md` strictly reader-facing. Do **not** mention internal data files (`data/catalog.json`, `data/papers.json`, `data/discovery/*`), internal tier keys (`tier: "featured"`, `tier: "watchlist"`), automation scripts (`scripts/*`), or CLI commands in `README.md`. All data architecture, schema details, and maintainer workflows belong in this file, [data/README.md](data/README.md), and [AGENTS.md](AGENTS.md).
+
+## Tiers and Promotion Criteria
+
+Every tracked project in [data/catalog.json](data/catalog.json) has a `tier` field:
+
+- **`"featured"` (rendered in `README.md`):** Actively maintained or historically foundational projects with clear scope fit and verifiable signal (for example, >=50 GitHub stars with active development, a peer-reviewed paper or major lab release, or a notable technical launch).
+- **`"watchlist"` (rendered in [docs/watchlist.md](docs/watchlist.md)):** Early-stage projects (<15 stars without a paper or notable launch), dormant repositories (>12 months since last push), or borderline projects near the language/framework boundary. Weekly polling tracks watchlist momentum so breakout projects can be promoted to `"featured"`.
+
 ## Formatting Guidelines
 
 1. **One canonical entry per project in `README.md`.** If a language spans multiple axes (for example, formal verification and capabilities), place its full entry in its primary category and add at most a brief cross-reference note in secondary sections.
@@ -28,20 +39,51 @@ Please review [docs/taxonomy.md](docs/taxonomy.md) for the full multi-axis class
    - [Project Name](https://canonical-url) `(YYYY)` - Crisp 1-2 sentence technical description focusing on what the language or system actually does.
    ```
    Add concise status tags only when helpful: `` `[Research]` ``, `` `[Archived]` ``, `` `[Superseded]` ``, `` `[Source-Available]` ``, or `` `[Experiment]` ``.
-3. **Disambiguate colliding names.** If a project shares a name with another language in this list (e.g., `Tacit` vs. `TACIT`, `PACT` vs. `Pact`), clarify the distinction in both `README.md` and `docs/taxonomy.md`.
+3. **Disambiguate colliding names.** If a project shares a name with another language in this list (e.g., `Tacit` vs. `TACIT`, `PACT` vs. `Pact`, `Marvin` vs. `Marvin (Prefect)`), assign distinct kebab-case IDs in `data/catalog.json` and clarify the distinction in both `README.md` and `docs/taxonomy.md`.
 4. **Keep Markdown and structured data in sync (required):**
-   - Every new language, DSL, grammar engine, ecosystem, model, or AOP entry **must** be added to [data/catalog.json](data/catalog.json) with `"tier": "featured"` (plus a matching bullet in `README.md`) or `"tier": "watchlist"` (plus a matching bullet in [docs/watchlist.md](docs/watchlist.md)). See [data/README.md](data/README.md) for field definitions and the controlled tag vocabulary; `scripts/validate_data.py` enforces 1-to-1 parity for both tiers.
-   - Every new paper or essay **must** be added to both [docs/papers.md](docs/papers.md) and [data/papers.json](data/papers.json) (and arXiv papers must also be added to [docs/arxiv.md](docs/arxiv.md) with `arxiv_id`, `submitted`, and `primary_category`).
-   - Add new core languages/DSLs/engines to the matching cluster table in [docs/comparison-matrix.md](docs/comparison-matrix.md), and update [docs/design-ideas.md](docs/design-ideas.md) when a new entry shifts a substantive design pattern.
-5. **Style:** Keep prose direct, factual, and free of marketing hype. Avoid em dashes; use hyphens (` - `), commas, colons, or separate sentences.
+   - Every project **must** be added to [data/catalog.json](data/catalog.json) with `"tier": "featured"` (plus a matching bullet in `README.md`) or `"tier": "watchlist"` (plus a matching bullet in [docs/watchlist.md](docs/watchlist.md)). See [data/README.md](data/README.md) for full field definitions, JSON Schemas, and the controlled tag vocabulary.
+   - Every paper or essay **must** be added to both [docs/papers.md](docs/papers.md) and [data/papers.json](data/papers.json). Every arXiv paper or arXiv manifesto must also include `arxiv_id`, `submitted`, and `primary_category`, and appear in [docs/arxiv.md](docs/arxiv.md).
+   - Add new core featured languages, DSLs, and decoding engines to the matching cluster table in [docs/comparison-matrix.md](docs/comparison-matrix.md), and update [docs/design-ideas.md](docs/design-ideas.md) when a new entry shifts a substantive design pattern.
+   - Record reviewed-and-rejected GitHub repos in [data/discovery/seen.json](data/discovery/seen.json) so discovery scripts do not repeatedly re-surface them, and record false-positive Hacker News story IDs in [data/discovery/hn_overrides.json](data/discovery/hn_overrides.json).
+5. **Style:** Keep prose direct, factual, and free of marketing hype. Avoid em dashes; use hyphens (` - `), commas, colons, or separate sentences. Never invent URLs, star counts, citation counts, or benchmark claims.
 
-## Verification Before Submitting
+## Machine-Readable Data & Maintainer Scripts
 
-Run the built-in zero-dependency verification scripts from the repository root:
+All structured datasets and schemas live under [data/](data/README.md):
+
+- `data/catalog.json` and `data/papers.json` (canonical JSON sources validated against `data/schema/*.schema.json`)
+- `data/catalog.csv` and `data/papers.csv` (flat CSV exports including derived activity, citation, and HN columns)
+- `data/snapshots/YYYY-MM-DD.json` (dated GitHub star/activity snapshots)
+- `data/discovery/seen.json`, `data/discovery/hn_overrides.json`, `data/discovery/related-lists.json`, `data/discovery-queries.json`, and `data/arxiv-queries.json`
+- `site/data/explorer.json` (compiled deterministic dataset powering the GitHub Pages Interactive Explorer)
+
+All automation scripts under `scripts/` use the Python 3 standard library only:
 
 ```bash
+python3 scripts/validate_data.py             # Enforce schemas, tags, cross-refs, discovery registries, and 1-to-1 Markdown parity
+python3 scripts/verify_links.py --offline    # Check internal file links, heading anchors, and duplicate URLs (omit --offline for live HTTP checks)
+python3 scripts/poll_github.py               # Refresh live GitHub metrics in data/catalog.json and write data/snapshots/YYYY-MM-DD.json
+python3 scripts/poll_citations.py            # Refresh live paper citation counts in data/papers.json via OpenAlex (and optional S2 fallback)
+python3 scripts/hn_mine.py . --refresh-hn    # Refresh per-entry Hacker News metrics in data/catalog.json and data/papers.json
+python3 scripts/hn_mine.py . --report-summary --limit 20  # Report-only HN candidate mining
+python3 scripts/diff_lists.py --role related # Report-only diff against curated external awesome lists
+python3 scripts/discover.py                  # Search GitHub (45 queries) for uncataloged candidate repos
+python3 scripts/poll_arxiv.py                # Poll arXiv API (43 queries) for uncataloged candidate papers (report-only)
+python3 scripts/export.py                    # Regenerate data/catalog.csv and data/papers.csv
+python3 scripts/charts.py                    # Regenerate SVG summary charts under docs/charts/
+python3 scripts/build_site.py                # Regenerate site/data/explorer.json for the GitHub Pages explorer
+```
+
+## Verification Before Opening a Pull Request
+
+Run from the repository root:
+
+```bash
+python3 scripts/build_site.py
+python3 scripts/export.py
+python3 scripts/charts.py
 python3 scripts/validate_data.py
 python3 scripts/verify_links.py
 ```
 
-Ensure there are zero schema/parity errors, zero broken internal file links or `#heading-anchor` references, zero duplicate primary external URLs in `README.md`, and zero dead (404) external URLs. To refresh live GitHub metrics, CSV exports, and SVG charts locally, run `python3 scripts/poll_github.py && python3 scripts/export.py && python3 scripts/charts.py`.
+Ensure there are zero schema or parity errors, zero broken internal links or `#heading-anchor` references, zero duplicate primary external URLs, and zero dead (404) external URLs.

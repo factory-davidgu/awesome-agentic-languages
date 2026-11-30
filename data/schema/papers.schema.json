@@ -200,6 +200,52 @@
               "type": "null"
             }
           ]
+        },
+        "citations": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/CitationData"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "CitationData": {
+      "type": "object",
+      "required": [
+        "count",
+        "source",
+        "source_id",
+        "source_url",
+        "fetched_at"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "source": {
+          "type": "string",
+          "enum": [
+            "openalex",
+            "semantic_scholar"
+          ]
+        },
+        "source_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_url": {
+          "type": "string",
+          "pattern": "^https?://"
+        },
+        "fetched_at": {
+          "type": "string",
+          "format": "date-time"
         }
       }
     },

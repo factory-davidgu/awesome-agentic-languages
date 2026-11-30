@@ -2,7 +2,7 @@
 
 > **Companion docs:** [README](../README.md) | [Design Ideas](design-ideas.md) | [Comparison Matrices](comparison-matrix.md) | [arXiv Papers](arxiv.md) | [Annotated Papers & Essays](papers.md) | [Taxonomy & Disambiguation](taxonomy.md)
 
-This watchlist tracks **303 verified public projects** recorded in [`data/catalog.json`](../data/catalog.json) with `"tier": "watchlist"` that are not yet promoted into `README.md` (`tier: "featured"`, 168 entries). Projects land here when they are early-stage (<15 stars without a peer-reviewed paper or notable community launch), dormant for more than 12 months, or borderline against our language/framework boundary. Weekly GitHub polling (`scripts/poll_github.py`) and Hacker News mining (`scripts/hn_mine.py`) monitor tracked repositories so active breakouts can be promoted cleanly.
+This watchlist tracks **303 verified public projects** alongside the 168 featured entries in [README.md](../README.md) (471 tracked projects total). Projects land here when they are early-stage (<15 stars without a peer-reviewed paper or notable community launch), dormant for more than 12 months, or borderline against our language/framework boundary. Activity and community traction are monitored regularly so active breakouts can be promoted cleanly.
 
 ## Coverage Summary
 

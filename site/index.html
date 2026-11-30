@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Awesome Agentic Programming Languages - Interactive Explorer</title>
+  <meta name="description" content="Interactive research explorer of programming languages, DSLs, formal verification & capability systems, constrained decoding grammars, and academic papers built for AI agents.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563eb'/%3E%3Cpath d='M9 22L16 9l7 13h-3.6l-3.4-6.8L12.6 22H9z' fill='%23fff'/%3E%3Ccircle cx='16' cy='21' r='2.2' fill='%2393c5fd'/%3E%3C/svg%3E">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('aal-theme');
+        var theme = saved === 'dark' || saved === 'light'
+          ? saved
+          : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 32 32" fill="none">
+            <rect width="32" height="32" rx="8" fill="currentColor" opacity="0.12"/>
+            <path d="M9 22.5L16 8.5L23 22.5H19.4L16 15.6L12.6 22.5H9Z" fill="currentColor"/>
+            <circle cx="16" cy="21" r="2.2" fill="currentColor" opacity="0.55"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <h1>Awesome Agentic Languages</h1>
+          <p class="subtitle">Curated research directory of languages, DSLs, verification systems &amp; papers built for AI agents</p>
+        </div>
+      </div>
+
+      <nav class="header-links" aria-label="Repository resources">
+        <a id="link-repo" class="nav-link" href="https://github.com/factory-davidgu/awesome-agentic-languages" target="_blank" rel="noopener noreferrer">
+          <svg width="15" height="15" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+          <span>GitHub</span>
+        </a>
+        <a id="link-design" class="nav-link" href="https://github.com/factory-davidgu/awesome-agentic-languages/blob/main/docs/design-ideas.md" target="_blank" rel="noopener noreferrer">Design Ideas</a>
+        <a id="link-matrix" class="nav-link" href="https://github.com/factory-davidgu/awesome-agentic-languages/blob/main/docs/comparison-matrix.md" target="_blank" rel="noopener noreferrer">Comparison Matrix</a>
+        <a id="link-taxonomy" class="nav-link" href="https://github.com/factory-davidgu/awesome-agentic-languages/blob/main/docs/taxonomy.md" target="_blank" rel="noopener noreferrer">Taxonomy</a>
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle dark and light theme" title="Toggle theme">
+          <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+          <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <!-- Loading / Error Banner -->
+    <div id="status-banner" class="status-banner hidden" role="status" aria-live="polite"></div>
+
+    <!-- Live KPI Strip -->
+    <section class="kpi-section" aria-label="Catalog overview metrics">
+      <div id="kpi-grid" class="kpi-grid">
+        <div class="kpi-card skeleton-card"><div class="kpi-label">Tracked Projects</div><div class="kpi-value">-</div><div class="kpi-sub">Loading catalog…</div></div>
+        <div class="kpi-card skeleton-card"><div class="kpi-label">Combined Stars</div><div class="kpi-value">-</div><div class="kpi-sub">GitHub snapshots</div></div>
+        <div class="kpi-card skeleton-card"><div class="kpi-label">Active (30d)</div><div class="kpi-value">-</div><div class="kpi-sub">Recent commits</div></div>
+        <div class="kpi-card skeleton-card"><div class="kpi-label">Papers &amp; Essays</div><div class="kpi-value">-</div><div class="kpi-sub">Annotated works</div></div>
+        <div class="kpi-card skeleton-card"><div class="kpi-label">Total Citations</div><div class="kpi-value">-</div><div class="kpi-sub">OpenAlex / S2</div></div>
+        <div class="kpi-card skeleton-card"><div class="kpi-label">HN Discussions</div><div class="kpi-value">-</div><div class="kpi-sub">Matched threads</div></div>
+      </div>
+      <div class="meta-strip">
+        <span id="meta-updated" class="meta-item">Loading dataset…</span>
+        <span class="meta-hint">Press <kbd>/</kbd> to search · Click any row for full metrics &amp; links</span>
+      </div>
+    </section>
+
+    <!-- Primary Tab Navigation -->
+    <div class="tabs-bar" role="tablist" aria-label="Explorer views">
+      <button id="tab-btn-projects" class="tab-btn active" role="tab" type="button" aria-selected="true" aria-controls="panel-projects" data-tab="projects">
+        <span>Languages &amp; DSLs</span>
+        <span id="tab-count-projects" class="tab-count">-</span>
+      </button>
+      <button id="tab-btn-papers" class="tab-btn" role="tab" type="button" aria-selected="false" aria-controls="panel-papers" data-tab="papers">
+        <span>Papers &amp; Essays</span>
+        <span id="tab-count-papers" class="tab-count">-</span>
+      </button>
+      <button id="tab-btn-analytics" class="tab-btn" role="tab" type="button" aria-selected="false" aria-controls="panel-analytics" data-tab="analytics">
+        <span>Analytics &amp; Charts</span>
+      </button>
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- TAB 1: PROJECTS                                                     -->
+    <!-- =================================================================== -->
+    <section id="panel-projects" class="tab-panel" role="tabpanel" aria-labelledby="tab-btn-projects">
+      <div class="controls-card">
+        <div class="controls-row controls-primary">
+          <div id="proj-tier-seg" class="segmented" role="group" aria-label="Project tier">
+            <button type="button" class="seg-btn active" data-tier="all">All <span class="seg-count" data-tier-count="all">-</span></button>
+            <button type="button" class="seg-btn" data-tier="featured">Featured <span class="seg-count" data-tier-count="featured">-</span></button>
+            <button type="button" class="seg-btn" data-tier="watchlist">Watchlist <span class="seg-count" data-tier-count="watchlist">-</span></button>
+          </div>
+
+          <div class="search-wrap">
+            <svg class="search-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input id="proj-search" class="search-input" type="search" placeholder="Search languages, orgs, repos, tags, notes…" autocomplete="off" spellcheck="false" aria-label="Search projects">
+            <kbd class="search-kbd" aria-hidden="true">/</kbd>
+            <button id="proj-search-clear" class="search-clear hidden" type="button" aria-label="Clear project search">&times;</button>
+          </div>
+
+          <div class="toolbar-actions">
+            <div class="popover-anchor">
+              <button id="proj-cols-btn" class="btn btn-subtle" type="button" aria-expanded="false" aria-controls="proj-cols-menu">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18M15 3v18"/></svg>
+                <span>Columns</span>
+              </button>
+              <div id="proj-cols-menu" class="popover-menu hidden" role="menu" aria-label="Toggle table columns"></div>
+            </div>
+
+            <button id="proj-density-btn" class="btn btn-subtle" type="button" title="Toggle table row density">
+              <span id="proj-density-label">Comfortable</span>
+            </button>
+
+            <button id="proj-export-csv" class="btn btn-subtle" type="button" title="Download filtered projects as CSV">CSV</button>
+            <button id="proj-export-json" class="btn btn-subtle" type="button" title="Download filtered projects as JSON">JSON</button>
+          </div>
+        </div>
+
+        <!-- Quick preset chips -->
+        <div id="proj-presets" class="preset-row" role="group" aria-label="Quick filter presets"></div>
+
+        <!-- Multi-facet filter row -->
+        <div class="facets-row">
+          <label class="facet">
+            <span class="facet-label">Category</span>
+            <select id="proj-cat" class="select"></select>
+          </label>
+          <label class="facet">
+            <span class="facet-label">Classification</span>
+            <select id="proj-cls" class="select"></select>
+          </label>
+          <label class="facet">
+            <span class="facet-label">Activity</span>
+            <select id="proj-act" class="select"></select>
+          </label>
+          <label class="facet">
+            <span class="facet-label">Status</span>
+            <select id="proj-status" class="select"></select>
+          </label>
+          <label class="facet">
+            <span class="facet-label">Year</span>
+            <select id="proj-year" class="select"></select>
+          </label>
+          <label class="facet">
+            <span class="facet-label">Min Stars</span>
+            <select id="proj-stars" class="select"></select>
+          </label>
+          <label class="facet">
+            <span class="facet-label">License</span>
+            <select id="proj-license" class="select"></select>
+          </label>
+          <div class="facet popover-anchor">
+            <span class="facet-label">Tags</span>
+            <button id="proj-tags-btn" class="select select-btn" type="button" aria-expanded="false" aria-controls="proj-tags-menu">All tags</button>
+            <div id="proj-tags-menu" class="popover-menu tag-popover hidden">
+              <input id="proj-tags-filter" class="popover-search" type="search" placeholder="Filter tags…" autocomplete="off">
+              <div id="proj-tags-list" class="tag-picker-list"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Active filter pills + match count -->
+        <div class="results-bar">
+          <div class="results-summary">
+            <span id="proj-match-count" class="match-count">Showing - projects</span>
+            <div id="proj-active-pills" class="active-pills"></div>
+          </div>
+          <button id="proj-reset-btn" class="btn-link hidden" type="button">Reset all filters</button>
+        </div>
+      </div>
+
+      <!-- Projects Data Table -->
+      <div class="table-card">
+        <div class="table-scroll">
+          <table id="proj-table" class="data-table">
+            <thead id="proj-thead"></thead>
+            <tbody id="proj-tbody"></tbody>
+          </table>
+        </div>
+        <div id="proj-pagination" class="pagination-bar"></div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- TAB 2: PAPERS & ESSAYS                                              -->
+    <!-- =================================================================== -->
+    <section id="panel-papers" class="tab-panel hidden" role="tabpanel" aria-labelledby="tab-btn-papers">
+      <div class="controls-card">
+        <div class="controls-row controls-primary">
+          <div id="paper-kind-seg" class="segmented" role="group" aria-label="Work kind">
+            <button type="button" class="seg-btn active" data-kind="all">All <span class="seg-count" data-kind-count="all">-</span></button>
+            <button type="button" class="seg-btn" data-kind="paper">Papers <span class="seg-count" data-kind-count="paper">-</span></button>
+            <button type="button" class="seg-btn" data-kind="essay">Essays <span class="seg-count" data-kind-count="essay">-</span></button>
+            <button type="button" class="seg-btn" data-kind="arxiv">arXiv Only <span class="seg-count" data-kind-count="arxiv">-</span></button>
+          </div>
+
+          <div class="search-wrap">
+            <svg class="search-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input id="paper-search" class="search-input" type="search" placeholder="Search titles, authors, venues, arXiv IDs, takeaways, tags…" autocomplete="off" spellcheck="false" aria-label="Search papers and essays">
+            <kbd class="search-kbd" aria-hidden="true">/</kbd>
+            <button id="paper-search-clear" class="search-clear hidden" type="button" aria-label="Clear paper search">&times;</button>
+          </div>
+
+          <div class="toolbar-actions">
+            <button id="paper-export-csv" class="btn btn-subtle" type="button" title="Download filtered papers as CSV">CSV</button>
+            <button id="paper-export-json" class="btn btn-subtle" type="button" title="Download filtered papers as JSON">JSON</button>
+          </div>
+        </div>
+
+        <div class="facets-row">
+          <label class="facet">
+            <span class="facet-label">Theme</span>
+            <select id="paper-theme" class="select"></select>
+          </label>
+          <label class="facet">
+            <span class="facet-label">Year</span>
+            <select id="paper-year" class="select"></select>
+          </label>
+          <label class="facet">
+            <span class="facet-label">arXiv Category</span>
+            <select id="paper-acat" class="select"></select>
+          </label>
+          <label class="facet">
+            <span class="facet-label">Min Citations</span>
+            <select id="paper-cites" class="select"></select>
+          </label>
+          <div class="facet">
+            <span class="facet-label">Linkage</span>
+            <button id="paper-linked-btn" class="toggle-chip" type="button" aria-pressed="false">Has Linked Project</button>
+          </div>
+          <div class="facet popover-anchor">
+            <span class="facet-label">Tags</span>
+            <button id="paper-tags-btn" class="select select-btn" type="button" aria-expanded="false" aria-controls="paper-tags-menu">All tags</button>
+            <div id="paper-tags-menu" class="popover-menu tag-popover hidden">
+              <input id="paper-tags-filter" class="popover-search" type="search" placeholder="Filter tags…" autocomplete="off">
+              <div id="paper-tags-list" class="tag-picker-list"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="results-bar">
+          <div class="results-summary">
+            <span id="paper-match-count" class="match-count">Showing - works</span>
+            <div id="paper-active-pills" class="active-pills"></div>
+          </div>
+          <button id="paper-reset-btn" class="btn-link hidden" type="button">Reset all filters</button>
+        </div>
+      </div>
+
+      <div class="table-card">
+        <div class="table-scroll">
+          <table id="paper-table" class="data-table">
+            <thead id="paper-thead"></thead>
+            <tbody id="paper-tbody"></tbody>
+          </table>
+        </div>
+        <div id="paper-pagination" class="pagination-bar"></div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- TAB 3: ANALYTICS & CHARTS                                           -->
+    <!-- =================================================================== -->
+    <section id="panel-analytics" class="tab-panel hidden" role="tabpanel" aria-labelledby="tab-btn-analytics">
+      <div class="analytics-toolbar">
+        <div class="analytics-scope">
+          <span class="facet-label">Scope</span>
+          <div id="analytics-scope-seg" class="segmented" role="group" aria-label="Analytics project scope">
+            <button type="button" class="seg-btn active" data-scope="all">All Projects</button>
+            <button type="button" class="seg-btn" data-scope="featured">Featured Only</button>
+          </div>
+        </div>
+        <p class="analytics-hint">Click any bar to filter the catalog or inspect full project &amp; paper metrics.</p>
+      </div>
+
+      <div class="charts-grid">
+        <article class="chart-card chart-wide">
+          <div class="chart-head">
+            <div>
+              <h2>Projects by Category</h2>
+              <p class="chart-sub">Featured vs. Watchlist distribution · Click a category to filter Projects</p>
+            </div>
+          </div>
+          <div id="chart-categories" class="chart-body"></div>
+        </article>
+
+        <article class="chart-card">
+          <div class="chart-head">
+            <div>
+              <h2>Launch Timeline by Year</h2>
+              <p class="chart-sub">Emergence of agentic PLs over time · Click a year to filter</p>
+            </div>
+          </div>
+          <div id="chart-years" class="chart-body"></div>
+        </article>
+
+        <article class="chart-card">
+          <div class="chart-head">
+            <div>
+              <h2>Repository Activity Freshness</h2>
+              <p class="chart-sub">Time since most recent GitHub push · Click a band to filter</p>
+            </div>
+          </div>
+          <div id="chart-activity" class="chart-body"></div>
+        </article>
+
+        <article class="chart-card">
+          <div class="chart-head">
+            <div>
+              <h2>Top 15 Projects by GitHub Stars</h2>
+              <p class="chart-sub">Click any project to open its detail drawer</p>
+            </div>
+          </div>
+          <div id="chart-stars" class="chart-body"></div>
+        </article>
+
+        <article class="chart-card">
+          <div class="chart-head">
+            <div>
+              <h2>Top 15 Projects by Hacker News Points</h2>
+              <p class="chart-sub">Peak story points · Click any project for discussions</p>
+            </div>
+          </div>
+          <div id="chart-hn" class="chart-body"></div>
+        </article>
+
+        <article class="chart-card">
+          <div class="chart-head">
+            <div>
+              <h2>Top 15 Papers by Citation Count</h2>
+              <p class="chart-sub">All bibliography works · Click any paper for details</p>
+            </div>
+          </div>
+          <div id="chart-citations" class="chart-body"></div>
+        </article>
+
+        <article class="chart-card">
+          <div class="chart-head">
+            <div>
+              <h2>Top 16 Design Trends &amp; Tags</h2>
+              <p class="chart-sub">Most frequent technical patterns · Click a tag to filter Projects</p>
+            </div>
+          </div>
+          <div id="chart-tags" class="chart-body"></div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Built from canonical <code>data/catalog.json</code>, <code>data/papers.json</code> &amp; GitHub/citation snapshots. Zero external runtime dependencies.</span>
+      <span id="footer-stats"></span>
+    </div>
+  </footer>
+
+  <!-- Slide-over Detail Drawer -->
+  <div id="drawer-backdrop" class="drawer-backdrop hidden" aria-hidden="true"></div>
+  <aside id="detail-drawer" class="drawer hidden" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
+    <div class="drawer-header">
+      <div class="drawer-nav">
+        <button id="drawer-prev" class="btn btn-subtle btn-sm" type="button" title="Previous item (←)">&larr; Prev</button>
+        <button id="drawer-next" class="btn btn-subtle btn-sm" type="button" title="Next item (→)">Next &rarr;</button>
+        <span id="drawer-pos" class="drawer-pos"></span>
+      </div>
+      <div class="drawer-actions">
+        <button id="drawer-copy-link" class="btn btn-subtle btn-sm" type="button" title="Copy permalink">Copy Link</button>
+        <button id="drawer-close" class="icon-btn" type="button" aria-label="Close detail drawer" title="Close (Esc)">&times;</button>
+      </div>
+    </div>
+    <div id="drawer-body" class="drawer-body"></div>
+  </aside>
+
+  <!-- Floating SVG Chart Tooltip -->
+  <div id="chart-tooltip" class="chart-tooltip hidden" role="tooltip"></div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

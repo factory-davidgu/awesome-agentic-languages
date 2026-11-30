@@ -5,13 +5,13 @@ A curated library of nascent programming languages, DSLs, formal-verification an
 Programming languages were historically co-designed for two audiences: human authors and deterministic machines. Coding and tool-using AI agents introduce a third audience with radically different economics, strengths, and failure modes. This repository tracks the emerging PL landscape (concentrated in 2024-2026) alongside the formal methods, capability systems, and classical Agent-Oriented Programming (AOP) lineage shaping it.
 
 > **Start Here**
+> - **[Interactive Explorer](https://factory-davidgu.github.io/awesome-agentic-languages/)** - Filter, sort, and chart all 471 projects and 446 papers/essays by GitHub stars, activity, citations, Hacker News discussion, category, and capability signals.
 > - **[Consolidated Library of Design Ideas](docs/design-ideas.md)** - Synthesis of the core patterns, trade-offs, and open problems across token efficiency, vericoding, capabilities/effects/IFC, Code Mode, semantic types, constrained decoding, and the pretraining cold-start problem.
 > - **[Structured Comparison Matrices](docs/comparison-matrix.md)** - Side-by-side tables comparing languages, DSLs, verification backends, capability models, runtimes, licenses, and maturity across five clusters.
-> - **[Watchlist of Emerging & Borderline Projects](docs/watchlist.md)** - 303 early-stage, dormant, and borderline agentic language projects tracked in `data/catalog.json` (`tier: "watchlist"`) and monitored weekly for promotion alongside 168 featured entries in this README (471 tracked projects total).
-> - **[arXiv Papers Catalog](docs/arxiv.md)** - Dedicated chronological index of all 393 verified arXiv entries (391 papers and 2 arXiv manifestos, newest first) with submission dates, primary categories, venues, and automated report-only polling (`scripts/poll_arxiv.py`).
+> - **[Watchlist of Emerging & Borderline Projects](docs/watchlist.md)** - 303 early-stage, dormant, and borderline agentic language projects monitored alongside the 168 featured entries in this README (471 tracked projects total).
+> - **[arXiv Papers Catalog](docs/arxiv.md)** - Dedicated chronological index of all 393 verified arXiv entries (391 papers and 2 arXiv manifestos, newest first) with submission dates, primary categories, venues, and takeaways.
 > - **[Annotated Paper & Essay Bibliography](docs/papers.md)** - All 394 verified academic papers (1993-2026, including 391 on arXiv) and 52 influential essays/manifestos (446 total works) with authors, venues, HN discussion counts, and key takeaways.
 > - **[Taxonomy, Inclusion Criteria & Disambiguation](docs/taxonomy.md)** - Multi-axis classification, inclusion boundaries, name-collision guide (e.g., `Tacit` vs. `TACIT`, `PACT` vs. `Pact`, `Marvin` vs. `Marvin (Prefect)`, `Sigil`), and archived/renamed tracking.
-> - **[Machine-Readable Catalog & Polling Scripts](data/README.md)** - Structured `data/catalog.json`, `data/papers.json`, JSON Schemas, CSV exports (with GitHub and Hacker News metrics), dated GitHub snapshots, related-list diffing, and stdlib Python polling/discovery/chart scripts.
 
 ## Contents
 
@@ -213,7 +213,7 @@ Token-level grammar, regex, context-free grammar (CFG), probabilistic, and stati
 
 ## arXiv Papers
 
-This repository maintains a dedicated chronological catalog of **393 verified arXiv entries** (391 academic papers and 2 arXiv manifestos) across `cs.PL`, `cs.SE`, `cs.AI`, `cs.CL`, `cs.CR`, `cs.LO`, and `cs.LG` in **[docs/arxiv.md](docs/arxiv.md)** (newest first, with submission dates, primary categories, venues, and takeaways), synchronized with [`data/papers.json`](data/papers.json) and monitored via [`scripts/poll_arxiv.py`](scripts/poll_arxiv.py) (43 curated queries).
+This repository maintains a dedicated chronological catalog of **393 verified arXiv entries** (391 academic papers and 2 arXiv manifestos) across `cs.PL`, `cs.SE`, `cs.AI`, `cs.CL`, `cs.CR`, `cs.LO`, and `cs.LG` in **[docs/arxiv.md](docs/arxiv.md)**, sorted newest first with submission dates, primary categories, venues, and takeaways.
 
 Below are 20 standout arXiv breakthroughs complementing the 20 landmark highlights in the next section:
 
@@ -359,7 +359,7 @@ Mature verification languages anchoring the 2024-2026 "vericoding" wave (and ser
 
 ## Related Lists
 
-Curated external catalogs and topic-specific awesome lists that complement this repository (monitored via `data/discovery/related-lists.json` and `scripts/diff_lists.py`):
+Curated external catalogs and topic-specific awesome lists that complement this repository:
 
 - [aallan/agentlanguages](https://github.com/aallan/agentlanguages) ([agentlanguages.dev](https://agentlanguages.dev/)) - Community catalog of languages designed for AI agents.
 - [robertdevore/awesome-ai-programming-languages](https://github.com/robertdevore/awesome-ai-programming-languages) - Curated index of AI programming languages, DSLs, and adjacent programming models.
@@ -373,7 +373,7 @@ Curated external catalogs and topic-specific awesome lists that complement this 
 
 ## Contributing
 
-Contributions, corrections, newly launched languages, and recent papers are welcome. Featured entries must be added to both `README.md` and `data/catalog.json` (`tier: "featured"`), watchlist entries to `docs/watchlist.md` and `data/catalog.json` (`tier: "watchlist"`), and papers/essays to `docs/papers.md` (and `docs/arxiv.md` if on arXiv) plus `data/papers.json`, enforced by `python3 scripts/validate_data.py`. Please read [CONTRIBUTING.md](CONTRIBUTING.md), [data/README.md](data/README.md), and [docs/taxonomy.md](docs/taxonomy.md) before opening a pull request.
+Contributions, corrections, newly launched languages, and recent papers are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) for inclusion criteria, formatting guidelines, and submission instructions, and [docs/taxonomy.md](docs/taxonomy.md) for category definitions.
 
 ## License
 

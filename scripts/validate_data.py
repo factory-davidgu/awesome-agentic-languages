@@ -47,6 +47,30 @@ SKIP_README_SECTIONS = {
 }
 
 
+def validate_citations(citations: Any, ctx: str, errors: List[str]) -> None:
+    if citations is None:
+        return
+    if not isinstance(citations, dict):
+        errors.append(f"{ctx}: citations must be an object or null")
+        return
+    req = {"count", "source", "source_id", "source_url", "fetched_at"}
+    if set(citations.keys()) != req:
+        errors.append(f"{ctx}: citations keys mismatch {sorted(citations.keys())}")
+        return
+    cnt = citations["count"]
+    if not isinstance(cnt, int) or isinstance(cnt, bool) or cnt < 0:
+        errors.append(f"{ctx}: citations.count must be a non-negative int")
+    if citations["source"] not in ("openalex", "semanticscholar"):
+        errors.append(f"{ctx}: citations.source must be 'openalex' or 'semanticscholar'")
+    for k in ("source_id", "fetched_at"):
+        v = citations[k]
+        if not isinstance(v, str) or not v.strip():
+            errors.append(f"{ctx}: citations.{k} must be a non-empty string")
+    surl = citations["source_url"]
+    if not isinstance(surl, str) or not URL_RE.match(surl):
+        errors.append(f"{ctx}: citations.source_url must be a valid http(s) URL")
+
+
 def validate_hn(hn: Any, ctx: str, errors: List[str]) -> None:
     if hn is None:
         return
@@ -390,6 +414,8 @@ def validate_papers(
 
         if "hn" in item:
             validate_hn(item.get("hn"), ctx, errors)
+        if "citations" in item:
+            validate_citations(item.get("citations"), ctx, errors)
 
     return ids, by_url
 
@@ -566,11 +592,13 @@ def main() -> int:
     papers_count = sum(1 for e in papers.get("entries", []) if e.get("kind") == "paper")
     essays_count = sum(1 for e in papers.get("entries", []) if e.get("kind") == "essay")
     arxiv_count = sum(1 for e in papers.get("entries", []) if e.get("arxiv_id"))
+    cited_count = sum(1 for e in papers.get("entries", []) if isinstance(e.get("citations"), dict))
+    total_cites = sum(int(e["citations"]["count"]) for e in papers.get("entries", []) if isinstance(e.get("citations"), dict))
 
     print(f"Catalog entries: {len(catalog_ids)} ({len(featured_by_url)} featured / README bullets: {len(readme_entries)}; {len(watchlist_by_url)} watchlist / docs/watchlist.md bullets: {len(watchlist_md_by_url)})")
     for k in sorted(cat_counts):
         print(f"  - {k}: {cat_counts[k]}")
-    print(f"Bibliography entries: {len(paper_ids)} ({papers_count} papers, {essays_count} essays, {arxiv_count} with arxiv_id; docs/papers.md items: {len(papers_md_entries)})")
+    print(f"Bibliography entries: {len(paper_ids)} ({papers_count} papers, {essays_count} essays, {arxiv_count} with arxiv_id, {cited_count} cited / {total_cites:,} total citations; docs/papers.md items: {len(papers_md_entries)})")
     print(f"Validation errors: {len(errors)}")
     for err in errors:
         print(f"  [ERROR] {err}")

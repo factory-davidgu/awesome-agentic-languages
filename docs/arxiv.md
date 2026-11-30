@@ -1,8 +1,6 @@
 # arXiv Papers: Programming Languages for AI Agents
 
-A dedicated chronological catalog of **393 verified arXiv entries** (391 academic papers and 2 arXiv manifestos) covering programming languages, calculi, constrained decoding, formal verification, capability/IFC security, and empirical PL studies for AI agents. Every entry is synchronized with [`data/papers.json`](../data/papers.json) and [`docs/papers.md`](papers.md), sorted **newest first** within each theme.
-
-To check arXiv for newly submitted candidates using the 43 curated polling queries in [`data/arxiv-queries.json`](../data/arxiv-queries.json), run `python3 scripts/poll_arxiv.py` (report-only; candidates are reviewed before adding).
+A dedicated chronological catalog of **393 verified arXiv entries** (391 academic papers and 2 arXiv manifestos) covering programming languages, calculi, constrained decoding, formal verification, capability/IFC security, and empirical PL studies for AI agents. Entries are grouped by theme and sorted **newest first**; for non-arXiv conference papers, journal classics, and essays, see the full [Annotated Bibliography](papers.md).
 
 ## Coverage Summary
 

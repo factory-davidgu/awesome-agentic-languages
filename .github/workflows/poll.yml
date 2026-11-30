@@ -28,11 +28,18 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/poll_github.py
 
+      - name: Poll paper citation counts
+        continue-on-error: true
+        run: python3 scripts/poll_citations.py
+
       - name: Export CSV files
         run: python3 scripts/export.py
 
       - name: Render SVG summary charts
         run: python3 scripts/charts.py
+
+      - name: Build interactive explorer dataset
+        run: python3 scripts/build_site.py
 
       - name: Re-validate after poll
         run: python3 scripts/validate_data.py
@@ -75,11 +82,11 @@ jobs:
 
       - name: Commit updated metrics and snapshots
         run: |
-          if [ -n "$(git status --porcelain data/ docs/charts/)" ]; then
+          if [ -n "$(git status --porcelain data/ docs/charts/ site/data/)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add data/catalog.json data/catalog.csv data/papers.csv data/snapshots/ docs/charts/
-            git commit -m "chore(data): refresh weekly GitHub metrics snapshot"
+            git add data/catalog.json data/papers.json data/catalog.csv data/papers.csv data/snapshots/ docs/charts/ site/data/explorer.json
+            git commit -m "chore(data): refresh weekly GitHub, citation, and explorer snapshots"
             git push
           else
             echo "No changes to commit."
