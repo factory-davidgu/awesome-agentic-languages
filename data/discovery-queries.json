@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0.0",
+  "note": "Seeded curated GitHub repository search queries for scripts/discover.py (in:name,description to avoid generic awesome-list noise).",
+  "queries": [
+    {
+      "name": "programming-language-for-ai-agents",
+      "query": "\"programming language\" \"AI agents\" in:name,description stars:>=5"
+    },
+    {
+      "name": "programming-language-for-llms",
+      "query": "\"programming language\" \"LLM\" in:name,description stars:>=5"
+    },
+    {
+      "name": "programming-language-for-coding-agents",
+      "query": "\"programming language\" \"coding agents\" in:name,description stars:>=3"
+    },
+    {
+      "name": "token-efficient-programming-language",
+      "query": "\"token-efficient\" language in:name,description stars:>=3"
+    },
+    {
+      "name": "agentic-dsl",
+      "query": "\"agent\" \"DSL\" in:name,description stars:>=10"
+    },
+    {
+      "name": "prompt-programming-language",
+      "query": "\"prompt\" \"programming language\" in:name,description stars:>=10"
+    },
+    {
+      "name": "constrained-decoding-grammar",
+      "query": "\"constrained decoding\" in:name,description stars:>=15"
+    },
+    {
+      "name": "grammar-guided-llm",
+      "query": "\"grammar\" \"structured generation\" LLM in:name,description stars:>=15"
+    },
+    {
+      "name": "sandboxed-agent-interpreter",
+      "query": "\"sandbox\" \"interpreter\" \"AI\" in:name,description stars:>=15"
+    },
+    {
+      "name": "verifiable-agent-language",
+      "query": "\"formally verified\" \"language\" \"AI\" in:name,description stars:>=3"
+    }
+  ]
+}

@@ -9,6 +9,7 @@ Programming languages were historically co-designed for two audiences: human aut
 > - **[Structured Comparison Matrices](docs/comparison-matrix.md)** - Side-by-side tables comparing languages, DSLs, verification backends, capability models, runtimes, licenses, and maturity across five clusters.
 > - **[Annotated Paper & Essay Bibliography](docs/papers.md)** - All 70 verified academic papers (1993-2026) and 16 influential essays/manifestos with authors, venues, and key takeaways.
 > - **[Taxonomy, Inclusion Criteria & Disambiguation](docs/taxonomy.md)** - Multi-axis classification, inclusion boundaries, name-collision guide (e.g., `Tacit` vs. `TACIT`, `PACT` vs. `Pact`, `Sigil`), and archived/renamed tracking.
+> - **[Machine-Readable Catalog & Polling Scripts](data/README.md)** - Structured `data/catalog.json`, `data/papers.json`, JSON Schemas, CSV exports, dated GitHub metric snapshots, and stdlib Python polling/discovery/chart scripts.
 
 ## Contents
 
@@ -41,7 +42,7 @@ Languages explicitly designed to be authored, inspected, patched, or compiled by
 - [SEMAPRAX](https://github.com/wavect/semaprax) `(2026)` - Graph-native language providing agents a typed semantic map with persistent declaration IDs and revision-bound semantic patches, backed by ownership safety, runtime contracts, and explicit capabilities targeting C11 and Wasm.
 - [Edict](https://github.com/Sowiedu/Edict) `(2026)` - Parser-free language whose canonical representation is a JSON AST emitted over MCP tool calls, combining refinement types, static effect checking, Z3 SMT contract verification with structured JSON counterexamples, and a sandboxed Wasm VM.
 - [ilo](https://github.com/ilo-lang/ilo) `(2026)` - Token-minimal compiled language (Cranelift JIT and Rust bytecode VM) with short fixed builtin aliases whose syntax evolves directly from measured tokenizer cost and scripted coding-agent failure sessions.
-- [X07](https://github.com/x07lang/x07) `(2026)` - Deterministic substrate for 100% agentic coding using canonical JSON ASTs (`x07AST`) edited via RFC 6902 JSON Patch, 646 quickfix-backed diagnostic codes, record/replay capability solve worlds, and verifiable trust certificates.
+- [X07](https://github.com/x07lang/x07) `(2026)` `[Archived]` - Deterministic substrate for 100% agentic coding using canonical JSON ASTs (`x07AST`) edited via RFC 6902 JSON Patch, 646 quickfix-backed diagnostic codes, record/replay capability solve worlds, and verifiable trust certificates.
 - [Tacit (AST-First)](https://github.com/weetster/tacit) `(2026)` - AST-first LLVM language with BLAKE3 content-addressed definitions, De Bruijn indices, typed `Hole` nodes for partial edits, explicit function effects, and lossless dual views (dense AI authoring view and readable human view). *(Distinct from EPFL TACIT.)*
 - [Lom](https://github.com/lom-lang/lom) `(2026)` - *Language of Machine*; built specifically around the LLM generate-diagnose-repair loop with stable diagnostic codes, an axiom-governed mechanical auto-fix engine (`lom fix`), and byte-identical Rust interpreter and Wasm backends.
 - [Axis](https://github.com/vmelnic/axis) `(2026)` - 12-construct backend API language designed for small local LLMs (1B-7B) using a strict LL(1) prefix-expression grammar with per-state logit masks for zero-syntax-error constrained decoding and declarative `REALM`/`CAPABILITY`/`POLICY` rules.
@@ -228,7 +229,7 @@ Mature verification languages anchoring the 2024-2026 "vericoding" wave (and ser
 - [Austral](https://github.com/austral/austral) - Combines linear types with a linear `RootCapability` passed explicitly down the call tree to eliminate ambient authority without GC or borrow-checker complexity.
 - [Flix](https://github.com/flix/flix) - Pairs algebraic effects and Boolean effect formulas with first-class Datalog constraints and local regions; academic reference for combining static effect inference with policy logic.
 - [Vale](https://github.com/ValeLang/Vale) - Explores generational references, region borrowing, and "Fearless FFI" isolation as a lower-friction systems memory model for untrusted or agent-authored code.
-- [Pact (Kadena)](https://github.com/kadena-io/pact) - Turing-incomplete Lisp smart-contract language combining built-in Z3 formal verification with scoped managed capabilities (`defcap`/`require-capability`). *(Distinct from `KikotVit/pact-lang`.)*
+- [Pact (Kadena)](https://github.com/kadena-io/pact) `[Archived]` - Turing-incomplete Lisp smart-contract language combining built-in Z3 formal verification with scoped managed capabilities (`defcap`/`require-capability`). *(Distinct from `KikotVit/pact-lang`.)*
 
 ---
 
@@ -261,7 +262,7 @@ Mature verification languages anchoring the 2024-2026 "vericoding" wave (and ser
 
 ## Contributing
 
-Contributions, corrections, newly launched languages, and recent papers are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) and review the inclusion criteria in [docs/taxonomy.md](docs/taxonomy.md) before opening a pull request, and run `python3 scripts/verify_links.py` locally to verify links and anchors.
+Contributions, corrections, newly launched languages, and recent papers are welcome. New entries must be added to both `README.md` and `data/catalog.json` (and papers/essays to both `docs/papers.md` and `data/papers.json`), enforced by `python3 scripts/validate_data.py`. Please read [CONTRIBUTING.md](CONTRIBUTING.md), [data/README.md](data/README.md), and [docs/taxonomy.md](docs/taxonomy.md) before opening a pull request.
 
 ## License
 

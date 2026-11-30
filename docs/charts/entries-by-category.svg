@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="448" viewBox="0 0 860 448" role="img">
+  <style>
+    .bg { fill: #ffffff; }
+    .title { font: 700 18px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #0f172a; }
+    .sub { font: 400 12px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #475569; }
+    .label { font: 500 13px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #1e293b; }
+    .val { font: 600 12px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #334155; }
+    .grid { stroke: #e2e8f0; stroke-width: 1; }
+  </style>
+  <rect class="bg" x="0" y="0" width="860" height="448" rx="8"/>
+  <text class="title" x="24" y="32">Awesome Agentic Languages: Entries by Category</text>
+  <text class="sub" x="24" y="52">Total catalog entries: 111 (as of 2026-11-30)</text>
+  <line class="grid" x1="240.0" y1="66" x2="240.0" y2="416"/>
+  <line class="grid" x1="372.5" y1="66" x2="372.5" y2="416"/>
+  <line class="grid" x1="505.0" y1="66" x2="505.0" y2="416"/>
+  <line class="grid" x1="637.5" y1="66" x2="637.5" y2="416"/>
+  <line class="grid" x1="770.0" y1="66" x2="770.0" y2="416"/>
+  <text class="label" x="228" y="87" text-anchor="end">Capability / Effect / Sandbox</text>
+  <rect x="240" y="72" width="530.0" height="22" rx="4" fill="#2563eb"/>
+  <text class="val" x="778.0" y="87">20</text>
+  <text class="label" x="228" y="121" text-anchor="end">Token-Efficient / AST-First</text>
+  <rect x="240" y="106" width="477.0" height="22" rx="4" fill="#0d9488"/>
+  <text class="val" x="725.0" y="121">18</text>
+  <text class="label" x="228" y="155" text-anchor="end">LLM-Integrated PLs</text>
+  <rect x="240" y="140" width="344.5" height="22" rx="4" fill="#7c3aed"/>
+  <text class="val" x="592.5" y="155">13</text>
+  <text class="label" x="228" y="189" text-anchor="end">Agentic Workflow DSLs</text>
+  <rect x="240" y="174" width="318.0" height="22" rx="4" fill="#db2777"/>
+  <text class="val" x="566.0" y="189">12</text>
+  <text class="label" x="228" y="223" text-anchor="end">Constrained Decoding</text>
+  <rect x="240" y="208" width="318.0" height="22" rx="4" fill="#ea580c"/>
+  <text class="val" x="566.0" y="223">12</text>
+  <text class="label" x="228" y="257" text-anchor="end">Formally Verifiable</text>
+  <rect x="240" y="242" width="291.5" height="22" rx="4" fill="#ca8a04"/>
+  <text class="val" x="539.5" y="257">11</text>
+  <text class="label" x="228" y="291" text-anchor="end">Classical AOP Lineage</text>
+  <rect x="240" y="276" width="185.5" height="22" rx="4" fill="#16a34a"/>
+  <text class="val" x="433.5" y="291">7</text>
+  <text class="label" x="228" y="325" text-anchor="end">PL Design Inspirations</text>
+  <rect x="240" y="310" width="185.5" height="22" rx="4" fill="#4f46e5"/>
+  <text class="val" x="433.5" y="325">7</text>
+  <text class="label" x="228" y="359" text-anchor="end">Adjacent Models</text>
+  <rect x="240" y="344" width="159.0" height="22" rx="4" fill="#0284c7"/>
+  <text class="val" x="407.0" y="359">6</text>
+  <text class="label" x="228" y="393" text-anchor="end">Verification Ecosystems</text>
+  <rect x="240" y="378" width="132.5" height="22" rx="4" fill="#64748b"/>
+  <text class="val" x="380.5" y="393">5</text>
+</svg>

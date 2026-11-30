@@ -1,0 +1,823 @@
+{
+  "date": "2026-11-30",
+  "fetched_at": "2026-11-30T21:03:10Z",
+  "entries_count": 102,
+  "metrics": {
+    "zerolang": {
+      "repo": "vercel-labs/zerolang",
+      "stars": 5471,
+      "forks": 351,
+      "open_issues": 138,
+      "pushed_at": "2026-09-16T20:39:31Z",
+      "archived": false
+    },
+    "moonbit": {
+      "repo": "moonbitlang/core",
+      "stars": 1263,
+      "forks": 179,
+      "open_issues": 162,
+      "pushed_at": "2026-11-30T14:57:49Z",
+      "archived": false
+    },
+    "nerd": {
+      "repo": "Nerd-Lang/nerd-lang-core",
+      "stars": 171,
+      "forks": 9,
+      "open_issues": 2,
+      "pushed_at": "2026-01-24T16:17:41Z",
+      "archived": false
+    },
+    "codong": {
+      "repo": "brettinhere/Codong",
+      "stars": 75,
+      "forks": 6,
+      "open_issues": 3,
+      "pushed_at": "2026-04-12T11:04:12Z",
+      "archived": false
+    },
+    "magpie": {
+      "repo": "magpie-lang/magpie",
+      "stars": 63,
+      "forks": 6,
+      "open_issues": 1,
+      "pushed_at": "2026-03-09T10:19:47Z",
+      "archived": false
+    },
+    "with-lang": {
+      "repo": "withlang-dev/with",
+      "stars": 48,
+      "forks": 12,
+      "open_issues": 33,
+      "pushed_at": "2026-11-30T16:52:59Z",
+      "archived": false
+    },
+    "semaprax": {
+      "repo": "wavect/semaprax",
+      "stars": 25,
+      "forks": 4,
+      "open_issues": 76,
+      "pushed_at": "2026-11-27T19:15:21Z",
+      "archived": false
+    },
+    "edict": {
+      "repo": "Sowiedu/Edict",
+      "stars": 14,
+      "forks": 2,
+      "open_issues": 7,
+      "pushed_at": "2026-10-31T07:33:08Z",
+      "archived": false
+    },
+    "ilo": {
+      "repo": "ilo-lang/ilo",
+      "stars": 13,
+      "forks": 1,
+      "open_issues": 37,
+      "pushed_at": "2026-10-09T19:17:10Z",
+      "archived": false
+    },
+    "x07": {
+      "repo": "x07lang/x07",
+      "stars": 11,
+      "forks": 0,
+      "open_issues": 11,
+      "pushed_at": "2026-07-12T18:29:14Z",
+      "archived": true
+    },
+    "tacit-ast": {
+      "repo": "weetster/tacit",
+      "stars": 7,
+      "forks": 2,
+      "open_issues": 1,
+      "pushed_at": "2026-05-23T12:52:15Z",
+      "archived": false
+    },
+    "lom": {
+      "repo": "lom-lang/lom",
+      "stars": 3,
+      "forks": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-11-25T05:17:59Z",
+      "archived": false
+    },
+    "axis": {
+      "repo": "vmelnic/axis",
+      "stars": 3,
+      "forks": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-09-15T08:53:14Z",
+      "archived": false
+    },
+    "tml": {
+      "repo": "hivellm/tml",
+      "stars": 2,
+      "forks": 1,
+      "open_issues": 0,
+      "pushed_at": "2026-07-20T09:24:17Z",
+      "archived": false
+    },
+    "tl-lang": {
+      "repo": "krdanny/tl-lang",
+      "stars": 1,
+      "forks": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-10-05T22:26:33Z",
+      "archived": false
+    },
+    "ion-lang": {
+      "repo": "robertkarlsson2-design/ION",
+      "stars": 1,
+      "forks": 0,
+      "open_issues": 2,
+      "pushed_at": "2026-05-26T08:03:23Z",
+      "archived": false
+    },
+    "tersel": {
+      "repo": "JohnnyYang7/tersel",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-11-30T14:11:44Z",
+      "archived": false
+    },
+    "nanolang": {
+      "repo": "jordanhubbard/nanolang",
+      "stars": 633,
+      "forks": 25,
+      "open_issues": 156,
+      "pushed_at": "2026-11-30T20:58:55Z",
+      "archived": false
+    },
+    "vera": {
+      "repo": "aallan/vera",
+      "stars": 426,
+      "forks": 29,
+      "open_issues": 127,
+      "pushed_at": "2026-11-30T20:38:00Z",
+      "archived": false
+    },
+    "aver": {
+      "repo": "jasisz/aver",
+      "stars": 77,
+      "forks": 2,
+      "open_issues": 5,
+      "pushed_at": "2026-11-24T18:39:16Z",
+      "archived": false
+    },
+    "thermite": {
+      "repo": "Corvidae-Coding-Projects/Thermite",
+      "stars": 56,
+      "forks": 2,
+      "open_issues": 17,
+      "pushed_at": "2026-08-08T07:37:43Z",
+      "archived": false
+    },
+    "cobblestone-codex": {
+      "repo": "damiant3/Cobblestone",
+      "stars": 19,
+      "forks": 2,
+      "open_issues": 0,
+      "pushed_at": "2026-11-01T19:41:00Z",
+      "archived": false
+    },
+    "kodo": {
+      "repo": "rfunix/kodo",
+      "stars": 9,
+      "forks": 2,
+      "open_issues": 3,
+      "pushed_at": "2026-04-09T03:00:13Z",
+      "archived": false
+    },
+    "vow": {
+      "repo": "vow-lang/vow",
+      "stars": 9,
+      "forks": 0,
+      "open_issues": 163,
+      "pushed_at": "2026-11-25T23:54:16Z",
+      "archived": false
+    },
+    "intent-lang": {
+      "repo": "lhaig/intent",
+      "stars": 8,
+      "forks": 0,
+      "open_issues": 1,
+      "pushed_at": "2026-07-16T19:13:06Z",
+      "archived": false
+    },
+    "muro": {
+      "repo": "murolang/muro",
+      "stars": 5,
+      "forks": 2,
+      "open_issues": 4,
+      "pushed_at": "2026-11-30T20:54:17Z",
+      "archived": false
+    },
+    "quod": {
+      "repo": "quod-lang/quodlang",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-11-29T12:11:12Z",
+      "archived": false
+    },
+    "pydantic-monty": {
+      "repo": "pydantic/monty",
+      "stars": 9209,
+      "forks": 525,
+      "open_issues": 277,
+      "pushed_at": "2026-11-27T18:52:04Z",
+      "archived": false
+    },
+    "tacit-epfl": {
+      "repo": "lampepfl/tacit",
+      "stars": 154,
+      "forks": 19,
+      "open_issues": 4,
+      "pushed_at": "2026-10-15T14:26:50Z",
+      "archived": false
+    },
+    "mog": {
+      "repo": "voltropy/mog",
+      "stars": 148,
+      "forks": 10,
+      "open_issues": 4,
+      "pushed_at": "2026-03-09T17:55:47Z",
+      "archived": false
+    },
+    "jacquard": {
+      "repo": "FriendMachine/jacquard-lang",
+      "stars": 123,
+      "forks": 6,
+      "open_issues": 3,
+      "pushed_at": "2026-11-28T07:52:35Z",
+      "archived": false
+    },
+    "hale": {
+      "repo": "hale-lang/hale",
+      "stars": 45,
+      "forks": 2,
+      "open_issues": 37,
+      "pushed_at": "2026-11-30T18:57:58Z",
+      "archived": false
+    },
+    "ailang": {
+      "repo": "sunholo-data/ailang",
+      "stars": 38,
+      "forks": 5,
+      "open_issues": 118,
+      "pushed_at": "2026-11-30T21:03:21Z",
+      "archived": false
+    },
+    "nova-lang": {
+      "repo": "nv-lang/nova",
+      "stars": 16,
+      "forks": 1,
+      "open_issues": 2,
+      "pushed_at": "2026-11-30T20:36:41Z",
+      "archived": false
+    },
+    "boruna": {
+      "repo": "escapeboy/boruna",
+      "stars": 9,
+      "forks": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-11-30T14:07:30Z",
+      "archived": false
+    },
+    "kujo": {
+      "repo": "kujolang/kujo",
+      "stars": 7,
+      "forks": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-11-30T19:05:56Z",
+      "archived": false
+    },
+    "sakura-lang": {
+      "repo": "icantcodefyi/sakuralang",
+      "stars": 4,
+      "forks": 0,
+      "open_issues": 10,
+      "pushed_at": "2026-10-31T19:24:05Z",
+      "archived": false
+    },
+    "sigil": {
+      "repo": "goodnasubi/sigil",
+      "stars": 2,
+      "forks": 0,
+      "open_issues": 1,
+      "pushed_at": "2026-11-30T19:30:18Z",
+      "archived": false
+    },
+    "pact-agent": {
+      "repo": "KikotVit/pact-lang",
+      "stars": 2,
+      "forks": 0,
+      "open_issues": 1,
+      "pushed_at": "2026-04-14T21:37:39Z",
+      "archived": false
+    },
+    "lumen": {
+      "repo": "alliecatowo/lumen",
+      "stars": 2,
+      "forks": 0,
+      "open_issues": 16,
+      "pushed_at": "2026-11-27T22:52:51Z",
+      "archived": false
+    },
+    "sipar": {
+      "repo": "osimmoapies/sipar",
+      "stars": 1,
+      "forks": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-11-17T13:35:42Z",
+      "archived": false
+    },
+    "shio": {
+      "repo": "pratikkp24/shio",
+      "stars": 2,
+      "forks": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-10-23T05:48:33Z",
+      "archived": false
+    },
+    "lugh": {
+      "repo": "Ashutosh3142857/lugh-lang",
+      "stars": 1,
+      "forks": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-11-30T12:18:17Z",
+      "archived": false
+    },
+    "quasar": {
+      "repo": "stephenmell/quasar-colm2026-artifact",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-10-09T23:46:06Z",
+      "archived": false
+    },
+    "cloudflare-code-mode": {
+      "repo": "cloudflare/agents",
+      "stars": 6195,
+      "forks": 882,
+      "open_issues": 206,
+      "pushed_at": "2026-11-30T20:58:23Z",
+      "archived": false
+    },
+    "starlark": {
+      "repo": "bazelbuild/starlark",
+      "stars": 3146,
+      "forks": 178,
+      "open_issues": 100,
+      "pushed_at": "2026-02-06T18:27:51Z",
+      "archived": false
+    },
+    "baml": {
+      "repo": "BoundaryML/baml",
+      "stars": 9610,
+      "forks": 524,
+      "open_issues": 410,
+      "pushed_at": "2026-11-30T19:01:18Z",
+      "archived": false
+    },
+    "jac-byllm": {
+      "repo": "jaseci-labs/jac",
+      "stars": 955,
+      "forks": 390,
+      "open_issues": 332,
+      "pushed_at": "2026-11-30T17:29:52Z",
+      "archived": false
+    },
+    "sglang": {
+      "repo": "sgl-project/sglang",
+      "stars": 39221,
+      "forks": 10995,
+      "open_issues": 7598,
+      "pushed_at": "2026-11-30T21:03:16Z",
+      "archived": false
+    },
+    "microsoft-poml": {
+      "repo": "microsoft/poml",
+      "stars": 4968,
+      "forks": 254,
+      "open_issues": 60,
+      "pushed_at": "2026-01-14T21:13:26Z",
+      "archived": false
+    },
+    "lmql": {
+      "repo": "eth-sri/lmql",
+      "stars": 4229,
+      "forks": 223,
+      "open_issues": 122,
+      "pushed_at": "2025-05-22T07:32:31Z",
+      "archived": false
+    },
+    "priompt": {
+      "repo": "anysphere/priompt",
+      "stars": 2859,
+      "forks": 160,
+      "open_issues": 9,
+      "pushed_at": "2025-10-15T01:17:29Z",
+      "archived": false
+    },
+    "prompty": {
+      "repo": "microsoft/prompty",
+      "stars": 1289,
+      "forks": 138,
+      "open_issues": 25,
+      "pushed_at": "2026-11-30T18:47:39Z",
+      "archived": false
+    },
+    "dotprompt": {
+      "repo": "google/dotprompt",
+      "stars": 580,
+      "forks": 74,
+      "open_issues": 53,
+      "pushed_at": "2026-11-18T22:00:11Z",
+      "archived": false
+    },
+    "pdl": {
+      "repo": "IBM/prompt-declaration-language",
+      "stars": 318,
+      "forks": 56,
+      "open_issues": 57,
+      "pushed_at": "2026-11-30T15:31:37Z",
+      "archived": false
+    },
+    "appl": {
+      "repo": "appl-team/appl",
+      "stars": 267,
+      "forks": 8,
+      "open_issues": 2,
+      "pushed_at": "2025-02-20T05:26:00Z",
+      "archived": false
+    },
+    "promptl": {
+      "repo": "latitude-dev/promptl",
+      "stars": 104,
+      "forks": 9,
+      "open_issues": 6,
+      "pushed_at": "2026-10-09T06:14:06Z",
+      "archived": false
+    },
+    "genaiscript": {
+      "repo": "microsoft/genaiscript",
+      "stars": 2871,
+      "forks": 222,
+      "open_issues": 125,
+      "pushed_at": "2026-05-21T01:15:26Z",
+      "archived": true
+    },
+    "github-agentic-workflows": {
+      "repo": "github/gh-aw",
+      "stars": 5746,
+      "forks": 658,
+      "open_issues": 388,
+      "pushed_at": "2026-11-30T21:00:28Z",
+      "archived": false
+    },
+    "fabro": {
+      "repo": "fabro-sh/fabro",
+      "stars": 1915,
+      "forks": 211,
+      "open_issues": 145,
+      "pushed_at": "2026-11-23T13:55:52Z",
+      "archived": false
+    },
+    "strongdm-attractor": {
+      "repo": "strongdm/attractor",
+      "stars": 1356,
+      "forks": 195,
+      "open_issues": 2,
+      "pushed_at": "2026-03-17T21:33:21Z",
+      "archived": false
+    },
+    "open-agent-spec": {
+      "repo": "oracle/agent-spec",
+      "stars": 455,
+      "forks": 63,
+      "open_issues": 63,
+      "pushed_at": "2026-11-27T11:07:19Z",
+      "archived": false
+    },
+    "promptscript": {
+      "repo": "mrwogu/promptscript",
+      "stars": 324,
+      "forks": 8,
+      "open_issues": 47,
+      "pushed_at": "2026-11-30T05:48:46Z",
+      "archived": false
+    },
+    "salesforce-agent-script": {
+      "repo": "salesforce/agentscript",
+      "stars": 279,
+      "forks": 54,
+      "open_issues": 16,
+      "pushed_at": "2026-11-19T23:40:56Z",
+      "archived": false
+    },
+    "microsoft-declarative-workflows": {
+      "repo": "microsoft/agent-framework",
+      "stars": 12,
+      "forks": 5,
+      "open_issues": 908,
+      "pushed_at": "2026-11-30T16:52:55Z",
+      "archived": false
+    },
+    "agentspec-enforcement": {
+      "repo": "haoyuwang99/AgentSpec",
+      "stars": 72,
+      "forks": 10,
+      "open_issues": 6,
+      "pushed_at": "2026-01-15T23:59:12Z",
+      "archived": false
+    },
+    "agentlang": {
+      "repo": "agentlang-ai/agentlang",
+      "stars": 59,
+      "forks": 2,
+      "open_issues": 44,
+      "pushed_at": "2026-10-24T23:14:59Z",
+      "archived": false
+    },
+    "starness": {
+      "repo": "starness-dev/starness",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-11-30T16:12:28Z",
+      "archived": false
+    },
+    "llguidance": {
+      "repo": "guidance-ai/llguidance",
+      "stars": 927,
+      "forks": 118,
+      "open_issues": 96,
+      "pushed_at": "2026-11-18T21:59:57Z",
+      "archived": false
+    },
+    "xgrammar": {
+      "repo": "mlc-ai/xgrammar",
+      "stars": 2033,
+      "forks": 290,
+      "open_issues": 219,
+      "pushed_at": "2026-11-30T15:44:42Z",
+      "archived": false
+    },
+    "outlines": {
+      "repo": "dottxt-ai/outlines",
+      "stars": 16028,
+      "forks": 922,
+      "open_issues": 215,
+      "pushed_at": "2026-11-25T13:15:01Z",
+      "archived": false
+    },
+    "guidance": {
+      "repo": "guidance-ai/guidance",
+      "stars": 21831,
+      "forks": 1215,
+      "open_issues": 358,
+      "pushed_at": "2026-05-21T17:08:04Z",
+      "archived": false
+    },
+    "gbnf": {
+      "repo": "ggml-org/llama.cpp",
+      "stars": 136773,
+      "forks": 26311,
+      "open_issues": 2737,
+      "pushed_at": "2026-11-30T20:28:32Z",
+      "archived": false
+    },
+    "syncode": {
+      "repo": "structuredllm/syncode",
+      "stars": 341,
+      "forks": 37,
+      "open_issues": 18,
+      "pushed_at": "2026-01-19T11:04:53Z",
+      "archived": false
+    },
+    "formatron": {
+      "repo": "Dan-wanna-M/formatron",
+      "stars": 238,
+      "forks": 9,
+      "open_issues": 14,
+      "pushed_at": "2025-06-07T04:31:41Z",
+      "archived": false
+    },
+    "genlm-control": {
+      "repo": "genlm/genlm-control",
+      "stars": 192,
+      "forks": 23,
+      "open_issues": 4,
+      "pushed_at": "2026-10-08T09:50:06Z",
+      "archived": false
+    },
+    "type-constrained-code-gen": {
+      "repo": "eth-sri/type-constrained-code-generation",
+      "stars": 107,
+      "forks": 10,
+      "open_issues": 0,
+      "pushed_at": "2026-03-11T08:48:28Z",
+      "archived": false
+    },
+    "itergen": {
+      "repo": "structuredllm/itergen",
+      "stars": 24,
+      "forks": 5,
+      "open_issues": 1,
+      "pushed_at": "2025-03-20T04:21:48Z",
+      "archived": false
+    },
+    "crane": {
+      "repo": "uiuc-focal-lab/CRANE",
+      "stars": 9,
+      "forks": 3,
+      "open_issues": 1,
+      "pushed_at": "2026-01-11T06:18:21Z",
+      "archived": false
+    },
+    "microsoft-aici": {
+      "repo": "microsoft/aici",
+      "stars": 2074,
+      "forks": 87,
+      "open_issues": 41,
+      "pushed_at": "2025-01-22T21:14:57Z",
+      "archived": false
+    },
+    "lean4": {
+      "repo": "leanprover/lean4",
+      "stars": 10564,
+      "forks": 1158,
+      "open_issues": 2031,
+      "pushed_at": "2026-11-30T20:52:45Z",
+      "archived": false
+    },
+    "verus": {
+      "repo": "verus-lang/verus",
+      "stars": 3984,
+      "forks": 271,
+      "open_issues": 393,
+      "pushed_at": "2026-11-30T20:47:48Z",
+      "archived": false
+    },
+    "dafny": {
+      "repo": "dafny-lang/dafny",
+      "stars": 3659,
+      "forks": 342,
+      "open_issues": 1488,
+      "pushed_at": "2026-11-30T16:23:03Z",
+      "archived": false
+    },
+    "fstar": {
+      "repo": "FStarLang/FStar",
+      "stars": 3157,
+      "forks": 271,
+      "open_issues": 360,
+      "pushed_at": "2026-11-30T21:01:31Z",
+      "archived": false
+    },
+    "quint": {
+      "repo": "quint-co/quint",
+      "stars": 2259,
+      "forks": 179,
+      "open_issues": 273,
+      "pushed_at": "2026-11-27T13:30:40Z",
+      "archived": false
+    },
+    "koka": {
+      "repo": "koka-lang/koka",
+      "stars": 4141,
+      "forks": 233,
+      "open_issues": 315,
+      "pushed_at": "2026-11-29T19:28:04Z",
+      "archived": false
+    },
+    "unison": {
+      "repo": "unisonweb/unison",
+      "stars": 6807,
+      "forks": 320,
+      "open_issues": 60,
+      "pushed_at": "2026-11-29T17:50:32Z",
+      "archived": false
+    },
+    "roc": {
+      "repo": "roc-lang/roc",
+      "stars": 6264,
+      "forks": 432,
+      "open_issues": 434,
+      "pushed_at": "2026-11-30T19:31:56Z",
+      "archived": false
+    },
+    "austral": {
+      "repo": "austral/austral",
+      "stars": 1607,
+      "forks": 62,
+      "open_issues": 29,
+      "pushed_at": "2025-07-28T23:44:49Z",
+      "archived": false
+    },
+    "flix": {
+      "repo": "flix/flix",
+      "stars": 2772,
+      "forks": 195,
+      "open_issues": 359,
+      "pushed_at": "2026-11-29T19:45:27Z",
+      "archived": false
+    },
+    "vale": {
+      "repo": "ValeLang/Vale",
+      "stars": 2032,
+      "forks": 60,
+      "open_issues": 251,
+      "pushed_at": "2026-09-23T04:23:25Z",
+      "archived": false
+    },
+    "pact-kadena": {
+      "repo": "kadena-io/pact",
+      "stars": 606,
+      "forks": 118,
+      "open_issues": 124,
+      "pushed_at": "2025-10-10T16:02:05Z",
+      "archived": true
+    },
+    "dspy": {
+      "repo": "stanfordnlp/dspy",
+      "stars": 39323,
+      "forks": 3570,
+      "open_issues": 869,
+      "pushed_at": "2026-11-29T14:15:03Z",
+      "archived": false
+    },
+    "instructor": {
+      "repo": "567-labs/instructor",
+      "stars": 14158,
+      "forks": 1426,
+      "open_issues": 94,
+      "pushed_at": "2026-11-27T21:56:35Z",
+      "archived": false
+    },
+    "typechat": {
+      "repo": "microsoft/TypeChat",
+      "stars": 8694,
+      "forks": 424,
+      "open_issues": 14,
+      "pushed_at": "2026-11-30T18:51:11Z",
+      "archived": false
+    },
+    "ell": {
+      "repo": "MadcowD/ell",
+      "stars": 5845,
+      "forks": 340,
+      "open_issues": 185,
+      "pushed_at": "2025-06-05T21:41:57Z",
+      "archived": false
+    },
+    "adalflow": {
+      "repo": "SylphAI-Inc/AdalFlow",
+      "stars": 4236,
+      "forks": 393,
+      "open_issues": 81,
+      "pushed_at": "2026-11-01T06:27:23Z",
+      "archived": false
+    },
+    "symbolicai": {
+      "repo": "ExtensityAI/symbolicai",
+      "stars": 1783,
+      "forks": 101,
+      "open_issues": 2,
+      "pushed_at": "2026-10-22T08:12:51Z",
+      "archived": false
+    },
+    "agentspeak-jason-jacamo": {
+      "repo": "jason-lang/jason",
+      "stars": 262,
+      "forks": 77,
+      "open_issues": 5,
+      "pushed_at": "2026-10-30T19:03:50Z",
+      "archived": false
+    },
+    "golog-indigolog": {
+      "repo": "ai-krml-uoft/indigolog",
+      "stars": 12,
+      "forks": 4,
+      "open_issues": 3,
+      "pushed_at": "2025-05-19T23:29:37Z",
+      "archived": false
+    },
+    "jade-jadex": {
+      "repo": "actoron/jadex",
+      "stars": 48,
+      "forks": 13,
+      "open_issues": 8,
+      "pushed_at": "2023-03-08T11:00:48Z",
+      "archived": false
+    },
+    "sarl": {
+      "repo": "sarl/sarl",
+      "stars": 156,
+      "forks": 48,
+      "open_issues": 44,
+      "pushed_at": "2025-10-22T07:22:09Z",
+      "archived": false
+    }
+  }
+}

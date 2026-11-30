@@ -1,0 +1,216 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/factory-davidgu/awesome-agentic-languages/blob/main/data/schema/catalog.schema.json",
+  "title": "Awesome Agentic Languages Catalog",
+  "description": "Machine-readable catalog of programming languages, DSLs, constrained-decoding engines, verification ecosystems, PL design inspirations, adjacent programming models, and classical AOP lineage.",
+  "type": "object",
+  "required": ["schema_version", "generated_at", "entries"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "entries": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/CatalogEntry"
+      }
+    }
+  },
+  "$defs": {
+    "Tag": {
+      "type": "string",
+      "enum": [
+        "token-efficient",
+        "ast-first",
+        "graph-native",
+        "content-addressed",
+        "dual-view",
+        "canonical-syntax",
+        "repair-loop",
+        "mcp-native",
+        "python-subset",
+        "typescript-subset",
+        "formal-verification",
+        "smt",
+        "lean",
+        "coq-rocq",
+        "verus",
+        "dafny",
+        "bmc",
+        "dependent-types",
+        "refinement-types",
+        "linear-affine-types",
+        "contracts",
+        "spec-completeness",
+        "proof-carrying",
+        "effects",
+        "capabilities",
+        "capture-checking",
+        "ifc-taint",
+        "provenance",
+        "policy-dsl",
+        "sandbox",
+        "code-mode",
+        "deterministic-replay",
+        "audit-trail",
+        "llm-native",
+        "semantic-types",
+        "prompt-dsl",
+        "workflow-dsl",
+        "multi-agent",
+        "statechart",
+        "constrained-decoding",
+        "grammar",
+        "type-directed-decoding",
+        "probabilistic",
+        "wasm",
+        "llvm",
+        "bdi",
+        "classical-aop",
+        "benchmark",
+        "survey"
+      ]
+    },
+    "GitHubMetrics": {
+      "type": "object",
+      "required": ["stars", "forks", "open_issues", "pushed_at", "archived", "fetched_at"],
+      "additionalProperties": false,
+      "properties": {
+        "stars": { "type": "integer", "minimum": 0 },
+        "forks": { "type": "integer", "minimum": 0 },
+        "open_issues": { "type": "integer", "minimum": 0 },
+        "pushed_at": { "type": ["string", "null"] },
+        "archived": { "type": "boolean" },
+        "fetched_at": { "type": "string", "format": "date-time" }
+      }
+    },
+    "CatalogEntry": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "category",
+        "classification",
+        "tags",
+        "url",
+        "repo",
+        "homepage",
+        "docs",
+        "papers",
+        "year",
+        "status",
+        "license",
+        "org_or_author",
+        "summary",
+        "metrics"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "category": {
+          "type": "string",
+          "enum": [
+            "token-efficient-ai-first",
+            "formally-verifiable",
+            "capability-effect-sandbox",
+            "llm-integrated",
+            "agentic-workflow-dsl",
+            "constrained-decoding",
+            "verification-ecosystem",
+            "pl-design-inspiration",
+            "adjacent-programming-model",
+            "classical-aop"
+          ]
+        },
+        "classification": {
+          "type": "string",
+          "enum": [
+            "built-for-agents",
+            "ai-adopted-or-inspiration",
+            "adjacent",
+            "classical-aop"
+          ]
+        },
+        "tags": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/Tag" }
+        },
+        "url": {
+          "type": "string",
+          "pattern": "^https?://"
+        },
+        "repo": {
+          "type": ["string", "null"],
+          "pattern": "^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$"
+        },
+        "homepage": {
+          "type": ["string", "null"],
+          "pattern": "^https?://"
+        },
+        "docs": {
+          "type": ["string", "null"],
+          "pattern": "^https?://"
+        },
+        "papers": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          }
+        },
+        "year": {
+          "type": "integer",
+          "minimum": 1990,
+          "maximum": 2035
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "experimental",
+            "alpha",
+            "active",
+            "production",
+            "research",
+            "archived",
+            "superseded"
+          ]
+        },
+        "license": {
+          "type": "string",
+          "minLength": 1
+        },
+        "org_or_author": {
+          "type": "string",
+          "minLength": 1
+        },
+        "summary": {
+          "type": "string",
+          "minLength": 10
+        },
+        "metrics": {
+          "oneOf": [
+            { "$ref": "#/$defs/GitHubMetrics" },
+            { "type": "null" }
+          ]
+        }
+      }
+    }
+  }
+}

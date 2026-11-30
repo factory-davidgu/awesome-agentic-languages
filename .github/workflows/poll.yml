@@ -1,0 +1,50 @@
+name: Weekly Catalog Poll
+
+on:
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  poll:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate structured data
+        run: python3 scripts/validate_data.py
+
+      - name: Poll GitHub metrics and write snapshot
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/poll_github.py
+
+      - name: Export CSV files
+        run: python3 scripts/export.py
+
+      - name: Render SVG summary charts
+        run: python3 scripts/charts.py
+
+      - name: Re-validate after poll
+        run: python3 scripts/validate_data.py
+
+      - name: Commit updated metrics and snapshots
+        run: |
+          if [ -n "$(git status --porcelain data/ docs/charts/)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/catalog.json data/catalog.csv data/papers.csv data/snapshots/ docs/charts/
+            git commit -m "chore(data): refresh weekly GitHub metrics snapshot"
+            git push
+          else
+            echo "No changes to commit."
+          fi

@@ -1,0 +1,176 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/factory-davidgu/awesome-agentic-languages/blob/main/data/schema/papers.schema.json",
+  "title": "Awesome Agentic Languages Papers & Essays Bibliography",
+  "description": "Machine-readable catalog of verified academic papers, preprints, and essays on programming languages for AI agents.",
+  "type": "object",
+  "required": ["schema_version", "generated_at", "entries"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "entries": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/PaperEntry"
+      }
+    }
+  },
+  "$defs": {
+    "Tag": {
+      "type": "string",
+      "enum": [
+        "token-efficient",
+        "ast-first",
+        "graph-native",
+        "content-addressed",
+        "dual-view",
+        "canonical-syntax",
+        "repair-loop",
+        "mcp-native",
+        "python-subset",
+        "typescript-subset",
+        "formal-verification",
+        "smt",
+        "lean",
+        "coq-rocq",
+        "verus",
+        "dafny",
+        "bmc",
+        "dependent-types",
+        "refinement-types",
+        "linear-affine-types",
+        "contracts",
+        "spec-completeness",
+        "proof-carrying",
+        "effects",
+        "capabilities",
+        "capture-checking",
+        "ifc-taint",
+        "provenance",
+        "policy-dsl",
+        "sandbox",
+        "code-mode",
+        "deterministic-replay",
+        "audit-trail",
+        "llm-native",
+        "semantic-types",
+        "prompt-dsl",
+        "workflow-dsl",
+        "multi-agent",
+        "statechart",
+        "constrained-decoding",
+        "grammar",
+        "type-directed-decoding",
+        "probabilistic",
+        "wasm",
+        "llvm",
+        "bdi",
+        "classical-aop",
+        "benchmark",
+        "survey"
+      ]
+    },
+    "PaperEntry": {
+      "type": "object",
+      "required": [
+        "id",
+        "kind",
+        "title",
+        "authors",
+        "year",
+        "venue",
+        "url",
+        "arxiv_id",
+        "submitted",
+        "primary_category",
+        "theme",
+        "tags",
+        "related",
+        "takeaway"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "kind": {
+          "type": "string",
+          "enum": ["paper", "essay"]
+        },
+        "title": {
+          "type": "string",
+          "minLength": 2
+        },
+        "authors": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "year": {
+          "type": "integer",
+          "minimum": 1990,
+          "maximum": 2035
+        },
+        "venue": {
+          "type": "string",
+          "minLength": 1
+        },
+        "url": {
+          "type": "string",
+          "pattern": "^https?://"
+        },
+        "arxiv_id": {
+          "type": ["string", "null"],
+          "pattern": "^[0-9]{4}\\.[0-9]{4,5}(?:v[0-9]+)?$"
+        },
+        "submitted": {
+          "type": ["string", "null"],
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        },
+        "primary_category": {
+          "type": ["string", "null"]
+        },
+        "theme": {
+          "type": "string",
+          "enum": [
+            "language-designs-calculi",
+            "token-efficiency-empirical",
+            "constrained-type-directed-decoding",
+            "formal-verification-vericoding",
+            "capabilities-effects-ifc-sandboxing",
+            "aop-classics",
+            "surveys-vision",
+            "essays-manifestos"
+          ]
+        },
+        "tags": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/Tag" }
+        },
+        "related": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          }
+        },
+        "takeaway": {
+          "type": "string",
+          "minLength": 10
+        }
+      }
+    }
+  }
+}

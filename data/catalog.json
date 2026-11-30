@@ -1,0 +1,3276 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-11-30T21:03:10Z",
+  "entries": [
+    {
+      "id": "zerolang",
+      "name": "Zerolang",
+      "category": "token-efficient-ai-first",
+      "classification": "built-for-agents",
+      "tags": [
+        "graph-native",
+        "ast-first",
+        "dual-view",
+        "capabilities",
+        "effects",
+        "wasm"
+      ],
+      "url": "https://github.com/vercel-labs/zerolang",
+      "repo": "vercel-labs/zerolang",
+      "homepage": "https://zerolang.ai/",
+      "docs": null,
+      "papers": [],
+      "year": 2026,
+      "status": "experimental",
+      "license": "Apache-2.0",
+      "org_or_author": "Vercel Labs",
+      "summary": "Graph-native language storing programs in a checked semantic graph database with hash-checked structural patches and bidirectional .0 text projections.",
+      "metrics": {
+        "stars": 5471,
+        "forks": 351,
+        "open_issues": 138,
+        "pushed_at": "2026-09-16T20:39:31Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "moonbit",
+      "name": "MoonBit",
+      "category": "token-efficient-ai-first",
+      "classification": "built-for-agents",
+      "tags": [
+        "canonical-syntax",
+        "wasm",
+        "llvm",
+        "capabilities"
+      ],
+      "url": "https://www.moonbitlang.com/",
+      "repo": "moonbitlang/core",
+      "homepage": "https://www.moonbitlang.com/",
+      "docs": "https://www.moonbitlang.com/blog/moonbit-ai",
+      "papers": [],
+      "year": 2022,
+      "status": "production",
+      "license": "Apache-2.0",
+      "org_or_author": "IDEA Shenzhen (Hongbo Zhang)",
+      "summary": "AI-native language and Wasm/native toolchain featuring flat top-level block syntax, sound static typing, fast incremental builds, and the MoonBit Pilot coding agent.",
+      "metrics": {
+        "stars": 1263,
+        "forks": 179,
+        "open_issues": 162,
+        "pushed_at": "2026-11-30T14:57:49Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "nerd",
+      "name": "NERD",
+      "category": "token-efficient-ai-first",
+      "classification": "built-for-agents",
+      "tags": [
+        "token-efficient",
+        "llvm",
+        "mcp-native",
+        "llm-native"
+      ],
+      "url": "https://github.com/Nerd-Lang/nerd-lang-core",
+      "repo": "Nerd-Lang/nerd-lang-core",
+      "homepage": "https://www.nerd-lang.org/about",
+      "docs": null,
+      "papers": [],
+      "year": 2026,
+      "status": "alpha",
+      "license": "Apache-2.0",
+      "org_or_author": "Nerd-Lang",
+      "summary": "Replaces punctuation operators with terse single-BPE-token English keywords and compiles via LLVM IR with built-in HTTP, JSON, MCP, and LLM primitives.",
+      "metrics": {
+        "stars": 171,
+        "forks": 9,
+        "open_issues": 2,
+        "pushed_at": "2026-01-24T16:17:41Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "codong",
+      "name": "Codong",
+      "category": "token-efficient-ai-first",
+      "classification": "built-for-agents",
+      "tags": [
+        "canonical-syntax",
+        "repair-loop",
+        "token-efficient"
+      ],
+      "url": "https://github.com/brettinhere/Codong",
+      "repo": "brettinhere/Codong",
+      "homepage": null,
+      "docs": null,
+      "papers": [],
+      "year": 2026,
+      "status": "alpha",
+      "license": "MIT",
+      "org_or_author": "brettinhere",
+      "summary": "Single-canonical-form language whose entire specification fits under 2,000 words for zero-shot LLM authoring with structured JSON repair diagnostics.",
+      "metrics": {
+        "stars": 75,
+        "forks": 6,
+        "open_issues": 3,
+        "pushed_at": "2026-04-12T11:04:12Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "magpie",
+      "name": "Magpie",
+      "category": "token-efficient-ai-first",
+      "classification": "built-for-agents",
+      "tags": [
+        "canonical-syntax",
+        "linear-affine-types",
+        "mcp-native",
+        "llvm",
+        "wasm"
+      ],
+      "url": "https://github.com/magpie-lang/magpie",
+      "repo": "magpie-lang/magpie",
+      "homepage": null,
+      "docs": null,
+      "papers": [],
+      "year": 2026,
+      "status": "alpha",
+      "license": "MIT",
+      "org_or_author": "magpie-lang",
+      "summary": "Surfaces Static Single Assignment (SSA) as canonical source syntax with explicit ownership/ARC, BLAKE3 monomorphization, MCP tooling, and CPU/Wasm/GPU backends.",
+      "metrics": {
+        "stars": 63,
+        "forks": 6,
+        "open_issues": 1,
+        "pushed_at": "2026-03-09T10:19:47Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "with-lang",
+      "name": "With",
+      "category": "token-efficient-ai-first",
+      "classification": "built-for-agents",
+      "tags": [
+        "linear-affine-types",
+        "llvm",
+        "canonical-syntax"
+      ],
+      "url": "https://github.com/withlang-dev/with",
+      "repo": "withlang-dev/with",
+      "homepage": null,
+      "docs": null,
+      "papers": [],
+      "year": 2026,
+      "status": "active",
+      "license": "MIT",
+      "org_or_author": "Eric Hartford",
+      "summary": "Self-hosted LLVM systems language combining ownership memory safety, C interoperability, reproducible SDK digests, and scaffolded project-level agent guidance.",
+      "metrics": {
+        "stars": 48,
+        "forks": 12,
+        "open_issues": 33,
+        "pushed_at": "2026-11-30T16:52:59Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "semaprax",
+      "name": "SEMAPRAX",
+      "category": "token-efficient-ai-first",
+      "classification": "built-for-agents",
+      "tags": [
+        "graph-native",
+        "ast-first",
+        "capabilities",
+        "contracts",
+        "wasm"
+      ],
+      "url": "https://github.com/wavect/semaprax",
+      "repo": "wavect/semaprax",
+      "homepage": "https://wavect.io/semaprax/",
+      "docs": null,
+      "papers": [],
+      "year": 2026,
+      "status": "active",
+      "license": "Apache-2.0",
+      "org_or_author": "Wavect GmbH",
+      "summary": "Graph-native language giving agents persistent declaration IDs and revision-bound semantic patches backed by ownership safety, runtime contracts, and explicit capabilities.",
+      "metrics": {
+        "stars": 25,
+        "forks": 4,
+        "open_issues": 76,
+        "pushed_at": "2026-11-27T19:15:21Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "edict",
+      "name": "Edict",
+      "category": "token-efficient-ai-first",
+      "classification": "built-for-agents",
+      "tags": [
+        "ast-first",
+        "mcp-native",
+        "refinement-types",
+        "smt",
+        "effects",
+        "sandbox",
+        "wasm"
+      ],
+      "url": "https://github.com/Sowiedu/Edict",
+      "repo": "Sowiedu/Edict",
+      "homepage": null,
+      "docs": null,
+      "papers": [],
+      "year": 2026,
+      "status": "alpha",
+      "license": "MIT",
+      "org_or_author": "Sowiedu",
+      "summary": "Parser-free JSON AST language authored via MCP combining refinement types, static effect checking, Z3 SMT contract verification, and a sandboxed Wasm VM.",
+      "metrics": {
+        "stars": 14,
+        "forks": 2,
+        "open_issues": 7,
+        "pushed_at": "2026-10-31T07:33:08Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "ilo",
+      "name": "ilo",
+      "category": "token-efficient-ai-first",
+      "classification": "built-for-agents",
+      "tags": [
+        "token-efficient",
+        "canonical-syntax"
+      ],
+      "url": "https://github.com/ilo-lang/ilo",
+      "repo": "ilo-lang/ilo",
+      "homepage": "https://ilo-lang.ai/",
+      "docs": null,
+      "papers": [],
+      "year": 2026,
+      "status": "experimental",
+      "license": "MIT",
+      "org_or_author": "ilo-lang",
+      "summary": "Token-minimal compiled language with short fixed builtin aliases evolved directly from measured tokenizer cost and scripted agent failure sessions.",
+      "metrics": {
+        "stars": 13,
+        "forks": 1,
+        "open_issues": 37,
+        "pushed_at": "2026-10-09T19:17:10Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "x07",
+      "name": "X07",
+      "category": "token-efficient-ai-first",
+      "classification": "built-for-agents",
+      "tags": [
+        "ast-first",
+        "repair-loop",
+        "capabilities",
+        "sandbox",
+        "deterministic-replay",
+        "proof-carrying",
+        "wasm"
+      ],
+      "url": "https://github.com/x07lang/x07",
+      "repo": "x07lang/x07",
+      "homepage": "https://x07lang.org/",
+      "docs": "https://x07.io/",
+      "papers": [],
+      "year": 2026,
+      "status": "archived",
+      "license": "Apache-2.0 OR MIT",
+      "org_or_author": "x07lang",
+      "summary": "Deterministic agentic coding substrate using canonical JSON ASTs edited via RFC 6902 Patch, 646 quickfix-backed diagnostic codes, record/replay solve worlds, and trust certificates.",
+      "metrics": {
+        "stars": 11,
+        "forks": 0,
+        "open_issues": 11,
+        "pushed_at": "2026-07-12T18:29:14Z",
+        "archived": true,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "tacit-ast",
+      "name": "Tacit (AST-First)",
+      "category": "token-efficient-ai-first",
+      "classification": "built-for-agents",
+      "tags": [
+        "ast-first",
+        "content-addressed",
+        "dual-view",
+        "token-efficient",
+        "effects",
+        "llvm"
+      ],
+      "url": "https://github.com/weetster/tacit",
+      "repo": "weetster/tacit",
+      "homepage": null,
+      "docs": null,
+      "papers": [],
+      "year": 2026,
+      "status": "alpha",
+      "license": "Apache-2.0 OR MIT",
+      "org_or_author": "weetster",
+      "summary": "AST-first LLVM language with BLAKE3 content-addressed definitions, De Bruijn indices, typed Hole nodes, explicit effects, and lossless dense-AI and human views.",
+      "metrics": {
+        "stars": 7,
+        "forks": 2,
+        "open_issues": 1,
+        "pushed_at": "2026-05-23T12:52:15Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "lom",
+      "name": "Lom",
+      "category": "token-efficient-ai-first",
+      "classification": "built-for-agents",
+      "tags": [
+        "repair-loop",
+        "wasm"
+      ],
+      "url": "https://github.com/lom-lang/lom",
+      "repo": "lom-lang/lom",
+      "homepage": null,
+      "docs": null,
+      "papers": [],
+      "year": 2026,
+      "status": "active",
+      "license": "Apache-2.0",
+      "org_or_author": "lom-lang",
+      "summary": "Repair-loop language centered on stable diagnostic codes, an axiom-governed mechanical auto-fix engine (lom fix), and byte-identical Rust interpreter and Wasm backends.",
+      "metrics": {
+        "stars": 3,
+        "forks": 0,
+        "open_issues": 0,
+        "pushed_at": "2026-11-25T05:17:59Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "axis",
+      "name": "Axis",
+      "category": "token-efficient-ai-first",
+      "classification": "built-for-agents",
+      "tags": [
+        "token-efficient",
+        "constrained-decoding",
+        "grammar",
+        "capabilities",
+        "policy-dsl"
+      ],
+      "url": "https://github.com/vmelnic/axis",
+      "repo": "vmelnic/axis",
+      "homepage": null,
+      "docs": null,
+      "papers": [],
+      "year": 2026,
+      "status": "alpha",
+      "license": "MIT",
+      "org_or_author": "vmelnic",
+      "summary": "12-construct backend API language for small local LLMs using a strict LL(1) prefix-expression grammar with per-state logit masks and declarative capability policies.",
+      "metrics": {
+        "stars": 3,
+        "forks": 0,
+        "open_issues": 0,
+        "pushed_at": "2026-09-15T08:53:14Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "tml",
+      "name": "TML",
+      "category": "token-efficient-ai-first",
+      "classification": "built-for-agents",
+      "tags": [
+        "canonical-syntax",
+        "contracts",
+        "mcp-native",
+        "llvm"
+      ],
+      "url": "https://github.com/hivellm/tml",
+      "repo": "hivellm/tml",
+      "homepage": null,
+      "docs": null,
+      "papers": [],
+      "year": 2026,
+      "status": "active",
+      "license": "Apache-2.0",
+      "org_or_author": "hivellm",
+      "summary": "C++20/LLVM compiled language pairing unambiguous syntax, stable refactoring IDs, and formal contracts with an embedded compiler MCP server and persistent build daemon.",
+      "metrics": {
+        "stars": 2,
+        "forks": 1,
+        "open_issues": 0,
+        "pushed_at": "2026-07-20T09:24:17Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "tl-lang",
+      "name": "TL",
+      "category": "token-efficient-ai-first",
+      "classification": "built-for-agents",
+      "tags": [
+        "token-efficient",
+        "dual-view"
+      ],
+      "url": "https://github.com/krdanny/tl-lang",
+      "repo": "krdanny/tl-lang",
+      "homepage": null,
+      "docs": null,
+      "papers": [],
+      "year": 2026,
+      "status": "experimental",
+      "license": "Unspecified",
+      "org_or_author": "krdanny",
+      "summary": "Token-minimal syntax benchmarked at 30-60% fewer tokens than JavaScript, compiling to Node.js while a VS Code extension renders human-readable projections.",
+      "metrics": {
+        "stars": 1,
+        "forks": 0,
+        "open_issues": 0,
+        "pushed_at": "2026-10-05T22:26:33Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "ion-lang",
+      "name": "Ion",
+      "category": "token-efficient-ai-first",
+      "classification": "built-for-agents",
+      "tags": [
+        "token-efficient",
+        "canonical-syntax"
+      ],
+      "url": "https://github.com/robertkarlsson2-design/ION",
+      "repo": "robertkarlsson2-design/ION",
+      "homepage": null,
+      "docs": null,
+      "papers": [],
+      "year": 2026,
+      "status": "experimental",
+      "license": "Unspecified",
+      "org_or_author": "robertkarlsson2-design",
+      "summary": "Compact structural-primitive language transpiling with zero runtime overhead to idiomatic TypeScript, JavaScript, Python, or Java.",
+      "metrics": {
+        "stars": 1,
+        "forks": 0,
+        "open_issues": 2,
+        "pushed_at": "2026-05-26T08:03:23Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "tersel",
+      "name": "Tersel",
+      "category": "token-efficient-ai-first",
+      "classification": "built-for-agents",
+      "tags": [
+        "token-efficient",
+        "effects",
+        "contracts"
+      ],
+      "url": "https://github.com/JohnnyYang7/tersel",
+      "repo": "JohnnyYang7/tersel",
+      "homepage": null,
+      "docs": null,
+      "papers": [],
+      "year": 2026,
+      "status": "experimental",
+      "license": "MIT",
+      "org_or_author": "JohnnyYang7",
+      "summary": "Pairs a canonical 1-token S-expression vocabulary with pure-by-default effect tracking, built-in contracts, a deterministic bytecode VM, and C++17 AOT compilation.",
+      "metrics": {
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "pushed_at": "2026-11-30T14:11:44Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "b-ir-tbir-loom",
+      "name": "B-IR / TBIR / Loom",
+      "category": "token-efficient-ai-first",
+      "classification": "built-for-agents",
+      "tags": [
+        "token-efficient",
+        "contracts",
+        "repair-loop"
+      ],
+      "url": "https://github.com/ImJasonH/ImJasonH/blob/main/articles/llm-programming-language.md",
+      "repo": null,
+      "homepage": "https://github.com/ImJasonH/ImJasonH/blob/main/articles/llm-programming-language.md",
+      "docs": null,
+      "papers": [],
+      "year": 2026,
+      "status": "experimental",
+      "license": "Unspecified",
+      "org_or_author": "Jason Hall (Chainguard)",
+      "summary": "Three-iteration experiment probing Unicode opcodes, control-character IR, and contract-oriented syntax, demonstrating why naive symbol compression fights LLM priors.",
+      "metrics": null
+    },
+    {
+      "id": "nanolang",
+      "name": "NanoLang",
+      "category": "formally-verifiable",
+      "classification": "built-for-agents",
+      "tags": [
+        "formal-verification",
+        "coq-rocq",
+        "contracts",
+        "capabilities",
+        "sandbox",
+        "wasm",
+        "llvm"
+      ],
+      "url": "https://github.com/jordanhubbard/nanolang",
+      "repo": "jordanhubbard/nanolang",
+      "homepage": null,
+      "docs": null,
+      "papers": [],
+      "year": 2025,
+      "status": "active",
+      "license": "Apache-2.0",
+      "org_or_author": "Jordan Hubbard",
+      "summary": "Unambiguous language mandating shadow test blocks per function, backed by a 193-theorem Coq-proved core and a process-isolated NanoISA capability VM.",
+      "metrics": {
+        "stars": 633,
+        "forks": 25,
+        "open_issues": 156,
+        "pushed_at": "2026-11-30T20:58:55Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "vera",
+      "name": "Vera",
+      "category": "formally-verifiable",
+      "classification": "built-for-agents",
+      "tags": [
+        "formal-verification",
+        "smt",
+        "contracts",
+        "effects",
+        "llm-native",
+        "wasm"
+      ],
+      "url": "https://github.com/aallan/vera",
+      "repo": "aallan/vera",
+      "homepage": "https://veralang.dev/",
+      "docs": "https://veralang.dev/",
+      "papers": [],
+      "year": 2026,
+      "status": "active",
+      "license": "MIT",
+      "org_or_author": "Alasdair Allan",
+      "summary": "Nameless typed De Bruijn slot language with mandatory Z3-discharged contracts, explicit algebraic effects including typed LLM inference, and Wasm/WASI P2 output.",
+      "metrics": {
+        "stars": 426,
+        "forks": 29,
+        "open_issues": 127,
+        "pushed_at": "2026-11-30T20:38:00Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "aver",
+      "name": "Aver",
+      "category": "formally-verifiable",
+      "classification": "built-for-agents",
+      "tags": [
+        "formal-verification",
+        "lean",
+        "proof-carrying",
+        "effects",
+        "deterministic-replay",
+        "wasm"
+      ],
+      "url": "https://github.com/jasisz/aver",
+      "repo": "jasisz/aver",
+      "homepage": "https://averlang.dev/",
+      "docs": "https://averlang.dev/",
+      "papers": [],
+      "year": 2026,
+      "status": "active",
+      "license": "MIT",
+      "org_or_author": "jasisz",
+      "summary": "Pairs explicit signature effects and colocated verify blocks with Lean 4 proof export, binding kernel-checked certificates cryptographically to compiled WASM-GC binaries.",
+      "metrics": {
+        "stars": 77,
+        "forks": 2,
+        "open_issues": 5,
+        "pushed_at": "2026-11-24T18:39:16Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "thermite",
+      "name": "Thermite",
+      "category": "formally-verifiable",
+      "classification": "built-for-agents",
+      "tags": [
+        "formal-verification",
+        "verus",
+        "lean",
+        "smt",
+        "contracts",
+        "effects",
+        "sandbox"
+      ],
+      "url": "https://github.com/Corvidae-Coding-Projects/Thermite",
+      "repo": "Corvidae-Coding-Projects/Thermite",
+      "homepage": null,
+      "docs": null,
+      "papers": [],
+      "year": 2026,
+      "status": "research",
+      "license": "MIT",
+      "org_or_author": "Corvidae-Coding-Projects",
+      "summary": "Rust-based contract-first language verifying req/ens/inv/dec clauses via Verus and Lean 4/CVC5 while compiling fx declarations into Linux seccomp confinement.",
+      "metrics": {
+        "stars": 56,
+        "forks": 2,
+        "open_issues": 17,
+        "pushed_at": "2026-08-08T07:37:43Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "cobblestone-codex",
+      "name": "Cobblestone / Codex",
+      "category": "formally-verifiable",
+      "classification": "built-for-agents",
+      "tags": [
+        "formal-verification",
+        "dependent-types",
+        "linear-affine-types",
+        "effects",
+        "capabilities",
+        "wasm"
+      ],
+      "url": "https://github.com/damiant3/Cobblestone",
+      "repo": "damiant3/Cobblestone",
+      "homepage": null,
+      "docs": null,
+      "papers": [],
+      "year": 2026,
+      "status": "active",
+      "license": "Unspecified",
+      "org_or_author": "Damian Tedrow",
+      "summary": "Self-hosting literate bare-metal language with dependent, linear, and effect types, inline proof blocks, capability security, and a byte-identical bootstrap fixed-point gate.",
+      "metrics": {
+        "stars": 19,
+        "forks": 2,
+        "open_issues": 0,
+        "pushed_at": "2026-11-01T19:41:00Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "kodo",
+      "name": "Kōdo",
+      "category": "formally-verifiable",
+      "classification": "built-for-agents",
+      "tags": [
+        "formal-verification",
+        "smt",
+        "contracts",
+        "linear-affine-types",
+        "grammar",
+        "provenance"
+      ],
+      "url": "https://github.com/rfunix/kodo",
+      "repo": "rfunix/kodo",
+      "homepage": "https://kodo-lang.dev/",
+      "docs": "https://kodo-lang.dev/",
+      "papers": [],
+      "year": 2026,
+      "status": "alpha",
+      "license": "MIT",
+      "org_or_author": "rfunix",
+      "summary": "LL(1) language combining Z3 SMT contracts and linear ownership with compiler-enforced provenance annotations requiring human review below a confidence threshold.",
+      "metrics": {
+        "stars": 9,
+        "forks": 2,
+        "open_issues": 3,
+        "pushed_at": "2026-04-09T03:00:13Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "vow",
+      "name": "Vow",
+      "category": "formally-verifiable",
+      "classification": "built-for-agents",
+      "tags": [
+        "formal-verification",
+        "bmc",
+        "contracts",
+        "repair-loop"
+      ],
+      "url": "https://github.com/vow-lang/vow",
+      "repo": "vow-lang/vow",
+      "homepage": null,
+      "docs": null,
+      "papers": [],
+      "year": 2026,
+      "status": "active",
+      "license": "MIT",
+      "org_or_author": "Paulo Matos",
+      "summary": "Self-hosted Cranelift-compiled language discharging contracts and loop invariants via ESBMC bounded model checking with structured JSON counterexamples for CEGIS loops.",
+      "metrics": {
+        "stars": 9,
+        "forks": 0,
+        "open_issues": 163,
+        "pushed_at": "2026-11-25T23:54:16Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "intent-lang",
+      "name": "Intent",
+      "category": "formally-verifiable",
+      "classification": "built-for-agents",
+      "tags": [
+        "formal-verification",
+        "smt",
+        "contracts",
+        "wasm"
+      ],
+      "url": "https://github.com/lhaig/intent",
+      "repo": "lhaig/intent",
+      "homepage": null,
+      "docs": null,
+      "papers": [],
+      "year": 2026,
+      "status": "active",
+      "license": "Apache-2.0",
+      "org_or_author": "lhaig",
+      "summary": "Self-hosted contract-explicit language linking natural-language intent blocks to Z3-verified contracts and entity invariants targeting Rust native, JS, and Wasm.",
+      "metrics": {
+        "stars": 8,
+        "forks": 0,
+        "open_issues": 1,
+        "pushed_at": "2026-07-16T19:13:06Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "muro",
+      "name": "Muro",
+      "category": "formally-verifiable",
+      "classification": "built-for-agents",
+      "tags": [
+        "formal-verification",
+        "dependent-types",
+        "linear-affine-types",
+        "effects"
+      ],
+      "url": "https://github.com/murolang/muro",
+      "repo": "murolang/muro",
+      "homepage": "https://muro-lang.dev/",
+      "docs": "https://muro-lang.dev/",
+      "papers": [],
+      "year": 2026,
+      "status": "alpha",
+      "license": "MIT",
+      "org_or_author": "murolang",
+      "summary": "Explicit affine dependent type theory requiring zero-inference proof terms behind a checked spec/evidence/run erasure wall targeting Elixir, C, and JS.",
+      "metrics": {
+        "stars": 5,
+        "forks": 2,
+        "open_issues": 4,
+        "pushed_at": "2026-11-30T20:54:17Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "quod",
+      "name": "Quod",
+      "category": "formally-verifiable",
+      "classification": "built-for-agents",
+      "tags": [
+        "formal-verification",
+        "smt",
+        "contracts",
+        "spec-completeness",
+        "capabilities"
+      ],
+      "url": "https://github.com/quod-lang/quodlang",
+      "repo": "quod-lang/quodlang",
+      "homepage": "https://quod-lang.github.io/quodlang/",
+      "docs": "https://quod-lang.github.io/quodlang/",
+      "papers": [],
+      "year": 2026,
+      "status": "alpha",
+      "license": "Apache-2.0",
+      "org_or_author": "quod-lang",
+      "summary": "Z3-verified pure-by-default language preventing vacuous LLM contracts via a compiler-enforced specification-completeness checker requiring explicit loose clauses.",
+      "metrics": {
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "pushed_at": "2026-11-29T12:11:12Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "prove-lang",
+      "name": "Prove",
+      "category": "formally-verifiable",
+      "classification": "built-for-agents",
+      "tags": [
+        "formal-verification",
+        "refinement-types",
+        "contracts",
+        "effects"
+      ],
+      "url": "https://prove-lang.org/",
+      "repo": null,
+      "homepage": "https://prove-lang.org/",
+      "docs": "https://prove-lang.org/",
+      "papers": [],
+      "year": 2026,
+      "status": "active",
+      "license": "Prove Source License v1.0 / Apache-2.0",
+      "org_or_author": "Magnus Knutas",
+      "summary": "Formal-contract language using intent verbs to separate pure and IO functions with refinement types and checked explain blocks, notable as an anti-AI-training counter-example.",
+      "metrics": null
+    },
+    {
+      "id": "pydantic-monty",
+      "name": "Pydantic Monty",
+      "category": "capability-effect-sandbox",
+      "classification": "built-for-agents",
+      "tags": [
+        "sandbox",
+        "code-mode",
+        "python-subset",
+        "capabilities",
+        "wasm"
+      ],
+      "url": "https://github.com/pydantic/monty",
+      "repo": "pydantic/monty",
+      "homepage": "https://pydantic.dev/articles/pydantic-monty",
+      "docs": "https://pydantic.dev/docs/monty/",
+      "papers": [],
+      "year": 2026,
+      "status": "production",
+      "license": "MIT",
+      "org_or_author": "Pydantic",
+      "summary": "Minimal, secure Python 3.14 subset interpreter in Rust for Code Mode agent execution with sub-millisecond startup, zero ambient authority, snapshots, and Wasm support.",
+      "metrics": {
+        "stars": 9209,
+        "forks": 525,
+        "open_issues": 277,
+        "pushed_at": "2026-11-27T18:52:04Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "tacit-epfl",
+      "name": "EPFL TACIT",
+      "category": "capability-effect-sandbox",
+      "classification": "built-for-agents",
+      "tags": [
+        "capabilities",
+        "capture-checking",
+        "effects",
+        "mcp-native",
+        "sandbox"
+      ],
+      "url": "https://github.com/lampepfl/tacit",
+      "repo": "lampepfl/tacit",
+      "homepage": null,
+      "docs": null,
+      "papers": [
+        "tracking-capabilities-for-safer-agents"
+      ],
+      "year": 2026,
+      "status": "research",
+      "license": "Apache-2.0",
+      "org_or_author": "EPFL LAMP (Martin Odersky et al.)",
+      "summary": "MCP agent safety harness using Scala 3 capture checking so the compiler statically prevents capability forgery, budget overruns, and pure-scope data exfiltration.",
+      "metrics": {
+        "stars": 154,
+        "forks": 19,
+        "open_issues": 4,
+        "pushed_at": "2026-10-15T14:26:50Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "mog",
+      "name": "Mog",
+      "category": "capability-effect-sandbox",
+      "classification": "built-for-agents",
+      "tags": [
+        "capabilities",
+        "sandbox",
+        "token-efficient"
+      ],
+      "url": "https://github.com/voltropy/mog",
+      "repo": "voltropy/mog",
+      "homepage": "https://gist.github.com/belisarius222/203ac5edbc3306c34bf0481f451d4003",
+      "docs": null,
+      "papers": [],
+      "year": 2026,
+      "status": "active",
+      "license": "MIT",
+      "org_or_author": "Voltropy",
+      "summary": "Statically typed embeddable native language compiling in-process via safe-Rust QBE with host-granted capabilities and a ~3,200-token spec for agent plugins.",
+      "metrics": {
+        "stars": 148,
+        "forks": 10,
+        "open_issues": 4,
+        "pushed_at": "2026-03-09T17:55:47Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "jacquard",
+      "name": "Jacquard",
+      "category": "capability-effect-sandbox",
+      "classification": "built-for-agents",
+      "tags": [
+        "effects",
+        "capabilities",
+        "content-addressed",
+        "probabilistic"
+      ],
+      "url": "https://github.com/FriendMachine/jacquard-lang",
+      "repo": "FriendMachine/jacquard-lang",
+      "homepage": "https://jacquardlang.org/",
+      "docs": "https://jacquardlang.org/",
+      "papers": [],
+      "year": 2026,
+      "status": "active",
+      "license": "Apache-2.0",
+      "org_or_author": "FriendMachine (Josh Winters)",
+      "summary": "Content-addressed language requiring algebraic effect rows on every signature, enforced at runtime as a CLI authority manifest with probabilistic handler simulation.",
+      "metrics": {
+        "stars": 123,
+        "forks": 6,
+        "open_issues": 3,
+        "pushed_at": "2026-11-28T07:52:35Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "hale",
+      "name": "Hale",
+      "category": "capability-effect-sandbox",
+      "classification": "built-for-agents",
+      "tags": [
+        "graph-native",
+        "capabilities",
+        "effects",
+        "llvm",
+        "wasm"
+      ],
+      "url": "https://github.com/hale-lang/hale",
+      "repo": "hale-lang/hale",
+      "homepage": "https://hale-lang.org/",
+      "docs": "https://hale-lang.org/",
+      "papers": [],
+      "year": 2026,
+      "status": "active",
+      "license": "Apache-2.0",
+      "org_or_author": "Riley Rook",
+      "summary": "Closed hypergraph of isolated state-owning locus components communicating strictly over typed topic buses for lock-free, race-free native and Wasm concurrency.",
+      "metrics": {
+        "stars": 45,
+        "forks": 2,
+        "open_issues": 37,
+        "pushed_at": "2026-11-30T18:57:58Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "ailang",
+      "name": "AILANG",
+      "category": "capability-effect-sandbox",
+      "classification": "built-for-agents",
+      "tags": [
+        "effects",
+        "capabilities",
+        "contracts",
+        "deterministic-replay",
+        "repair-loop",
+        "wasm"
+      ],
+      "url": "https://github.com/sunholo-data/ailang",
+      "repo": "sunholo-data/ailang",
+      "homepage": "https://ailang.sunholo.com/",
+      "docs": "https://ailang.sunholo.com/",
+      "papers": [],
+      "year": 2025,
+      "status": "active",
+      "license": "Apache-2.0",
+      "org_or_author": "Sunholo (Mark Edmondson)",
+      "summary": "Purely functional row-polymorphic Hindley-Milner language with CLI capability-gated effects, inline contracts, deterministic replay, and per-effect failure traces.",
+      "metrics": {
+        "stars": 38,
+        "forks": 5,
+        "open_issues": 118,
+        "pushed_at": "2026-11-30T21:03:21Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "nova-lang",
+      "name": "Nova",
+      "category": "capability-effect-sandbox",
+      "classification": "built-for-agents",
+      "tags": [
+        "effects",
+        "linear-affine-types"
+      ],
+      "url": "https://github.com/nv-lang/nova",
+      "repo": "nv-lang/nova",
+      "homepage": "https://nv-lang.org/",
+      "docs": "https://nv-lang.org/",
+      "papers": [],
+      "year": 2026,
+      "status": "alpha",
+      "license": "MIT OR Apache-2.0",
+      "org_or_author": "nv-lang",
+      "summary": "Native C-compiled language placing algebraic side effects in function signatures for human review alongside consume resource cleanup and structured M:N fibers.",
+      "metrics": {
+        "stars": 16,
+        "forks": 1,
+        "open_issues": 2,
+        "pushed_at": "2026-11-30T20:36:41Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "boruna",
+      "name": "Boruna",
+      "category": "capability-effect-sandbox",
+      "classification": "built-for-agents",
+      "tags": [
+        "capabilities",
+        "sandbox",
+        "deterministic-replay",
+        "audit-trail",
+        "workflow-dsl"
+      ],
+      "url": "https://github.com/escapeboy/boruna",
+      "repo": "escapeboy/boruna",
+      "homepage": null,
+      "docs": null,
+      "papers": [],
+      "year": 2026,
+      "status": "active",
+      "license": "MIT",
+      "org_or_author": "escapeboy",
+      "summary": "Deterministic capability-safe .ax workflow language and Rust bytecode VM producing offline-verifiable, hash-chained tamper-evident evidence bundles.",
+      "metrics": {
+        "stars": 9,
+        "forks": 0,
+        "open_issues": 0,
+        "pushed_at": "2026-11-30T14:07:30Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "kujo",
+      "name": "Kujo",
+      "category": "capability-effect-sandbox",
+      "classification": "built-for-agents",
+      "tags": [
+        "capabilities",
+        "sandbox",
+        "deterministic-replay",
+        "llm-native"
+      ],
+      "url": "https://github.com/kujolang/kujo",
+      "repo": "kujolang/kujo",
+      "homepage": "https://kujolang.ai/",
+      "docs": "https://kujolang.ai/",
+      "papers": [],
+      "year": 2026,
+      "status": "active",
+      "license": "MIT",
+      "org_or_author": "kujolang",
+      "summary": "Local-first Rust scripting language and bytecode VM for AI-native automation featuring runtime capability controls, replayable AI calls, and machine-readable diagnostics.",
+      "metrics": {
+        "stars": 7,
+        "forks": 0,
+        "open_issues": 0,
+        "pushed_at": "2026-11-30T19:05:56Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "sakura-lang",
+      "name": "Sakura Lang",
+      "category": "capability-effect-sandbox",
+      "classification": "built-for-agents",
+      "tags": [
+        "effects",
+        "contracts",
+        "repair-loop"
+      ],
+      "url": "https://github.com/icantcodefyi/sakuralang",
+      "repo": "icantcodefyi/sakuralang",
+      "homepage": "https://www.sakuralang.com/",
+      "docs": "https://www.sakuralang.com/",
+      "papers": [],
+      "year": 2026,
+      "status": "alpha",
+      "license": "MIT OR Apache-2.0",
+      "org_or_author": "icantcodefyi",
+      "summary": "Rust-implemented agent-first language built around signature-as-contract explicit effect systems and structured compiler diagnostics.",
+      "metrics": {
+        "stars": 4,
+        "forks": 0,
+        "open_issues": 10,
+        "pushed_at": "2026-10-31T19:24:05Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "sigil",
+      "name": "Sigil",
+      "category": "capability-effect-sandbox",
+      "classification": "built-for-agents",
+      "tags": [
+        "effects",
+        "ifc-taint",
+        "contracts"
+      ],
+      "url": "https://github.com/goodnasubi/sigil",
+      "repo": "goodnasubi/sigil",
+      "homepage": null,
+      "docs": null,
+      "papers": [],
+      "year": 2026,
+      "status": "alpha",
+      "license": "MIT",
+      "org_or_author": "Takashi Ikeda",
+      "summary": "Cranelift-compiled language requiring exact-match declared/inferred effects, intent/requires/ensures headers, and a static Secret type for information-flow control.",
+      "metrics": {
+        "stars": 2,
+        "forks": 0,
+        "open_issues": 1,
+        "pushed_at": "2026-11-30T19:30:18Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "pact-agent",
+      "name": "PACT (Agent Backend)",
+      "category": "capability-effect-sandbox",
+      "classification": "built-for-agents",
+      "tags": [
+        "effects",
+        "mcp-native",
+        "contracts"
+      ],
+      "url": "https://github.com/KikotVit/pact-lang",
+      "repo": "KikotVit/pact-lang",
+      "homepage": null,
+      "docs": null,
+      "papers": [],
+      "year": 2026,
+      "status": "alpha",
+      "license": "MIT",
+      "org_or_author": "Viktor Kikot",
+      "summary": "Single-binary Rust backend language combining mandatory intent and needs effect headers and sum-typed errors with bundled HTTP, SQLite, LSP, and an embedded MCP server.",
+      "metrics": {
+        "stars": 2,
+        "forks": 0,
+        "open_issues": 1,
+        "pushed_at": "2026-04-14T21:37:39Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "lumen",
+      "name": "Lumen",
+      "category": "capability-effect-sandbox",
+      "classification": "built-for-agents",
+      "tags": [
+        "effects",
+        "capabilities",
+        "llm-native",
+        "workflow-dsl",
+        "wasm"
+      ],
+      "url": "https://github.com/alliecatowo/lumen",
+      "repo": "alliecatowo/lumen",
+      "homepage": "https://alliecatowo.github.io/lumen/",
+      "docs": "https://alliecatowo.github.io/lumen/",
+      "papers": [],
+      "year": 2026,
+      "status": "alpha",
+      "license": "MIT",
+      "org_or_author": "alliecatowo",
+      "summary": "Markdown-native (.lm.md) statically typed Rust/Wasm language combining algebraic effects, declarative token/domain grants, and compile-time @deterministic checking.",
+      "metrics": {
+        "stars": 2,
+        "forks": 0,
+        "open_issues": 16,
+        "pushed_at": "2026-11-27T22:52:51Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "sipar",
+      "name": "Sipar",
+      "category": "capability-effect-sandbox",
+      "classification": "built-for-agents",
+      "tags": [
+        "ifc-taint",
+        "capabilities",
+        "provenance",
+        "mcp-native",
+        "wasm"
+      ],
+      "url": "https://github.com/osimmoapies/sipar",
+      "repo": "osimmoapies/sipar",
+      "homepage": "https://osimmoapies.github.io/sipar/",
+      "docs": "https://osimmoapies.github.io/sipar/",
+      "papers": [],
+      "year": 2026,
+      "status": "experimental",
+      "license": "MIT OR Apache-2.0",
+      "org_or_author": "osimmoapies",
+      "summary": "Deterministic runtime taint-tracking language labeling model/web/MCP origins, enforcing capability allowlists, mandatory trust/approve sanitization, and MCP tool pinning.",
+      "metrics": {
+        "stars": 1,
+        "forks": 0,
+        "open_issues": 0,
+        "pushed_at": "2026-11-17T13:35:42Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "shio",
+      "name": "Shio",
+      "category": "capability-effect-sandbox",
+      "classification": "built-for-agents",
+      "tags": [
+        "provenance",
+        "ifc-taint",
+        "policy-dsl",
+        "mcp-native"
+      ],
+      "url": "https://github.com/pratikkp24/shio",
+      "repo": "pratikkp24/shio",
+      "homepage": null,
+      "docs": null,
+      "papers": [],
+      "year": 2026,
+      "status": "alpha",
+      "license": "MIT",
+      "org_or_author": "pratikkp24",
+      "summary": "Python-compiling governance language enforcing a plan-before-read architecture and data-provenance checks with signed run/hold/deny tool decisions.",
+      "metrics": {
+        "stars": 2,
+        "forks": 0,
+        "open_issues": 0,
+        "pushed_at": "2026-10-23T05:48:33Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "lugh",
+      "name": "Lugh",
+      "category": "capability-effect-sandbox",
+      "classification": "built-for-agents",
+      "tags": [
+        "policy-dsl",
+        "capabilities",
+        "mcp-native"
+      ],
+      "url": "https://github.com/Ashutosh3142857/lugh-lang",
+      "repo": "Ashutosh3142857/lugh-lang",
+      "homepage": "https://ashutosh3142857.github.io/lugh-lang/",
+      "docs": null,
+      "papers": [],
+      "year": 2026,
+      "status": "alpha",
+      "license": "MIT",
+      "org_or_author": "Ashutosh3142857",
+      "summary": "Policy-, budget-, and human-approval-enforcing agent language shipping an MCP policy proxy for gating coding-agent tool calls.",
+      "metrics": {
+        "stars": 1,
+        "forks": 0,
+        "open_issues": 0,
+        "pushed_at": "2026-11-30T12:18:17Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "pel",
+      "name": "Pel",
+      "category": "capability-effect-sandbox",
+      "classification": "built-for-agents",
+      "tags": [
+        "capabilities",
+        "constrained-decoding",
+        "grammar",
+        "workflow-dsl",
+        "repair-loop"
+      ],
+      "url": "https://arxiv.org/abs/2505.13453",
+      "repo": null,
+      "homepage": null,
+      "docs": null,
+      "papers": [
+        "pel-orchestrating-ai-agents"
+      ],
+      "year": 2025,
+      "status": "research",
+      "license": "Paper-only",
+      "org_or_author": "Behnam Mohammadi (CMU)",
+      "summary": "Lisp-family orchestration language enforcing capability control directly at the constrained-decoding grammar level with auto-parallelization and REPeL restart recovery.",
+      "metrics": null
+    },
+    {
+      "id": "quasar",
+      "name": "Quasar",
+      "category": "capability-effect-sandbox",
+      "classification": "built-for-agents",
+      "tags": [
+        "code-mode",
+        "python-subset",
+        "effects",
+        "sandbox",
+        "probabilistic"
+      ],
+      "url": "https://arxiv.org/abs/2506.12202",
+      "repo": "stephenmell/quasar-colm2026-artifact",
+      "homepage": null,
+      "docs": null,
+      "papers": [],
+      "year": 2025,
+      "status": "research",
+      "license": "CC-BY-4.0",
+      "org_or_author": "University of Pennsylvania (Mell, Zdancewic, Bastani et al.)",
+      "summary": "Code-action language transpiling a Python subset into an effect-separated IR unlocking auto-parallelization, conformal-prediction reliability bounds, and approval gates.",
+      "metrics": {
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "pushed_at": "2026-10-09T23:46:06Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "cloudflare-code-mode",
+      "name": "Cloudflare Code Mode & Dynamic Workers",
+      "category": "capability-effect-sandbox",
+      "classification": "built-for-agents",
+      "tags": [
+        "code-mode",
+        "typescript-subset",
+        "sandbox",
+        "capabilities",
+        "mcp-native"
+      ],
+      "url": "https://blog.cloudflare.com/code-mode/",
+      "repo": "cloudflare/agents",
+      "homepage": "https://blog.cloudflare.com/code-mode/",
+      "docs": "https://blog.cloudflare.com/dynamic-workers/",
+      "papers": [],
+      "year": 2025,
+      "status": "production",
+      "license": "MIT",
+      "org_or_author": "Cloudflare",
+      "summary": "Synthesizes typed TypeScript APIs from large MCP catalogs and runs LLM-written orchestration scripts inside disposable millisecond-startup V8 isolates with capability-scoped bindings.",
+      "metrics": {
+        "stars": 6195,
+        "forks": 882,
+        "open_issues": 206,
+        "pushed_at": "2026-11-30T20:58:23Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "starlark",
+      "name": "Starlark",
+      "category": "capability-effect-sandbox",
+      "classification": "ai-adopted-or-inspiration",
+      "tags": [
+        "sandbox",
+        "code-mode",
+        "python-subset",
+        "capabilities",
+        "deterministic-replay"
+      ],
+      "url": "https://github.com/bazelbuild/starlark",
+      "repo": "bazelbuild/starlark",
+      "homepage": null,
+      "docs": null,
+      "papers": [],
+      "year": 2018,
+      "status": "production",
+      "license": "Apache-2.0",
+      "org_or_author": "Google (Bazel) / Meta (starlark-rust)",
+      "summary": "Hermetic, deterministic Python-dialect language widely adopted in 2025-2026 agent sandboxes such as Larkin and Starness for zero-ambient-I/O execution.",
+      "metrics": {
+        "stars": 3146,
+        "forks": 178,
+        "open_issues": 100,
+        "pushed_at": "2026-02-06T18:27:51Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "baml",
+      "name": "BAML",
+      "category": "llm-integrated",
+      "classification": "built-for-agents",
+      "tags": [
+        "llm-native",
+        "semantic-types",
+        "prompt-dsl",
+        "contracts"
+      ],
+      "url": "https://github.com/BoundaryML/baml",
+      "repo": "BoundaryML/baml",
+      "homepage": "https://docs.boundaryml.com/home",
+      "docs": "https://docs.boundaryml.com/home",
+      "papers": [],
+      "year": 2023,
+      "status": "production",
+      "license": "Apache-2.0",
+      "org_or_author": "BoundaryML",
+      "summary": "Statically typed prompt-function DSL evolved into an agentic language with no any, runtime-persistent types, Schema-Aligned Parsing, and native SDK codegen for 7 languages.",
+      "metrics": {
+        "stars": 9610,
+        "forks": 524,
+        "open_issues": 410,
+        "pushed_at": "2026-11-30T19:01:18Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "jac-byllm",
+      "name": "Jac & byLLM",
+      "category": "llm-integrated",
+      "classification": "built-for-agents",
+      "tags": [
+        "llm-native",
+        "semantic-types",
+        "graph-native",
+        "python-subset"
+      ],
+      "url": "https://github.com/jaseci-labs/jac",
+      "repo": "jaseci-labs/jac",
+      "homepage": "https://jaclang.org/",
+      "docs": "https://byllm.jaseci.org/",
+      "papers": [
+        "mtp-meaning-typed-programming",
+        "agent-native-by-design-jac"
+      ],
+      "year": 2023,
+      "status": "active",
+      "license": "MIT",
+      "org_or_author": "Jaseci Labs",
+      "summary": "Python-superset language unifying Object-Spatial graph walkers with Meaning-Typed Programming (by llm()), deriving prompts and parsers directly from AST and type semantics.",
+      "metrics": {
+        "stars": 955,
+        "forks": 390,
+        "open_issues": 332,
+        "pushed_at": "2026-11-30T17:29:52Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "sglang",
+      "name": "SGLang",
+      "category": "llm-integrated",
+      "classification": "built-for-agents",
+      "tags": [
+        "llm-native",
+        "constrained-decoding",
+        "prompt-dsl"
+      ],
+      "url": "https://github.com/sgl-project/sglang",
+      "repo": "sgl-project/sglang",
+      "homepage": null,
+      "docs": null,
+      "papers": [
+        "sglang-structured-generation"
+      ],
+      "year": 2023,
+      "status": "production",
+      "license": "Apache-2.0",
+      "org_or_author": "LMSYS / SGLang Project",
+      "summary": "Co-designs an embedded multi-call structured generation DSL (gen, select, fork, join) with a serving runtime featuring RadixAttention KV-cache reuse and compressed FSM decoding.",
+      "metrics": {
+        "stars": 39221,
+        "forks": 10995,
+        "open_issues": 7598,
+        "pushed_at": "2026-11-30T21:03:16Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "microsoft-poml",
+      "name": "Microsoft POML",
+      "category": "llm-integrated",
+      "classification": "built-for-agents",
+      "tags": [
+        "prompt-dsl",
+        "llm-native"
+      ],
+      "url": "https://github.com/microsoft/poml",
+      "repo": "microsoft/poml",
+      "homepage": "https://microsoft.github.io/poml/latest/",
+      "docs": "https://microsoft.github.io/poml/latest/",
+      "papers": [],
+      "year": 2025,
+      "status": "active",
+      "license": "MIT",
+      "org_or_author": "Microsoft",
+      "summary": "HTML/XML-inspired Prompt Orchestration Markup Language separating semantic prompt components and multimodal data embeds from CSS-like presentation stylesheets.",
+      "metrics": {
+        "stars": 4968,
+        "forks": 254,
+        "open_issues": 60,
+        "pushed_at": "2026-01-14T21:13:26Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "lmql",
+      "name": "LMQL",
+      "category": "llm-integrated",
+      "classification": "built-for-agents",
+      "tags": [
+        "llm-native",
+        "prompt-dsl",
+        "constrained-decoding",
+        "grammar"
+      ],
+      "url": "https://github.com/eth-sri/lmql",
+      "repo": "eth-sri/lmql",
+      "homepage": "https://lmql.ai/",
+      "docs": "https://lmql.ai/",
+      "papers": [
+        "prompting-is-programming-lmql"
+      ],
+      "year": 2023,
+      "status": "research",
+      "license": "Apache-2.0",
+      "org_or_author": "ETH Zurich SRI Lab",
+      "summary": "SQL/Python-inspired LLM query language interleaving prompt holes, control flow, and declarative where constraints compiled into eager token masks.",
+      "metrics": {
+        "stars": 4229,
+        "forks": 223,
+        "open_issues": 122,
+        "pushed_at": "2025-05-22T07:32:31Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "priompt",
+      "name": "Priompt",
+      "category": "llm-integrated",
+      "classification": "built-for-agents",
+      "tags": [
+        "prompt-dsl",
+        "token-efficient"
+      ],
+      "url": "https://github.com/anysphere/priompt",
+      "repo": "anysphere/priompt",
+      "homepage": null,
+      "docs": null,
+      "papers": [],
+      "year": 2023,
+      "status": "active",
+      "license": "MIT",
+      "org_or_author": "Anysphere (Cursor)",
+      "summary": "JSX/TSX declarative prompt-layout DSL assigning priorities to prompt components so a binary-search engine packs highest-priority context into a strict token budget.",
+      "metrics": {
+        "stars": 2859,
+        "forks": 160,
+        "open_issues": 9,
+        "pushed_at": "2025-10-15T01:17:29Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "prompty",
+      "name": "Prompty",
+      "category": "llm-integrated",
+      "classification": "built-for-agents",
+      "tags": [
+        "prompt-dsl",
+        "llm-native"
+      ],
+      "url": "https://github.com/microsoft/prompty",
+      "repo": "microsoft/prompty",
+      "homepage": "https://prompty.ai/",
+      "docs": "https://prompty.ai/",
+      "papers": [],
+      "year": 2024,
+      "status": "active",
+      "license": "MIT",
+      "org_or_author": "Microsoft",
+      "summary": "Portable Markdown-plus-YAML-frontmatter .prompty asset format bundling model config, typed schemas, tools, and templates across Python, TS, Rust, and C# runtimes.",
+      "metrics": {
+        "stars": 1289,
+        "forks": 138,
+        "open_issues": 25,
+        "pushed_at": "2026-11-30T18:47:39Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "dotprompt",
+      "name": "Dotprompt",
+      "category": "llm-integrated",
+      "classification": "built-for-agents",
+      "tags": [
+        "prompt-dsl",
+        "llm-native"
+      ],
+      "url": "https://github.com/google/dotprompt",
+      "repo": "google/dotprompt",
+      "homepage": null,
+      "docs": null,
+      "papers": [],
+      "year": 2024,
+      "status": "active",
+      "license": "Apache-2.0",
+      "org_or_author": "Google (Genkit)",
+      "summary": "Polyglot .prompt executable template format combining YAML frontmatter, Handlebars helpers, and Picoschema shorthand for JSON Schema.",
+      "metrics": {
+        "stars": 580,
+        "forks": 74,
+        "open_issues": 53,
+        "pushed_at": "2026-11-18T22:00:11Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "pdl",
+      "name": "PDL",
+      "category": "llm-integrated",
+      "classification": "built-for-agents",
+      "tags": [
+        "prompt-dsl",
+        "llm-native",
+        "workflow-dsl"
+      ],
+      "url": "https://github.com/IBM/prompt-declaration-language",
+      "repo": "IBM/prompt-declaration-language",
+      "homepage": "https://ibm.github.io/prompt-declaration-language/",
+      "docs": "https://ibm.github.io/prompt-declaration-language/",
+      "papers": [
+        "pdl-declarative-prompt-language",
+        "autopdl-automatic-prompt-optimization",
+        "ppdl-probabilistic-programs"
+      ],
+      "year": 2024,
+      "status": "active",
+      "license": "Apache-2.0",
+      "org_or_author": "IBM Research",
+      "summary": "YAML-based declarative prompt programming language keeping prompt text explicit while tracking implicit context accumulation, typed block schemas, and embedded tool/code blocks.",
+      "metrics": {
+        "stars": 318,
+        "forks": 56,
+        "open_issues": 57,
+        "pushed_at": "2026-11-30T15:31:37Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "appl",
+      "name": "APPL",
+      "category": "llm-integrated",
+      "classification": "built-for-agents",
+      "tags": [
+        "prompt-dsl",
+        "llm-native",
+        "deterministic-replay"
+      ],
+      "url": "https://github.com/appl-team/appl",
+      "repo": "appl-team/appl",
+      "homepage": null,
+      "docs": null,
+      "papers": [
+        "appl-prompt-programming-language"
+      ],
+      "year": 2024,
+      "status": "research",
+      "license": "MIT",
+      "org_or_author": "APPL Team",
+      "summary": "Python-embedded prompt programming language using @ppl lexical scopes, implicit prompt accumulation, asynchronous StringFuture parallelism, and docstring tool conversion.",
+      "metrics": {
+        "stars": 267,
+        "forks": 8,
+        "open_issues": 2,
+        "pushed_at": "2025-02-20T05:26:00Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "promptl",
+      "name": "PromptL",
+      "category": "llm-integrated",
+      "classification": "built-for-agents",
+      "tags": [
+        "prompt-dsl",
+        "workflow-dsl",
+        "wasm"
+      ],
+      "url": "https://github.com/latitude-dev/promptl",
+      "repo": "latitude-dev/promptl",
+      "homepage": "https://promptl.ai/",
+      "docs": "https://promptl.ai/",
+      "papers": [],
+      "year": 2024,
+      "status": "active",
+      "license": "MIT",
+      "org_or_author": "Latitude",
+      "summary": "Prompt templating and chaining language combining YAML headers, message tags, control flow, and multi-turn step chains compiled via a universal Wasm module.",
+      "metrics": {
+        "stars": 104,
+        "forks": 9,
+        "open_issues": 6,
+        "pushed_at": "2026-10-09T06:14:06Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "llmon",
+      "name": "LLMON",
+      "category": "llm-integrated",
+      "classification": "built-for-agents",
+      "tags": [
+        "prompt-dsl",
+        "semantic-types",
+        "grammar"
+      ],
+      "url": "https://arxiv.org/abs/2603.22519",
+      "repo": null,
+      "homepage": null,
+      "docs": null,
+      "papers": [],
+      "year": 2026,
+      "status": "research",
+      "license": "Paper-only",
+      "org_or_author": "IBM Research",
+      "summary": "LLM-native semantic markup language formalizing composable structural tags at model input and output boundaries for static analyzability.",
+      "metrics": null
+    },
+    {
+      "id": "genaiscript",
+      "name": "GenAIScript",
+      "category": "llm-integrated",
+      "classification": "built-for-agents",
+      "tags": [
+        "prompt-dsl",
+        "workflow-dsl"
+      ],
+      "url": "https://github.com/microsoft/genaiscript",
+      "repo": "microsoft/genaiscript",
+      "homepage": null,
+      "docs": null,
+      "papers": [],
+      "year": 2024,
+      "status": "archived",
+      "license": "MIT",
+      "org_or_author": "Microsoft",
+      "summary": "JavaScript/TypeScript prompt and file-automation scripting DSL archived in July 2026 in favor of coding agents and GitHub Agentic Workflows.",
+      "metrics": {
+        "stars": 2871,
+        "forks": 222,
+        "open_issues": 125,
+        "pushed_at": "2026-05-21T01:15:26Z",
+        "archived": true,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "github-agentic-workflows",
+      "name": "GitHub Agentic Workflows (gh-aw)",
+      "category": "agentic-workflow-dsl",
+      "classification": "built-for-agents",
+      "tags": [
+        "workflow-dsl",
+        "capabilities",
+        "mcp-native",
+        "policy-dsl"
+      ],
+      "url": "https://github.com/github/gh-aw",
+      "repo": "github/gh-aw",
+      "homepage": "https://github.github.com/gh-aw/",
+      "docs": "https://github.github.com/gh-aw/",
+      "papers": [],
+      "year": 2025,
+      "status": "production",
+      "license": "MIT",
+      "org_or_author": "GitHub",
+      "summary": "Markdown-plus-YAML-frontmatter DSL for Continuous AI repository automation declaring triggers, least-privilege permissions, MCP allowlists, and safe outputs compiled to GitHub Actions.",
+      "metrics": {
+        "stars": 5746,
+        "forks": 658,
+        "open_issues": 388,
+        "pushed_at": "2026-11-30T21:00:28Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "fabro",
+      "name": "Fabro",
+      "category": "agentic-workflow-dsl",
+      "classification": "built-for-agents",
+      "tags": [
+        "workflow-dsl",
+        "graph-native",
+        "multi-agent",
+        "sandbox"
+      ],
+      "url": "https://github.com/fabro-sh/fabro",
+      "repo": "fabro-sh/fabro",
+      "homepage": null,
+      "docs": null,
+      "papers": [],
+      "year": 2026,
+      "status": "active",
+      "license": "MIT",
+      "org_or_author": "Bryan Helmkamp (Qlty Software)",
+      "summary": "Rust coding-agent harness using Graphviz DOT digraph workflows and CSS-like stylesheets for per-node model routing, shell handlers, and human approval gates.",
+      "metrics": {
+        "stars": 1915,
+        "forks": 211,
+        "open_issues": 145,
+        "pushed_at": "2026-11-23T13:55:52Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "strongdm-attractor",
+      "name": "StrongDM Attractor",
+      "category": "agentic-workflow-dsl",
+      "classification": "built-for-agents",
+      "tags": [
+        "workflow-dsl",
+        "graph-native",
+        "multi-agent"
+      ],
+      "url": "https://github.com/strongdm/attractor",
+      "repo": "strongdm/attractor",
+      "homepage": null,
+      "docs": null,
+      "papers": [],
+      "year": 2026,
+      "status": "active",
+      "license": "Apache-2.0",
+      "org_or_author": "StrongDM",
+      "summary": "Defines structured NLSpec specifications-as-source and a Graphviz DOT pipeline DSL for non-interactive software-factory coding agents.",
+      "metrics": {
+        "stars": 1356,
+        "forks": 195,
+        "open_issues": 2,
+        "pushed_at": "2026-03-17T21:33:21Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "open-agent-spec",
+      "name": "Open Agent Specification (Agent Spec)",
+      "category": "agentic-workflow-dsl",
+      "classification": "built-for-agents",
+      "tags": [
+        "workflow-dsl",
+        "multi-agent",
+        "mcp-native"
+      ],
+      "url": "https://github.com/oracle/agent-spec",
+      "repo": "oracle/agent-spec",
+      "homepage": "https://oracle.github.io/agent-spec/",
+      "docs": "https://oracle.github.io/agent-spec/",
+      "papers": [],
+      "year": 2025,
+      "status": "active",
+      "license": "Apache-2.0 OR UPL-1.0",
+      "org_or_author": "Oracle Labs",
+      "summary": "Framework-agnostic declarative JSON/YAML agent and Flow IR portable across WayFlow, LangGraph, CrewAI, and AutoGen runtimes.",
+      "metrics": {
+        "stars": 455,
+        "forks": 63,
+        "open_issues": 63,
+        "pushed_at": "2026-11-27T11:07:19Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "promptscript",
+      "name": "PromptScript",
+      "category": "agentic-workflow-dsl",
+      "classification": "built-for-agents",
+      "tags": [
+        "policy-dsl",
+        "prompt-dsl",
+        "mcp-native"
+      ],
+      "url": "https://github.com/mrwogu/promptscript",
+      "repo": "mrwogu/promptscript",
+      "homepage": "https://getpromptscript.dev/",
+      "docs": "https://getpromptscript.dev/",
+      "papers": [],
+      "year": 2025,
+      "status": "active",
+      "license": "MIT",
+      "org_or_author": "mrwogu",
+      "summary": "Prompt-as-Code policy and instruction DSL with inheritance, linting, and security checks compiling unified rules, skills, and MCP configs to 50+ coding agents.",
+      "metrics": {
+        "stars": 324,
+        "forks": 8,
+        "open_issues": 47,
+        "pushed_at": "2026-11-30T05:48:46Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "salesforce-agent-script",
+      "name": "Salesforce Agent Script",
+      "category": "agentic-workflow-dsl",
+      "classification": "built-for-agents",
+      "tags": [
+        "workflow-dsl",
+        "statechart",
+        "policy-dsl"
+      ],
+      "url": "https://github.com/salesforce/agentscript",
+      "repo": "salesforce/agentscript",
+      "homepage": null,
+      "docs": null,
+      "papers": [
+        "agentscript-eval"
+      ],
+      "year": 2025,
+      "status": "active",
+      "license": "Apache-2.0",
+      "org_or_author": "Salesforce",
+      "summary": "Open schema-driven hybrid declarative/imperative agent language with persistent state variables, topics, deterministic lifecycle hooks, formal spec, linter, compiler, and LSP.",
+      "metrics": {
+        "stars": 279,
+        "forks": 54,
+        "open_issues": 16,
+        "pushed_at": "2026-11-19T23:40:56Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "microsoft-declarative-workflows",
+      "name": "Microsoft Agent Framework Declarative Workflows",
+      "category": "agentic-workflow-dsl",
+      "classification": "built-for-agents",
+      "tags": [
+        "workflow-dsl",
+        "multi-agent"
+      ],
+      "url": "https://learn.microsoft.com/en-us/agent-framework/workflows/declarative",
+      "repo": "microsoft/agent-framework",
+      "homepage": "https://learn.microsoft.com/en-us/agent-framework/workflows/declarative",
+      "docs": "https://learn.microsoft.com/en-us/agent-framework/workflows/declarative",
+      "papers": [],
+      "year": 2025,
+      "status": "active",
+      "license": "MIT",
+      "org_or_author": "Microsoft",
+      "summary": "Schema-validated YAML workflow DSL uniting Semantic Kernel and AutoGen multi-agent handoffs, approvals, typed state, and tool bindings across .NET, Python, and Go.",
+      "metrics": {
+        "stars": 12,
+        "forks": 5,
+        "open_issues": 908,
+        "pushed_at": "2026-11-30T16:52:55Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "agentspec-enforcement",
+      "name": "AgentSpec",
+      "category": "agentic-workflow-dsl",
+      "classification": "built-for-agents",
+      "tags": [
+        "policy-dsl",
+        "grammar",
+        "sandbox"
+      ],
+      "url": "https://github.com/haoyuwang99/AgentSpec",
+      "repo": "haoyuwang99/AgentSpec",
+      "homepage": null,
+      "docs": null,
+      "papers": [],
+      "year": 2025,
+      "status": "research",
+      "license": "Unspecified",
+      "org_or_author": "Haoyu Wang, Christopher M. Poskitt, Jun Sun (ICSE 2026)",
+      "summary": "ANTLR4-parsed event-condition-action runtime safety enforcement DSL intercepting LLM tool-use, code-execution, and embodied actions against symbolic predicates.",
+      "metrics": {
+        "stars": 72,
+        "forks": 10,
+        "open_issues": 6,
+        "pushed_at": "2026-01-15T23:59:12Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "agentlang",
+      "name": "AgentLang",
+      "category": "agentic-workflow-dsl",
+      "classification": "built-for-agents",
+      "tags": [
+        "workflow-dsl",
+        "policy-dsl",
+        "mcp-native",
+        "multi-agent"
+      ],
+      "url": "https://github.com/agentlang-ai/agentlang",
+      "repo": "agentlang-ai/agentlang",
+      "homepage": null,
+      "docs": null,
+      "papers": [],
+      "year": 2025,
+      "status": "active",
+      "license": "Sustainable Use License 1.0",
+      "org_or_author": "Fractl / AgentLang",
+      "summary": "Declarative enterprise modeling language co-defining strongly typed data entities, events, RBAC policies, and LLM agents with automatic MCP server generation.",
+      "metrics": {
+        "stars": 59,
+        "forks": 2,
+        "open_issues": 44,
+        "pushed_at": "2026-10-24T23:14:59Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "starness",
+      "name": "Starness",
+      "category": "agentic-workflow-dsl",
+      "classification": "built-for-agents",
+      "tags": [
+        "statechart",
+        "workflow-dsl",
+        "python-subset",
+        "sandbox",
+        "mcp-native"
+      ],
+      "url": "https://github.com/starness-dev/starness",
+      "repo": "starness-dev/starness",
+      "homepage": null,
+      "docs": null,
+      "papers": [],
+      "year": 2026,
+      "status": "alpha",
+      "license": "Apache-2.0",
+      "org_or_author": "Starness",
+      "summary": "Code-first typed Starlark statechart DSL in Rust enabling pre-run static verification and visual inspection of deterministic agent harnesses with MCP and ACP support.",
+      "metrics": {
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "pushed_at": "2026-11-30T16:12:28Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "paypal-declarative-agent-dsl",
+      "name": "PayPal Declarative Agent Workflow Language",
+      "category": "agentic-workflow-dsl",
+      "classification": "built-for-agents",
+      "tags": [
+        "workflow-dsl",
+        "multi-agent"
+      ],
+      "url": "https://arxiv.org/abs/2512.19769",
+      "repo": null,
+      "homepage": null,
+      "docs": null,
+      "papers": [],
+      "year": 2025,
+      "status": "research",
+      "license": "Paper-only",
+      "org_or_author": "Ivan Daunis (PayPal)",
+      "summary": "Polyglot declarative orchestration DSL decoupling tool routing, data sources, and control flow across Java, Python, and Go backends at sub-100ms overhead.",
+      "metrics": null
+    },
+    {
+      "id": "plumbing",
+      "name": "Plumbing",
+      "category": "agentic-workflow-dsl",
+      "classification": "built-for-agents",
+      "tags": [
+        "multi-agent",
+        "workflow-dsl",
+        "capabilities"
+      ],
+      "url": "https://arxiv.org/abs/2602.13275",
+      "repo": null,
+      "homepage": "https://agentlanguages.dev/languages/plumbing/",
+      "docs": null,
+      "papers": [],
+      "year": 2026,
+      "status": "research",
+      "license": "Non-commercial free",
+      "org_or_author": "William Waites (Leith Document Company)",
+      "summary": "Categorical inter-agent wiring language based on symmetric monoidal categories that types channels and control ports to enforce institutional compartmentalization.",
+      "metrics": null
+    },
+    {
+      "id": "llguidance",
+      "name": "LLGuidance",
+      "category": "constrained-decoding",
+      "classification": "built-for-agents",
+      "tags": [
+        "constrained-decoding",
+        "grammar"
+      ],
+      "url": "https://github.com/guidance-ai/llguidance",
+      "repo": "guidance-ai/llguidance",
+      "homepage": null,
+      "docs": null,
+      "papers": [],
+      "year": 2024,
+      "status": "production",
+      "license": "MIT",
+      "org_or_author": "Microsoft / Guidance AI",
+      "summary": "High-speed Rust Earley-parser and lexer-derivative constrained decoding engine (~50us/token) powering Guidance, vLLM, SGLang, llama.cpp, and OpenAI structured outputs.",
+      "metrics": {
+        "stars": 927,
+        "forks": 118,
+        "open_issues": 96,
+        "pushed_at": "2026-11-18T21:59:57Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "xgrammar",
+      "name": "XGrammar",
+      "category": "constrained-decoding",
+      "classification": "built-for-agents",
+      "tags": [
+        "constrained-decoding",
+        "grammar"
+      ],
+      "url": "https://github.com/mlc-ai/xgrammar",
+      "repo": "mlc-ai/xgrammar",
+      "homepage": null,
+      "docs": null,
+      "papers": [
+        "xgrammar-structured-generation"
+      ],
+      "year": 2024,
+      "status": "production",
+      "license": "Apache-2.0",
+      "org_or_author": "MLC AI / CMU",
+      "summary": "Production C++/Python pushdown-automaton CFG and structural-tag engine overlapping adaptive token-mask caches with GPU execution across vLLM, SGLang, and TensorRT-LLM.",
+      "metrics": {
+        "stars": 2033,
+        "forks": 290,
+        "open_issues": 219,
+        "pushed_at": "2026-11-30T15:44:42Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "outlines",
+      "name": "Outlines & Outlines-Core",
+      "category": "constrained-decoding",
+      "classification": "built-for-agents",
+      "tags": [
+        "constrained-decoding",
+        "grammar"
+      ],
+      "url": "https://github.com/dottxt-ai/outlines",
+      "repo": "dottxt-ai/outlines",
+      "homepage": null,
+      "docs": null,
+      "papers": [
+        "efficient-guided-generation-outlines"
+      ],
+      "year": 2023,
+      "status": "production",
+      "license": "Apache-2.0",
+      "org_or_author": ".txt (dottxt-ai)",
+      "summary": "Pioneered O(1) FSM-indexed constrained decoding over subword vocabularies for regexes, JSON Schema, Pydantic models, and Lark CFGs backed by a Rust core.",
+      "metrics": {
+        "stars": 16028,
+        "forks": 922,
+        "open_issues": 215,
+        "pushed_at": "2026-11-25T13:15:01Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "guidance",
+      "name": "Guidance",
+      "category": "constrained-decoding",
+      "classification": "built-for-agents",
+      "tags": [
+        "constrained-decoding",
+        "grammar",
+        "prompt-dsl"
+      ],
+      "url": "https://github.com/guidance-ai/guidance",
+      "repo": "guidance-ai/guidance",
+      "homepage": null,
+      "docs": null,
+      "papers": [],
+      "year": 2023,
+      "status": "active",
+      "license": "MIT",
+      "org_or_author": "Microsoft / Guidance AI",
+      "summary": "Pythonic interleaved generation language combining stateful prompt strings, choices, regexes, token healing, and composable @guidance grammars backed by LLGuidance.",
+      "metrics": {
+        "stars": 21831,
+        "forks": 1215,
+        "open_issues": 358,
+        "pushed_at": "2026-05-21T17:08:04Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "gbnf",
+      "name": "GBNF (llama.cpp)",
+      "category": "constrained-decoding",
+      "classification": "built-for-agents",
+      "tags": [
+        "constrained-decoding",
+        "grammar"
+      ],
+      "url": "https://github.com/ggml-org/llama.cpp/blob/master/grammars/README.md",
+      "repo": "ggml-org/llama.cpp",
+      "homepage": "https://github.com/ggml-org/llama.cpp",
+      "docs": "https://github.com/ggml-org/llama.cpp/blob/master/grammars/README.md",
+      "papers": [],
+      "year": 2023,
+      "status": "production",
+      "license": "MIT",
+      "org_or_author": "ggml-org (Georgi Gerganov)",
+      "summary": "De facto standalone .gbnf context-free grammar format extending BNF with character classes and quantifiers for local sampler-level enforcement in llama.cpp.",
+      "metrics": {
+        "stars": 136773,
+        "forks": 26311,
+        "open_issues": 2737,
+        "pushed_at": "2026-11-30T20:28:32Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "syncode",
+      "name": "SynCode",
+      "category": "constrained-decoding",
+      "classification": "built-for-agents",
+      "tags": [
+        "constrained-decoding",
+        "grammar"
+      ],
+      "url": "https://github.com/structuredllm/syncode",
+      "repo": "structuredllm/syncode",
+      "homepage": null,
+      "docs": null,
+      "papers": [
+        "syncode-grammar-augmentation"
+      ],
+      "year": 2024,
+      "status": "research",
+      "license": "MIT",
+      "org_or_author": "UIUC FOCAL Lab / StructuredLLM",
+      "summary": "Sound and complete CFG decoding framework using an offline DFA Mask Store to resolve tokenizer-vs-lexer mismatches across full programming-language grammars.",
+      "metrics": {
+        "stars": 341,
+        "forks": 37,
+        "open_issues": 18,
+        "pushed_at": "2026-01-19T11:04:53Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "formatron",
+      "name": "Formatron",
+      "category": "constrained-decoding",
+      "classification": "built-for-agents",
+      "tags": [
+        "constrained-decoding",
+        "grammar"
+      ],
+      "url": "https://github.com/Dan-wanna-M/formatron",
+      "repo": "Dan-wanna-M/formatron",
+      "homepage": null,
+      "docs": null,
+      "papers": [],
+      "year": 2024,
+      "status": "active",
+      "license": "MIT",
+      "org_or_author": "Dan-wanna-M",
+      "summary": "Embeddable Rust/Python constrained-decoding plugin (kbnf Earley dynamic pruning) providing a fluent formatter DSL over Transformers, vLLM, ExLlamaV2, and RWKV.",
+      "metrics": {
+        "stars": 238,
+        "forks": 9,
+        "open_issues": 14,
+        "pushed_at": "2025-06-07T04:31:41Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "genlm-control",
+      "name": "GenLM Control",
+      "category": "constrained-decoding",
+      "classification": "built-for-agents",
+      "tags": [
+        "constrained-decoding",
+        "probabilistic",
+        "grammar"
+      ],
+      "url": "https://github.com/genlm/genlm-control",
+      "repo": "genlm/genlm-control",
+      "homepage": null,
+      "docs": null,
+      "papers": [],
+      "year": 2025,
+      "status": "active",
+      "license": "Apache-2.0",
+      "org_or_author": "MIT Probabilistic Computing Project",
+      "summary": "Reframes constrained decoding as Sequential Monte Carlo posterior inference over composable hard syntactic and soft semantic Potential functions.",
+      "metrics": {
+        "stars": 192,
+        "forks": 23,
+        "open_issues": 4,
+        "pushed_at": "2026-10-08T09:50:06Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "type-constrained-code-gen",
+      "name": "Type-Constrained Code Generation",
+      "category": "constrained-decoding",
+      "classification": "built-for-agents",
+      "tags": [
+        "type-directed-decoding",
+        "constrained-decoding",
+        "typescript-subset"
+      ],
+      "url": "https://github.com/eth-sri/type-constrained-code-generation",
+      "repo": "eth-sri/type-constrained-code-generation",
+      "homepage": null,
+      "docs": null,
+      "papers": [
+        "type-constrained-code-generation"
+      ],
+      "year": 2025,
+      "status": "research",
+      "license": "MIT",
+      "org_or_author": "ETH Zurich SRI & UC Berkeley",
+      "summary": "PLDI 2025 engine constructing prefix automata from formal TypeScript typing rules to enforce static type soundness during decoding, cutting type errors over 50%.",
+      "metrics": {
+        "stars": 107,
+        "forks": 10,
+        "open_issues": 0,
+        "pushed_at": "2026-03-11T08:48:28Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "itergen",
+      "name": "IterGen",
+      "category": "constrained-decoding",
+      "classification": "built-for-agents",
+      "tags": [
+        "constrained-decoding",
+        "grammar",
+        "repair-loop"
+      ],
+      "url": "https://github.com/structuredllm/itergen",
+      "repo": "structuredllm/itergen",
+      "homepage": null,
+      "docs": null,
+      "papers": [
+        "itergen-iterative-backtracking"
+      ],
+      "year": 2024,
+      "status": "research",
+      "license": "MIT",
+      "org_or_author": "UIUC / StructuredLLM",
+      "summary": "Adds KV-cached symbol-level forward, backward, and view navigation to CFG generation for mid-stream semantic checks and rollback.",
+      "metrics": {
+        "stars": 24,
+        "forks": 5,
+        "open_issues": 1,
+        "pushed_at": "2025-03-20T04:21:48Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "crane",
+      "name": "CRANE",
+      "category": "constrained-decoding",
+      "classification": "built-for-agents",
+      "tags": [
+        "constrained-decoding",
+        "grammar"
+      ],
+      "url": "https://github.com/uiuc-focal-lab/CRANE",
+      "repo": "uiuc-focal-lab/CRANE",
+      "homepage": null,
+      "docs": null,
+      "papers": [],
+      "year": 2025,
+      "status": "research",
+      "license": "MIT",
+      "org_or_author": "UIUC FOCAL Lab",
+      "summary": "Adaptive hybrid decoding strategy alternating between unconstrained chain-of-thought reasoning windows and strictly grammar-constrained output segments.",
+      "metrics": {
+        "stars": 9,
+        "forks": 3,
+        "open_issues": 1,
+        "pushed_at": "2026-01-11T06:18:21Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "microsoft-aici",
+      "name": "Microsoft AICI",
+      "category": "constrained-decoding",
+      "classification": "built-for-agents",
+      "tags": [
+        "constrained-decoding",
+        "wasm",
+        "sandbox"
+      ],
+      "url": "https://github.com/microsoft/aici",
+      "repo": "microsoft/aici",
+      "homepage": null,
+      "docs": null,
+      "papers": [],
+      "year": 2024,
+      "status": "superseded",
+      "license": "MIT",
+      "org_or_author": "Microsoft Research",
+      "summary": "Pioneered sandboxed WebAssembly controllers running inside inference servers between token steps; superseded in production by LLGuidance.",
+      "metrics": {
+        "stars": 2074,
+        "forks": 87,
+        "open_issues": 41,
+        "pushed_at": "2025-01-22T21:14:57Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "lean4",
+      "name": "Lean 4",
+      "category": "verification-ecosystem",
+      "classification": "ai-adopted-or-inspiration",
+      "tags": [
+        "formal-verification",
+        "lean",
+        "dependent-types",
+        "proof-carrying"
+      ],
+      "url": "https://github.com/leanprover/lean4",
+      "repo": "leanprover/lean4",
+      "homepage": "https://lean-lang.org/",
+      "docs": "https://lean-lang.org/",
+      "papers": [
+        "verina-benchmark",
+        "vericoding-benchmark",
+        "llmbda-calculus"
+      ],
+      "year": 2021,
+      "status": "production",
+      "license": "Apache-2.0",
+      "org_or_author": "Lean FRO / Microsoft Research",
+      "summary": "Dependently typed functional language and minimal trusted proof kernel anchoring VERINA, Vericoding, and proof export from Aver and Thermite.",
+      "metrics": {
+        "stars": 10564,
+        "forks": 1158,
+        "open_issues": 2031,
+        "pushed_at": "2026-11-30T20:52:45Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "verus",
+      "name": "Verus",
+      "category": "verification-ecosystem",
+      "classification": "ai-adopted-or-inspiration",
+      "tags": [
+        "formal-verification",
+        "verus",
+        "smt",
+        "linear-affine-types"
+      ],
+      "url": "https://github.com/verus-lang/verus",
+      "repo": "verus-lang/verus",
+      "homepage": null,
+      "docs": null,
+      "papers": [
+        "autoverus-rust-proofs",
+        "alphaverus-treefinement",
+        "vericoding-benchmark"
+      ],
+      "year": 2022,
+      "status": "active",
+      "license": "MIT",
+      "org_or_author": "Verus Team (CMU / VMware / UW / Microsoft)",
+      "summary": "Z3 SMT formal verification directly in Rust (spec/proof/exec modes) powering AutoVerus, AlphaVerus, and Thermite's systems verification backend.",
+      "metrics": {
+        "stars": 3984,
+        "forks": 271,
+        "open_issues": 393,
+        "pushed_at": "2026-11-30T20:47:48Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "dafny",
+      "name": "Dafny",
+      "category": "verification-ecosystem",
+      "classification": "ai-adopted-or-inspiration",
+      "tags": [
+        "formal-verification",
+        "dafny",
+        "smt",
+        "contracts"
+      ],
+      "url": "https://github.com/dafny-lang/dafny",
+      "repo": "dafny-lang/dafny",
+      "homepage": "https://dafny.org/",
+      "docs": "https://dafny.org/",
+      "papers": [
+        "clover-closed-loop-verifiable",
+        "dafnybench",
+        "vericoding-benchmark"
+      ],
+      "year": 2009,
+      "status": "production",
+      "license": "MIT",
+      "org_or_author": "Microsoft Research / AWS",
+      "summary": "Auto-active Boogie/Z3 contract verification language leading LLM vericoding pass rates (82% on Vericoding Benchmark, 96% on DafnyBench).",
+      "metrics": {
+        "stars": 3659,
+        "forks": 342,
+        "open_issues": 1488,
+        "pushed_at": "2026-11-30T16:23:03Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "fstar",
+      "name": "F*",
+      "category": "verification-ecosystem",
+      "classification": "ai-adopted-or-inspiration",
+      "tags": [
+        "formal-verification",
+        "dependent-types",
+        "refinement-types",
+        "smt",
+        "effects"
+      ],
+      "url": "https://github.com/FStarLang/FStar",
+      "repo": "FStarLang/FStar",
+      "homepage": "https://fstar-lang.org/",
+      "docs": "https://fstar-lang.org/",
+      "papers": [],
+      "year": 2011,
+      "status": "production",
+      "license": "Apache-2.0",
+      "org_or_author": "Microsoft Research / Inria",
+      "summary": "Unifies dependent types, refinement types, Z3 automation, and Dijkstra monads for effectful verification.",
+      "metrics": {
+        "stars": 3157,
+        "forks": 271,
+        "open_issues": 360,
+        "pushed_at": "2026-11-30T21:01:31Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "quint",
+      "name": "Quint",
+      "category": "verification-ecosystem",
+      "classification": "ai-adopted-or-inspiration",
+      "tags": [
+        "formal-verification",
+        "smt",
+        "mcp-native"
+      ],
+      "url": "https://github.com/quint-co/quint",
+      "repo": "quint-co/quint",
+      "homepage": "https://quint.sh/",
+      "docs": "https://quint.sh/",
+      "papers": [],
+      "year": 2023,
+      "status": "production",
+      "license": "Apache-2.0",
+      "org_or_author": "Informal Systems",
+      "summary": "Typed modern TLA+ specification language and Apalache model checker with an open-source Quint LLM Kit and MCP Server for distributed protocol verification.",
+      "metrics": {
+        "stars": 2259,
+        "forks": 179,
+        "open_issues": 273,
+        "pushed_at": "2026-11-27T13:30:40Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "koka",
+      "name": "Koka",
+      "category": "pl-design-inspiration",
+      "classification": "ai-adopted-or-inspiration",
+      "tags": [
+        "effects"
+      ],
+      "url": "https://github.com/koka-lang/koka",
+      "repo": "koka-lang/koka",
+      "homepage": "https://koka-lang.github.io/koka/doc/index.html",
+      "docs": "https://koka-lang.github.io/koka/doc/index.html",
+      "papers": [],
+      "year": 2012,
+      "status": "alpha",
+      "license": "Apache-2.0",
+      "org_or_author": "Microsoft Research (Daan Leijen)",
+      "summary": "Pioneered practical row-polymorphic algebraic effects and handlers, serving as the primary effect-system blueprint for Vera, Jacquard, AILANG, Nova, and Lumen.",
+      "metrics": {
+        "stars": 4141,
+        "forks": 233,
+        "open_issues": 315,
+        "pushed_at": "2026-11-29T19:28:04Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "unison",
+      "name": "Unison",
+      "category": "pl-design-inspiration",
+      "classification": "ai-adopted-or-inspiration",
+      "tags": [
+        "content-addressed",
+        "ast-first",
+        "effects"
+      ],
+      "url": "https://github.com/unisonweb/unison",
+      "repo": "unisonweb/unison",
+      "homepage": "https://www.unison-lang.org/",
+      "docs": "https://www.unison-lang.org/",
+      "papers": [],
+      "year": 2013,
+      "status": "production",
+      "license": "MIT",
+      "org_or_author": "Unison Computing",
+      "summary": "Immutable content-addressed AST database with algebraic abilities inspiring Zerolang, Tacit, Jacquard, and SEMAPRAX to move beyond text diffs.",
+      "metrics": {
+        "stars": 6807,
+        "forks": 320,
+        "open_issues": 60,
+        "pushed_at": "2026-11-29T17:50:32Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "roc",
+      "name": "Roc",
+      "category": "pl-design-inspiration",
+      "classification": "ai-adopted-or-inspiration",
+      "tags": [
+        "capabilities",
+        "effects",
+        "wasm",
+        "llvm"
+      ],
+      "url": "https://github.com/roc-lang/roc",
+      "repo": "roc-lang/roc",
+      "homepage": "https://www.roc-lang.org/",
+      "docs": "https://www.roc-lang.org/",
+      "papers": [],
+      "year": 2018,
+      "status": "active",
+      "license": "UPL-1.0",
+      "org_or_author": "Roc Community (Richard Feldman et al.)",
+      "summary": "Enforces a strict pure-application vs. host-platform capability split with fast compilation and structured diagnostics frequently cited as an agent-ready blueprint.",
+      "metrics": {
+        "stars": 6264,
+        "forks": 432,
+        "open_issues": 434,
+        "pushed_at": "2026-11-30T19:31:56Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "austral",
+      "name": "Austral",
+      "category": "pl-design-inspiration",
+      "classification": "ai-adopted-or-inspiration",
+      "tags": [
+        "linear-affine-types",
+        "capabilities"
+      ],
+      "url": "https://github.com/austral/austral",
+      "repo": "austral/austral",
+      "homepage": "https://austral-lang.org/",
+      "docs": "https://austral-lang.org/",
+      "papers": [],
+      "year": 2021,
+      "status": "alpha",
+      "license": "Apache-2.0",
+      "org_or_author": "Fernando Borretti",
+      "summary": "Combines linear types with a linear RootCapability passed explicitly down the call tree to eliminate ambient authority without garbage collection.",
+      "metrics": {
+        "stars": 1607,
+        "forks": 62,
+        "open_issues": 29,
+        "pushed_at": "2025-07-28T23:44:49Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "flix",
+      "name": "Flix",
+      "category": "pl-design-inspiration",
+      "classification": "ai-adopted-or-inspiration",
+      "tags": [
+        "effects",
+        "policy-dsl"
+      ],
+      "url": "https://github.com/flix/flix",
+      "repo": "flix/flix",
+      "homepage": "https://flix.dev/",
+      "docs": "https://flix.dev/",
+      "papers": [],
+      "year": 2016,
+      "status": "active",
+      "license": "Apache-2.0",
+      "org_or_author": "Aarhus University",
+      "summary": "Pairs algebraic effects and Boolean effect formulas with first-class Datalog constraints and local region-based mutation.",
+      "metrics": {
+        "stars": 2772,
+        "forks": 195,
+        "open_issues": 359,
+        "pushed_at": "2026-11-29T19:45:27Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "vale",
+      "name": "Vale",
+      "category": "pl-design-inspiration",
+      "classification": "ai-adopted-or-inspiration",
+      "tags": [
+        "sandbox",
+        "llvm"
+      ],
+      "url": "https://github.com/ValeLang/Vale",
+      "repo": "ValeLang/Vale",
+      "homepage": "https://vale.dev/",
+      "docs": "https://vale.dev/",
+      "papers": [],
+      "year": 2019,
+      "status": "experimental",
+      "license": "Apache-2.0",
+      "org_or_author": "Vale Team (Evan Ovadia)",
+      "summary": "Explores generational references, region borrowing, and Fearless FFI isolation as a lower-friction systems memory model for untrusted or agent-authored code.",
+      "metrics": {
+        "stars": 2032,
+        "forks": 60,
+        "open_issues": 251,
+        "pushed_at": "2026-09-23T04:23:25Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "pact-kadena",
+      "name": "Pact (Kadena)",
+      "category": "pl-design-inspiration",
+      "classification": "ai-adopted-or-inspiration",
+      "tags": [
+        "formal-verification",
+        "smt",
+        "capabilities"
+      ],
+      "url": "https://github.com/kadena-io/pact",
+      "repo": "kadena-io/pact",
+      "homepage": "https://docs.kadena.io/build/pact",
+      "docs": "https://docs.kadena.io/build/pact",
+      "papers": [],
+      "year": 2016,
+      "status": "archived",
+      "license": "BSD-3-Clause",
+      "org_or_author": "Kadena",
+      "summary": "Turing-incomplete Lisp smart-contract language combining built-in Z3 formal verification with scoped managed capabilities.",
+      "metrics": {
+        "stars": 606,
+        "forks": 118,
+        "open_issues": 124,
+        "pushed_at": "2025-10-10T16:02:05Z",
+        "archived": true,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "dspy",
+      "name": "DSPy",
+      "category": "adjacent-programming-model",
+      "classification": "adjacent",
+      "tags": [
+        "llm-native",
+        "semantic-types",
+        "prompt-dsl"
+      ],
+      "url": "https://github.com/stanfordnlp/dspy",
+      "repo": "stanfordnlp/dspy",
+      "homepage": null,
+      "docs": null,
+      "papers": [
+        "dspy-compiling-declarative-lm-calls"
+      ],
+      "year": 2023,
+      "status": "production",
+      "license": "MIT",
+      "org_or_author": "Stanford NLP",
+      "summary": "Declarative Python programming model replacing prompt strings with typed Signatures, composable Modules, and metric-driven Optimizers.",
+      "metrics": {
+        "stars": 39323,
+        "forks": 3570,
+        "open_issues": 869,
+        "pushed_at": "2026-11-29T14:15:03Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "instructor",
+      "name": "Instructor",
+      "category": "adjacent-programming-model",
+      "classification": "adjacent",
+      "tags": [
+        "semantic-types",
+        "contracts",
+        "repair-loop"
+      ],
+      "url": "https://github.com/567-labs/instructor",
+      "repo": "567-labs/instructor",
+      "homepage": null,
+      "docs": null,
+      "papers": [],
+      "year": 2023,
+      "status": "production",
+      "license": "MIT",
+      "org_or_author": "Jason Liu / 567 Labs",
+      "summary": "Turns Pydantic and Zod schemas with custom validators into executable LLM output contracts backed by automated validation-error retry loops.",
+      "metrics": {
+        "stars": 14158,
+        "forks": 1426,
+        "open_issues": 94,
+        "pushed_at": "2026-11-27T21:56:35Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "typechat",
+      "name": "TypeChat",
+      "category": "adjacent-programming-model",
+      "classification": "adjacent",
+      "tags": [
+        "semantic-types",
+        "typescript-subset",
+        "repair-loop"
+      ],
+      "url": "https://github.com/microsoft/TypeChat",
+      "repo": "microsoft/TypeChat",
+      "homepage": null,
+      "docs": null,
+      "papers": [],
+      "year": 2023,
+      "status": "active",
+      "license": "MIT",
+      "org_or_author": "Microsoft (Anders Hejlsberg et al.)",
+      "summary": "Uses native TypeScript interfaces and a JSON mini-program AST with compiler diagnostics in a bounded LLM repair loop.",
+      "metrics": {
+        "stars": 8694,
+        "forks": 424,
+        "open_issues": 14,
+        "pushed_at": "2026-11-30T18:51:11Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "ell",
+      "name": "Ell",
+      "category": "adjacent-programming-model",
+      "classification": "adjacent",
+      "tags": [
+        "prompt-dsl",
+        "ast-first",
+        "content-addressed"
+      ],
+      "url": "https://github.com/MadcowD/ell",
+      "repo": "MadcowD/ell",
+      "homepage": null,
+      "docs": null,
+      "papers": [],
+      "year": 2024,
+      "status": "active",
+      "license": "MIT",
+      "org_or_author": "William Guss",
+      "summary": "Python Language Model Program decorator paradigm performing static and dynamic AST lexical-closure hashing for automatic prompt versioning.",
+      "metrics": {
+        "stars": 5845,
+        "forks": 340,
+        "open_issues": 185,
+        "pushed_at": "2025-06-05T21:41:57Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "adalflow",
+      "name": "AdalFlow",
+      "category": "adjacent-programming-model",
+      "classification": "adjacent",
+      "tags": [
+        "llm-native",
+        "graph-native"
+      ],
+      "url": "https://github.com/SylphAI-Inc/AdalFlow",
+      "repo": "SylphAI-Inc/AdalFlow",
+      "homepage": null,
+      "docs": null,
+      "papers": [],
+      "year": 2024,
+      "status": "active",
+      "license": "MIT",
+      "org_or_author": "SylphAI",
+      "summary": "PyTorch-inspired Component/Parameter computation-graph model supporting textual auto-differentiation across multi-step agent pipelines.",
+      "metrics": {
+        "stars": 4236,
+        "forks": 393,
+        "open_issues": 81,
+        "pushed_at": "2026-11-01T06:27:23Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "symbolicai",
+      "name": "SymbolicAI",
+      "category": "adjacent-programming-model",
+      "classification": "adjacent",
+      "tags": [
+        "llm-native",
+        "contracts",
+        "probabilistic"
+      ],
+      "url": "https://github.com/ExtensityAI/symbolicai",
+      "repo": "ExtensityAI/symbolicai",
+      "homepage": null,
+      "docs": null,
+      "papers": [],
+      "year": 2023,
+      "status": "active",
+      "license": "BSD-3-Clause",
+      "org_or_author": "ExtensityAI",
+      "summary": "Neuro-symbolic Python expression language overloading algebraic and logical operators over Symbol objects with @contract verification.",
+      "metrics": {
+        "stars": 1783,
+        "forks": 101,
+        "open_issues": 2,
+        "pushed_at": "2026-10-22T08:12:51Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "agent-0",
+      "name": "AGENT-0",
+      "category": "classical-aop",
+      "classification": "classical-aop",
+      "tags": [
+        "classical-aop",
+        "capabilities",
+        "multi-agent"
+      ],
+      "url": "https://www.sciencedirect.com/science/article/pii/0004370293900349",
+      "repo": null,
+      "homepage": null,
+      "docs": null,
+      "papers": [
+        "shoham-agent-oriented-programming-1993"
+      ],
+      "year": 1993,
+      "status": "research",
+      "license": "Paper-only",
+      "org_or_author": "Yoav Shoham (Stanford University)",
+      "summary": "Founding Agent-Oriented Programming paper and prototype introducing agents defined by beliefs, capabilities, commitments, and speech-act messaging.",
+      "metrics": null
+    },
+    {
+      "id": "agentspeak-jason-jacamo",
+      "name": "AgentSpeak(L) / Jason & JaCaMo",
+      "category": "classical-aop",
+      "classification": "classical-aop",
+      "tags": [
+        "classical-aop",
+        "bdi",
+        "multi-agent",
+        "provenance",
+        "repair-loop"
+      ],
+      "url": "https://github.com/jason-lang/jason",
+      "repo": "jason-lang/jason",
+      "homepage": "https://jason-lang.github.io/",
+      "docs": "https://jason-lang.github.io/",
+      "papers": [
+        "rao-agentspeak-l-1996",
+        "bordini-jason-book-2007"
+      ],
+      "year": 1996,
+      "status": "active",
+      "license": "LGPL-3.0",
+      "org_or_author": "Anand Rao; Bordini, Hübner & Wooldridge",
+      "summary": "Operationalizes BDI reasoning as reactive Prolog-like plans with provenance-annotated beliefs and failure recovery, extended in JaCaMo with tool artifacts and organizational norms.",
+      "metrics": {
+        "stars": 262,
+        "forks": 77,
+        "open_issues": 5,
+        "pushed_at": "2026-10-30T19:03:50Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "golog-indigolog",
+      "name": "Golog / ConGolog / IndiGolog",
+      "category": "classical-aop",
+      "classification": "classical-aop",
+      "tags": [
+        "classical-aop",
+        "formal-verification"
+      ],
+      "url": "https://github.com/ai-krml-uoft/indigolog",
+      "repo": "ai-krml-uoft/indigolog",
+      "homepage": null,
+      "docs": null,
+      "papers": [],
+      "year": 1997,
+      "status": "research",
+      "license": "MIT",
+      "org_or_author": "University of Toronto / RMIT (Levesque, Reiter, De Giacomo et al.)",
+      "summary": "Situation-calculus cognitive robotics languages combining imperative control with non-deterministic logical plan search, concurrency, and online sensing.",
+      "metrics": {
+        "stars": 12,
+        "forks": 4,
+        "open_issues": 3,
+        "pushed_at": "2025-05-19T23:29:37Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "3apl-2apl",
+      "name": "3APL & 2APL",
+      "category": "classical-aop",
+      "classification": "classical-aop",
+      "tags": [
+        "classical-aop",
+        "bdi",
+        "repair-loop",
+        "multi-agent"
+      ],
+      "url": "https://link.springer.com/article/10.1007/s10458-008-9036-y",
+      "repo": null,
+      "homepage": "https://sourceforge.net/projects/apapl/",
+      "docs": null,
+      "papers": [],
+      "year": 1999,
+      "status": "research",
+      "license": "Open-source academic",
+      "org_or_author": "Utrecht University (Koen Hindriks, Mehdi Dastani et al.)",
+      "summary": "BDI languages separating declarative beliefs and goals from imperative plans via explicit plan-generation and runtime plan-repair rules.",
+      "metrics": null
+    },
+    {
+      "id": "goal-apl",
+      "name": "GOAL",
+      "category": "classical-aop",
+      "classification": "classical-aop",
+      "tags": [
+        "classical-aop",
+        "bdi",
+        "contracts"
+      ],
+      "url": "https://www.goalapl.dev/",
+      "repo": null,
+      "homepage": "https://www.goalapl.dev/",
+      "docs": "https://www.goalapl.dev/",
+      "papers": [],
+      "year": 2000,
+      "status": "research",
+      "license": "GPL-3.0",
+      "org_or_author": "Koen V. Hindriks (TU Delft / VU Amsterdam)",
+      "summary": "Declarative cognitive agent language conditioning action-selection rules directly on beliefs and persistent achievement goals with explicit action pre/postconditions.",
+      "metrics": null
+    },
+    {
+      "id": "jade-jadex",
+      "name": "JADE & Jadex",
+      "category": "classical-aop",
+      "classification": "classical-aop",
+      "tags": [
+        "classical-aop",
+        "bdi",
+        "multi-agent"
+      ],
+      "url": "https://github.com/actoron/jadex",
+      "repo": "actoron/jadex",
+      "homepage": "https://gitlab.com/jade-project/jade",
+      "docs": null,
+      "papers": [],
+      "year": 1998,
+      "status": "active",
+      "license": "LGPL-2.1 / GPL-3.0",
+      "org_or_author": "Telecom Italia Lab (JADE) / Univ. of Hamburg & Actoron (Jadex)",
+      "summary": "Industrial FIPA-ACL multi-agent middleware (JADE) and BDI Active Components runtime (Jadex / Jadex V) standardizing agent discovery and interaction protocols.",
+      "metrics": {
+        "stars": 48,
+        "forks": 13,
+        "open_issues": 8,
+        "pushed_at": "2023-03-08T11:00:48Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    },
+    {
+      "id": "sarl",
+      "name": "SARL",
+      "category": "classical-aop",
+      "classification": "classical-aop",
+      "tags": [
+        "classical-aop",
+        "capabilities",
+        "multi-agent"
+      ],
+      "url": "https://github.com/sarl/sarl",
+      "repo": "sarl/sarl",
+      "homepage": "https://www.sarl.io/",
+      "docs": "https://www.sarl.io/",
+      "papers": [],
+      "year": 2014,
+      "status": "active",
+      "license": "Apache-2.0",
+      "org_or_author": "Stéphane Galland et al. (UTBM)",
+      "summary": "Statically typed JVM agent-oriented language separating abstract capacity interfaces, pluggable skill implementations, event buses, and holonic interaction spaces.",
+      "metrics": {
+        "stars": 156,
+        "forks": 48,
+        "open_issues": 44,
+        "pushed_at": "2025-10-22T07:22:09Z",
+        "archived": false,
+        "fetched_at": "2026-11-30T21:03:10Z"
+      }
+    }
+  ]
+}

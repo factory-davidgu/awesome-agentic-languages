@@ -64,6 +64,8 @@ Several projects in the 2025-2026 wave share identical or near-identical names. 
 Fast churn is a defining feature of nascent 2024-2026 agentic languages. We track notable archival, supersession, and architectural pivots transparently:
 
 - **[GenAIScript](https://github.com/microsoft/genaiscript)** `[Archived]` - Officially archived by Microsoft on July 24, 2026, as focus shifted toward coding agents and GitHub Agentic Workflows (`gh-aw`).
+- **[X07](https://github.com/x07lang/x07)** `[Archived]` - GitHub repository marked archived (last push July 2026), detected by live GitHub polling.
+- **[Pact (Kadena)](https://github.com/kadena-io/pact)** `[Archived]` - GitHub repository marked archived (last push October 2025), detected by live GitHub polling.
 - **[Microsoft AICI](https://github.com/microsoft/aici)** `[Superseded]` - Research prototype (last commit Jan 2025); its maintainers now point to **[LLGuidance](https://github.com/guidance-ai/llguidance)** as the actively maintained production engine.
 - **[Zerolang](https://github.com/vercel-labs/zerolang)** `(Architectural Shift)` - Evolved from text-first experiments to a graph-native semantic database (`zero.graph`) with bidirectional `.0` text projections.
 - **[Aver](https://github.com/jasisz/aver)** `(Backend Consolidation)` - Previously experimented with a Dafny proof backend, which was removed in favor of Lean 4 proof export bound to WASM-GC artifacts.

@@ -1,0 +1,228 @@
+#!/usr/bin/env python3
+"""Render clean, zero-dependency SVG summary charts from data/catalog.json into docs/charts/."""
+
+from __future__ import annotations
+
+import argparse
+import html
+import json
+import sys
+from pathlib import Path
+from typing import Dict, List, Tuple
+
+CATEGORY_LABELS = {
+    "token-efficient-ai-first": "Token-Efficient / AST-First",
+    "formally-verifiable": "Formally Verifiable",
+    "capability-effect-sandbox": "Capability / Effect / Sandbox",
+    "llm-integrated": "LLM-Integrated PLs",
+    "agentic-workflow-dsl": "Agentic Workflow DSLs",
+    "constrained-decoding": "Constrained Decoding",
+    "verification-ecosystem": "Verification Ecosystems",
+    "pl-design-inspiration": "PL Design Inspirations",
+    "adjacent-programming-model": "Adjacent Models",
+    "classical-aop": "Classical AOP Lineage",
+}
+
+PALETTE = [
+    "#2563eb",
+    "#0d9488",
+    "#7c3aed",
+    "#db2777",
+    "#ea580c",
+    "#ca8a04",
+    "#16a34a",
+    "#4f46e5",
+    "#0284c7",
+    "#64748b",
+]
+
+
+def fmt_num(n: int) -> str:
+    if n >= 1000:
+        return f"{n / 1000.0:.1f}k"
+    return str(n)
+
+
+def render_horizontal_bar_svg(
+    title: str,
+    subtitle: str,
+    rows: List[Tuple[str, int]],
+    value_formatter=str,
+) -> str:
+    width = 860
+    left_pad = 240
+    right_pad = 90
+    top_pad = 72
+    row_h = 34
+    bar_h = 22
+    bottom_pad = 36
+    height = top_pad + len(rows) * row_h + bottom_pad
+    max_val = max((v for _, v in rows), default=1) or 1
+    chart_w = width - left_pad - right_pad
+
+    lines: List[str] = [
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img">',
+        "  <style>",
+        "    .bg { fill: #ffffff; }",
+        "    .title { font: 700 18px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #0f172a; }",
+        "    .sub { font: 400 12px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #475569; }",
+        "    .label { font: 500 13px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #1e293b; }",
+        "    .val { font: 600 12px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #334155; }",
+        "    .grid { stroke: #e2e8f0; stroke-width: 1; }",
+        "  </style>",
+        f'  <rect class="bg" x="0" y="0" width="{width}" height="{height}" rx="8"/>',
+        f'  <text class="title" x="24" y="32">{html.escape(title)}</text>',
+        f'  <text class="sub" x="24" y="52">{html.escape(subtitle)}</text>',
+    ]
+
+    for tick in range(5):
+        x = left_pad + (chart_w * tick) / 4.0
+        lines.append(
+            f'  <line class="grid" x1="{x:.1f}" y1="{top_pad - 6}" x2="{x:.1f}" y2="{height - bottom_pad + 4}"/>'
+        )
+
+    for idx, (label, val) in enumerate(rows):
+        y = top_pad + idx * row_h
+        bw = max(2.0, (val / max_val) * chart_w) if val > 0 else 0.0
+        color = PALETTE[idx % len(PALETTE)]
+        lines.append(
+            f'  <text class="label" x="{left_pad - 12}" y="{y + 15}" text-anchor="end">{html.escape(label)}</text>'
+        )
+        lines.append(
+            f'  <rect x="{left_pad}" y="{y}" width="{bw:.1f}" height="{bar_h}" rx="4" fill="{color}"/>'
+        )
+        lines.append(
+            f'  <text class="val" x="{left_pad + bw + 8:.1f}" y="{y + 15}">{html.escape(value_formatter(val))}</text>'
+        )
+
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
+def render_vertical_bar_svg(
+    title: str,
+    subtitle: str,
+    cols: List[Tuple[str, int]],
+) -> str:
+    width = 860
+    height = 380
+    left_pad = 56
+    right_pad = 32
+    top_pad = 78
+    bottom_pad = 54
+    chart_w = width - left_pad - right_pad
+    chart_h = height - top_pad - bottom_pad
+    max_val = max((v for _, v in cols), default=1) or 1
+    slot_w = chart_w / max(len(cols), 1)
+    bar_w = min(48.0, slot_w * 0.62)
+
+    lines: List[str] = [
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img">',
+        "  <style>",
+        "    .bg { fill: #ffffff; }",
+        "    .title { font: 700 18px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #0f172a; }",
+        "    .sub { font: 400 12px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #475569; }",
+        "    .label { font: 500 12px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #1e293b; }",
+        "    .val { font: 600 12px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #0f172a; }",
+        "    .grid { stroke: #e2e8f0; stroke-width: 1; }",
+        "  </style>",
+        f'  <rect class="bg" x="0" y="0" width="{width}" height="{height}" rx="8"/>',
+        f'  <text class="title" x="24" y="32">{html.escape(title)}</text>',
+        f'  <text class="sub" x="24" y="52">{html.escape(subtitle)}</text>',
+    ]
+
+    for tick in range(5):
+        y = top_pad + chart_h - (chart_h * tick) / 4.0
+        lines.append(f'  <line class="grid" x1="{left_pad}" y1="{y:.1f}" x2="{width - right_pad}" y2="{y:.1f}"/>')
+
+    for idx, (label, val) in enumerate(cols):
+        cx = left_pad + slot_w * (idx + 0.5)
+        bh = (val / max_val) * chart_h if val > 0 else 0.0
+        x = cx - bar_w / 2.0
+        y = top_pad + chart_h - bh
+        color = "#2563eb" if label != "2026" else "#0d9488"
+        lines.append(f'  <rect x="{x:.1f}" y="{y:.1f}" width="{bar_w:.1f}" height="{bh:.1f}" rx="4" fill="{color}"/>')
+        lines.append(f'  <text class="val" x="{cx:.1f}" y="{y - 6:.1f}" text-anchor="middle">{val}</text>')
+        lines.append(
+            f'  <text class="label" x="{cx:.1f}" y="{top_pad + chart_h + 22}" text-anchor="middle">{html.escape(label)}</text>'
+        )
+
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description="Render SVG summary charts from data/catalog.json.")
+    parser.add_argument("--root", default=".", help="Repository root directory")
+    args = parser.parse_args()
+
+    root = Path(args.root).resolve()
+    catalog = json.loads((root / "data" / "catalog.json").read_text(encoding="utf-8"))
+    entries = catalog.get("entries", [])
+    out_dir = root / "docs" / "charts"
+    out_dir.mkdir(parents=True, exist_ok=True)
+
+    cat_counts: Dict[str, int] = {}
+    cat_stars: Dict[str, int] = {}
+    for e in entries:
+        c = e["category"]
+        cat_counts[c] = cat_counts.get(c, 0) + 1
+        stars = int((e.get("metrics") or {}).get("stars") or 0)
+        cat_stars[c] = cat_stars.get(c, 0) + stars
+
+    cat_rows = [
+        (CATEGORY_LABELS.get(c, c), n)
+        for c, n in sorted(cat_counts.items(), key=lambda kv: (-kv[1], kv[0]))
+    ]
+    star_rows = [
+        (CATEGORY_LABELS.get(c, c), s)
+        for c, s in sorted(cat_stars.items(), key=lambda kv: (-kv[1], kv[0]))
+    ]
+
+    year_buckets: Dict[str, int] = {"<=2019": 0}
+    for yr in range(2020, 2027):
+        year_buckets[str(yr)] = 0
+    for e in entries:
+        yr = int(e["year"])
+        if yr <= 2019:
+            year_buckets["<=2019"] += 1
+        elif yr <= 2026:
+            year_buckets[str(yr)] += 1
+        else:
+            year_buckets[str(yr)] = year_buckets.get(str(yr), 0) + 1
+    year_cols = list(year_buckets.items())
+
+    gen_date = str(catalog.get("generated_at", ""))[:10]
+
+    (out_dir / "entries-by-category.svg").write_text(
+        render_horizontal_bar_svg(
+            "Awesome Agentic Languages: Entries by Category",
+            f"Total catalog entries: {len(entries)} (as of {gen_date})",
+            cat_rows,
+        ),
+        encoding="utf-8",
+    )
+    (out_dir / "entries-by-year.svg").write_text(
+        render_vertical_bar_svg(
+            "Awesome Agentic Languages: Entries by First Public Year",
+            f"Total catalog entries: {len(entries)} (as of {gen_date})",
+            year_cols,
+        ),
+        encoding="utf-8",
+    )
+    (out_dir / "stars-by-category.svg").write_text(
+        render_horizontal_bar_svg(
+            "Awesome Agentic Languages: Total GitHub Stars by Category",
+            f"Live GitHub API star sums across tracked repositories (as of {gen_date})",
+            star_rows,
+            value_formatter=fmt_num,
+        ),
+        encoding="utf-8",
+    )
+
+    print(f"Rendered 3 SVG charts in {out_dir.relative_to(root)}/.")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
