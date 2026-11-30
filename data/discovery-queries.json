@@ -1,46 +1,187 @@
 {
   "schema_version": "1.0.0",
-  "note": "Seeded curated GitHub repository search queries for scripts/discover.py (in:name,description to avoid generic awesome-list noise).",
+  "generated_at": "2026-11-30T22:00:00Z",
+  "note": "Curated subset of 45 productive, deduplicated GitHub repository search queries derived from the November 2026 coverage audit (scoped to in:name,description or topics to avoid generic mega-list and political spam).",
   "queries": [
     {
       "name": "programming-language-for-ai-agents",
-      "query": "\"programming language\" \"AI agents\" in:name,description stars:>=5"
+      "query": "\"programming language\" \"AI agents\" in:name,description"
     },
     {
       "name": "programming-language-for-llms",
-      "query": "\"programming language\" \"LLM\" in:name,description stars:>=5"
+      "query": "\"programming language for LLMs\" in:name,description"
     },
     {
-      "name": "programming-language-for-coding-agents",
-      "query": "\"programming language\" \"coding agents\" in:name,description stars:>=3"
+      "name": "programming-language-for-ai",
+      "query": "\"programming language for AI\" in:name,description"
     },
     {
-      "name": "token-efficient-programming-language",
-      "query": "\"token-efficient\" language in:name,description stars:>=3"
+      "name": "language-for-agents",
+      "query": "\"language for agents\" in:name,description"
     },
     {
-      "name": "agentic-dsl",
-      "query": "\"agent\" \"DSL\" in:name,description stars:>=10"
+      "name": "language-for-ai-agents",
+      "query": "\"language for AI agents\" in:name,description"
+    },
+    {
+      "name": "language-for-llms",
+      "query": "\"language for LLMs\" in:name,description"
+    },
+    {
+      "name": "designed-for-llms-language",
+      "query": "\"designed for LLMs\" language in:name,description"
+    },
+    {
+      "name": "designed-for-ai-agents-language",
+      "query": "\"designed for AI agents\" language in:name,description"
+    },
+    {
+      "name": "designed-for-ai-compiler",
+      "query": "\"designed for AI\" language compiler in:name,description"
+    },
+    {
+      "name": "ai-native-programming-language",
+      "query": "\"AI-native programming language\" in:name,description"
+    },
+    {
+      "name": "ai-native-language-compiler",
+      "query": "\"AI-native\" language compiler in:name,description"
+    },
+    {
+      "name": "agent-native-language",
+      "query": "\"agent-native\" language in:name,description"
+    },
+    {
+      "name": "ai-first-programming-language",
+      "query": "\"AI-first\" programming language in:name,description"
+    },
+    {
+      "name": "llm-native-language",
+      "query": "\"LLM-native\" language in:name,description"
+    },
+    {
+      "name": "llm-first-language",
+      "query": "\"LLM-first\" language in:name,description"
+    },
+    {
+      "name": "token-efficient-language",
+      "query": "\"token-efficient\" language in:name,description"
+    },
+    {
+      "name": "fewer-tokens-compiler",
+      "query": "\"fewer tokens\" language compiler in:name,description"
+    },
+    {
+      "name": "agentic-programming-language",
+      "query": "\"agentic programming language\" in:name,description"
+    },
+    {
+      "name": "agent-programming-language",
+      "query": "\"agent programming language\" in:name,description"
+    },
+    {
+      "name": "agent-oriented-programming",
+      "query": "\"agent-oriented programming\" language in:name,description"
+    },
+    {
+      "name": "agent-dsl-compiler",
+      "query": "\"agent DSL\" compiler OR interpreter in:name,description"
+    },
+    {
+      "name": "dsl-for-agents",
+      "query": "\"DSL for agents\" in:name,description"
+    },
+    {
+      "name": "dsl-for-llm",
+      "query": "\"DSL for LLM\" in:name,description"
+    },
+    {
+      "name": "llm-dsl",
+      "query": "\"LLM DSL\" in:name,description"
     },
     {
       "name": "prompt-programming-language",
-      "query": "\"prompt\" \"programming language\" in:name,description stars:>=10"
+      "query": "\"prompt programming language\" in:name,description"
     },
     {
-      "name": "constrained-decoding-grammar",
-      "query": "\"constrained decoding\" in:name,description stars:>=15"
+      "name": "prompt-language-llm",
+      "query": "\"prompt language\" LLM in:name,description"
     },
     {
-      "name": "grammar-guided-llm",
-      "query": "\"grammar\" \"structured generation\" LLM in:name,description stars:>=15"
+      "name": "agent-workflow-language",
+      "query": "\"agent workflow language\" in:name,description"
     },
     {
-      "name": "sandboxed-agent-interpreter",
-      "query": "\"sandbox\" \"interpreter\" \"AI\" in:name,description stars:>=15"
+      "name": "workflow-dsl-agents-llm",
+      "query": "\"workflow DSL\" agents LLM in:name,description"
     },
     {
-      "name": "verifiable-agent-language",
-      "query": "\"formally verified\" \"language\" \"AI\" in:name,description stars:>=3"
+      "name": "written-by-llms-language",
+      "query": "\"written by LLMs\" language in:name,description"
+    },
+    {
+      "name": "for-coding-agents-compiler",
+      "query": "\"for coding agents\" language compiler in:name,description"
+    },
+    {
+      "name": "agents-write-language",
+      "query": "\"agents write\" language in:name,description"
+    },
+    {
+      "name": "constrained-decoding-llm",
+      "query": "\"constrained decoding\" LLM in:name,description"
+    },
+    {
+      "name": "structured-generation-llm",
+      "query": "\"structured generation\" LLM grammar in:name,description"
+    },
+    {
+      "name": "grammar-constrained-llm",
+      "query": "\"grammar-constrained\" LLM in:name,description"
+    },
+    {
+      "name": "code-mode-agents-sandbox",
+      "query": "\"code mode\" agents sandbox in:name,description"
+    },
+    {
+      "name": "capability-based-language-agents",
+      "query": "\"capability-based\" language agents in:name,description"
+    },
+    {
+      "name": "formally-verified-language-llm",
+      "query": "\"formally verified\" language LLM in:name,description"
+    },
+    {
+      "name": "ast-first-language",
+      "query": "\"AST-first\" language in:name,description"
+    },
+    {
+      "name": "compiler-mcp-server-pl",
+      "query": "compiler \"MCP server\" \"programming language\" in:name,description"
+    },
+    {
+      "name": "neurosymbolic-programming-language",
+      "query": "\"neurosymbolic\" programming language in:name,description"
+    },
+    {
+      "name": "topic-pl-llm",
+      "query": "topic:programming-language topic:llm"
+    },
+    {
+      "name": "topic-pl-ai-agents",
+      "query": "topic:programming-language topic:ai-agents"
+    },
+    {
+      "name": "topic-pl-agentic-ai",
+      "query": "topic:programming-language topic:agentic-ai"
+    },
+    {
+      "name": "topic-pl-mcp",
+      "query": "topic:programming-language topic:mcp"
+    },
+    {
+      "name": "topic-pl-ai-native",
+      "query": "topic:programming-language topic:ai-native"
     }
   ]
 }

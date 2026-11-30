@@ -120,6 +120,7 @@ def validate_catalog(
     allowed_fields = set(entry_def["properties"].keys())
     allowed_cats = set(entry_def["properties"]["category"]["enum"])
     allowed_cls = set(entry_def["properties"]["classification"]["enum"])
+    allowed_tiers = set(entry_def["properties"]["tier"]["enum"])
     allowed_status = set(entry_def["properties"]["status"]["enum"])
     allowed_tags = set(schema["$defs"]["Tag"]["enum"])
 
@@ -158,6 +159,11 @@ def validate_catalog(
             errors.append(f"{ctx}: invalid category '{item.get('category')}'")
         if item.get("classification") not in allowed_cls:
             errors.append(f"{ctx}: invalid classification '{item.get('classification')}'")
+        if item.get("tier") not in allowed_tiers:
+            errors.append(f"{ctx}: invalid tier '{item.get('tier')}'")
+        notes = item.get("notes")
+        if notes is not None and (not isinstance(notes, str) or not notes.strip()):
+            errors.append(f"{ctx}: notes must be null or a non-empty string")
         if item.get("status") not in allowed_status:
             errors.append(f"{ctx}: invalid status '{item.get('status')}'")
 
@@ -371,7 +377,10 @@ def main() -> int:
     catalog_ids, catalog_by_url = validate_catalog(catalog, catalog_schema, raw_paper_ids, errors)
     paper_ids, papers_by_url = validate_papers(papers, papers_schema, raw_catalog_ids, errors)
 
-    # Check README <-> catalog.json 1-to-1 parity
+    # Check README <-> catalog.json (tier=featured) 1-to-1 parity
+    featured_by_url = {nu: c for nu, c in catalog_by_url.items() if c.get("tier") == "featured"}
+    watchlist_by_url = {nu: c for nu, c in catalog_by_url.items() if c.get("tier") == "watchlist"}
+
     readme_entries = extract_readme_entries(readme_path)
     readme_by_url: Dict[str, Tuple[int, str, str]] = {}
     for line_no, cat, label, url in readme_entries:
@@ -379,18 +388,47 @@ def main() -> int:
         if nu in readme_by_url:
             errors.append(f"README.md:{line_no} ({label}): duplicate catalog entry URL {url}")
         readme_by_url[nu] = (line_no, cat, label)
-        if nu not in catalog_by_url:
-            errors.append(f"README.md:{line_no} ({label}): missing from data/catalog.json ({url})")
+        if nu not in featured_by_url:
+            errors.append(f"README.md:{line_no} ({label}): missing from featured entries in data/catalog.json ({url})")
         else:
-            c_item = catalog_by_url[nu]
+            c_item = featured_by_url[nu]
             if c_item.get("category") != cat:
                 errors.append(
                     f"README.md:{line_no} ({label}): category mismatch: README='{cat}' vs catalog.json='{c_item.get('category')}'"
                 )
 
-    for nu, c_item in catalog_by_url.items():
+    for nu, c_item in featured_by_url.items():
         if nu not in readme_by_url:
-            errors.append(f"catalog.json ({c_item['id']}): missing from README.md ({c_item['url']})")
+            errors.append(f"catalog.json ({c_item['id']}): featured entry missing from README.md ({c_item['url']})")
+
+    # Check docs/watchlist.md <-> catalog.json (tier=watchlist) 1-to-1 parity
+    watchlist_md_path = root / "docs" / "watchlist.md"
+    watchlist_md_by_url: Dict[str, Tuple[int, str]] = {}
+    if not watchlist_md_path.exists():
+        errors.append("docs/watchlist.md: file is missing")
+    else:
+        for idx, line in enumerate(watchlist_md_path.read_text(encoding="utf-8").splitlines(), start=1):
+            m = README_BULLET_RE.match(line)
+            if m:
+                nu = norm_url(m.group(2))
+                if nu in watchlist_md_by_url:
+                    errors.append(f"docs/watchlist.md:{idx} ({m.group(1)}): duplicate URL {m.group(2)}")
+                watchlist_md_by_url[nu] = (idx, m.group(1))
+        for nu, (ln, lbl) in watchlist_md_by_url.items():
+            if nu not in watchlist_by_url:
+                errors.append(f"docs/watchlist.md:{ln} ({lbl}): missing from watchlist entries in data/catalog.json ({nu})")
+        for nu, c_item in watchlist_by_url.items():
+            if nu not in watchlist_md_by_url:
+                errors.append(f"catalog.json ({c_item['id']}): watchlist entry missing from docs/watchlist.md ({c_item['url']})")
+
+    # Check data/discovery/seen.json
+    seen_path = root / "data" / "discovery" / "seen.json"
+    if not seen_path.exists():
+        errors.append("data/discovery/seen.json: file is missing")
+    else:
+        seen_doc = load_json(seen_path)
+        if not isinstance(seen_doc.get("excluded"), list) or not isinstance(seen_doc.get("longtail"), list):
+            errors.append("data/discovery/seen.json: excluded and longtail must be lists")
 
     # Check docs/papers.md <-> papers.json 1-to-1 parity
     papers_md_entries = extract_papers_md_entries(papers_md_path)
@@ -456,7 +494,7 @@ def main() -> int:
     essays_count = sum(1 for e in papers.get("entries", []) if e.get("kind") == "essay")
     arxiv_count = sum(1 for e in papers.get("entries", []) if e.get("arxiv_id"))
 
-    print(f"Catalog entries: {len(catalog_ids)} (README catalog bullets: {len(readme_entries)})")
+    print(f"Catalog entries: {len(catalog_ids)} ({len(featured_by_url)} featured / README bullets: {len(readme_entries)}; {len(watchlist_by_url)} watchlist / docs/watchlist.md bullets: {len(watchlist_md_by_url)})")
     for k in sorted(cat_counts):
         print(f"  - {k}: {cat_counts[k]}")
     print(f"Bibliography entries: {len(paper_ids)} ({papers_count} papers, {essays_count} essays, {arxiv_count} with arxiv_id; docs/papers.md items: {len(papers_md_entries)})")

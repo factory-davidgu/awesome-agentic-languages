@@ -18,6 +18,7 @@ def export_catalog_csv(catalog_path: Path, out_csv: Path) -> int:
         "name",
         "category",
         "classification",
+        "tier",
         "year",
         "status",
         "license",
@@ -35,6 +36,7 @@ def export_catalog_csv(catalog_path: Path, out_csv: Path) -> int:
         "archived",
         "metrics_fetched_at",
         "summary",
+        "notes",
     ]
     with out_csv.open("w", encoding="utf-8", newline="") as f:
         writer = csv.DictWriter(f, fieldnames=fieldnames)
@@ -47,6 +49,7 @@ def export_catalog_csv(catalog_path: Path, out_csv: Path) -> int:
                     "name": e["name"],
                     "category": e["category"],
                     "classification": e["classification"],
+                    "tier": e.get("tier", "featured"),
                     "year": e["year"],
                     "status": e["status"],
                     "license": e["license"],
@@ -64,6 +67,7 @@ def export_catalog_csv(catalog_path: Path, out_csv: Path) -> int:
                     "archived": m.get("archived", ""),
                     "metrics_fetched_at": m.get("fetched_at") or "",
                     "summary": e["summary"],
+                    "notes": e.get("notes") or "",
                 }
             )
     return len(entries)

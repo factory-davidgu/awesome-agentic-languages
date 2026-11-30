@@ -12,7 +12,7 @@
     "cs.LO",
     "cs.LG"
   ],
-  "note": "Productive arXiv API polling queries derived from the November 2026 sweep. scripts/poll_arxiv.py uses poll_query (date-window stripped) to surface new candidate papers for human review without auto-adding them.",
+  "note": "Productive arXiv API polling queries (43 queries) derived from the November 2026 v2 arXiv sweep. scripts/poll_arxiv.py uses poll_query (date-window stripped) to surface new candidate papers for human review without auto-adding them.",
   "queries": [
     {
       "id": "pl-for-agents-llms",
@@ -229,6 +229,134 @@
       "sortBy": "relevance",
       "max_results": 40,
       "poll_query": "cat:cs.PL AND (ti:\"LLM\" OR ti:\"Language Model\" OR ti:\"Language Models\" OR ti:\"Agent\" OR ti:\"Agentic\")"
+    },
+    {
+      "id": "broad-pl-agent-llm",
+      "name": "Programming language + agent/LLM (ti/abs)",
+      "theme_hint": "Language Designs & Calculi for LLMs and Agents",
+      "sortBy": "relevance",
+      "max_results": 100,
+      "poll_query": "((ti:\"programming language\" OR abs:\"programming language\") AND (ti:agent OR abs:agent OR ti:LLM OR abs:LLM)) AND (cat:cs.PL OR cat:cs.SE OR cat:cs.AI OR cat:cs.CL OR cat:cs.CR OR cat:cs.LO OR cat:cs.LG)"
+    },
+    {
+      "id": "broad-dsl-llm",
+      "name": "DSL + LLM (ti/abs)",
+      "theme_hint": "Language Designs & Calculi for LLMs and Agents",
+      "sortBy": "relevance",
+      "max_results": 100,
+      "poll_query": "((ti:DSL OR abs:DSL OR ti:\"domain-specific language\" OR abs:\"domain-specific language\") AND (ti:LLM OR abs:LLM OR ti:\"large language model\" OR abs:\"large language model\")) AND (cat:cs.PL OR cat:cs.SE OR cat:cs.AI OR cat:cs.CL OR cat:cs.CR OR cat:cs.LO OR cat:cs.LG)"
+    },
+    {
+      "id": "broad-codegen-syntax-tok-grammar-types",
+      "name": "Code generation + syntax/tokenization/grammar/type system (ti/abs)",
+      "theme_hint": "Token Efficiency, Syntax Design & Empirical PL-for-LLM Studies",
+      "sortBy": "relevance",
+      "max_results": 100,
+      "poll_query": "((ti:\"code generation\" OR abs:\"code generation\") AND (ti:syntax OR abs:syntax OR ti:tokenization OR abs:tokenization OR ti:grammar OR abs:grammar OR ti:\"type system\" OR abs:\"type system\")) AND (cat:cs.PL OR cat:cs.SE OR cat:cs.AI OR cat:cs.CL OR cat:cs.CR OR cat:cs.LO OR cat:cs.LG)"
+    },
+    {
+      "id": "broad-dsl-agent",
+      "name": "Domain-specific language + agent (ti/abs)",
+      "theme_hint": "Language Designs & Calculi for LLMs and Agents",
+      "sortBy": "submittedDate",
+      "max_results": 100,
+      "poll_query": "((ti:\"domain-specific language\" OR abs:\"domain-specific language\") AND (ti:agent OR abs:agent OR ti:agentic OR abs:agentic)) AND (cat:cs.PL OR cat:cs.SE OR cat:cs.AI OR cat:cs.CL OR cat:cs.CR OR cat:cs.LO OR cat:cs.LG)"
+    },
+    {
+      "id": "broad-low-resource-pl-llm",
+      "name": "Low-resource programming language + LLM (ti/abs)",
+      "theme_hint": "Token Efficiency, Syntax Design & Empirical PL-for-LLM Studies",
+      "sortBy": "submittedDate",
+      "max_results": 100,
+      "poll_query": "((ti:\"low-resource programming language\" OR abs:\"low-resource programming language\" OR ti:\"low-resource language\" OR abs:\"low-resource language\") AND (ti:LLM OR abs:LLM OR ti:\"code generation\" OR abs:\"code generation\")) AND (cat:cs.PL OR cat:cs.SE OR cat:cs.AI OR cat:cs.CL OR cat:cs.CR OR cat:cs.LO OR cat:cs.LG)"
+    },
+    {
+      "id": "broad-unfamiliar-lang-llm",
+      "name": "Unfamiliar/unseen programming language + LLM (ti/abs)",
+      "theme_hint": "Token Efficiency, Syntax Design & Empirical PL-for-LLM Studies",
+      "sortBy": "submittedDate",
+      "max_results": 100,
+      "poll_query": "((ti:\"unfamiliar language\" OR abs:\"unfamiliar language\" OR ti:\"unfamiliar programming\" OR abs:\"unfamiliar programming\" OR ti:\"unseen language\" OR abs:\"unseen language\" OR ti:\"esoteric\" OR abs:\"esoteric\") AND (ti:LLM OR abs:LLM OR ti:\"language model\" OR abs:\"language model\") AND (ti:code OR abs:code OR ti:programming OR abs:programming)) AND (cat:cs.PL OR cat:cs.SE OR cat:cs.AI OR cat:cs.CL OR cat:cs.CR OR cat:cs.LO OR cat:cs.LG)"
+    },
+    {
+      "id": "broad-new-pl-llm",
+      "name": "New/novel programming language + LLM/agent (ti/abs)",
+      "theme_hint": "Language Designs & Calculi for LLMs and Agents",
+      "sortBy": "submittedDate",
+      "max_results": 100,
+      "poll_query": "((ti:\"new programming language\" OR abs:\"new programming language\" OR ti:\"novel programming language\" OR abs:\"novel programming language\" OR ti:\"agent-native\" OR abs:\"agent-native\") AND (ti:LLM OR abs:LLM OR ti:agent OR abs:agent OR ti:\"language model\" OR abs:\"language model\")) AND (cat:cs.PL OR cat:cs.SE OR cat:cs.AI OR cat:cs.CL OR cat:cs.CR OR cat:cs.LO OR cat:cs.LG)"
+    },
+    {
+      "id": "broad-verification-provers-llm",
+      "name": "Verification + LLM/agent + Dafny/Verus/Lean/Coq/F* (ti/abs)",
+      "theme_hint": "Formal Verification, Type-Directed & Proof-Carrying Agent Coding",
+      "sortBy": "relevance",
+      "max_results": 100,
+      "poll_query": "((ti:verification OR abs:verification OR ti:verified OR abs:verified) AND (ti:LLM OR abs:LLM OR ti:agent OR abs:agent) AND (ti:Dafny OR abs:Dafny OR ti:Verus OR abs:Verus OR ti:Lean OR abs:Lean OR ti:Coq OR abs:Coq OR ti:\"F*\" OR abs:\"F*\")) AND (cat:cs.PL OR cat:cs.SE OR cat:cs.AI OR cat:cs.CL OR cat:cs.CR OR cat:cs.LO OR cat:cs.LG)"
+    },
+    {
+      "id": "broad-ifc-agent",
+      "name": "Information flow + agent (ti/abs)",
+      "theme_hint": "Agent Capability, Effect Management, Information-Flow & Sandboxing",
+      "sortBy": "submittedDate",
+      "max_results": 100,
+      "poll_query": "((ti:\"information flow\" OR abs:\"information flow\" OR ti:\"information-flow\" OR abs:\"information-flow\") AND (ti:agent OR abs:agent OR ti:LLM OR abs:LLM)) AND (cat:cs.PL OR cat:cs.SE OR cat:cs.AI OR cat:cs.CL OR cat:cs.CR OR cat:cs.LO OR cat:cs.LG)"
+    },
+    {
+      "id": "broad-capability-llm-agent",
+      "name": "Capability + LLM agent security/permissions (ti/abs)",
+      "theme_hint": "Agent Capability, Effect Management, Information-Flow & Sandboxing",
+      "sortBy": "submittedDate",
+      "max_results": 100,
+      "poll_query": "((ti:capability OR abs:capability OR ti:capabilities OR abs:capabilities) AND (ti:\"LLM agent\" OR abs:\"LLM agent\" OR ti:\"AI agent\" OR abs:\"AI agent\") AND (ti:security OR abs:security OR ti:permission OR abs:permission OR ti:access OR abs:access OR ti:policy OR abs:policy OR ti:sandbox OR abs:sandbox)) AND (cat:cs.PL OR cat:cs.SE OR cat:cs.AI OR cat:cs.CL OR cat:cs.CR OR cat:cs.LO OR cat:cs.LG)"
+    },
+    {
+      "id": "broad-effect-llm-agent",
+      "name": "Effect system / side effects + LLM agent (ti/abs)",
+      "theme_hint": "Agent Capability, Effect Management, Information-Flow & Sandboxing",
+      "sortBy": "submittedDate",
+      "max_results": 100,
+      "poll_query": "((ti:\"effect system\" OR abs:\"effect system\" OR ti:\"algebraic effect\" OR abs:\"algebraic effect\" OR ti:\"side effect\" OR abs:\"side effect\" OR ti:\"effect\" OR abs:\"effect\") AND (ti:\"LLM agent\" OR abs:\"LLM agent\" OR ti:\"AI agent\" OR abs:\"AI agent\") AND (ti:type OR abs:type OR ti:sandbox OR abs:sandbox OR ti:capability OR abs:capability OR ti:control OR abs:control OR ti:verify OR abs:verify OR ti:language OR abs:language)) AND (cat:cs.PL OR cat:cs.SE OR cat:cs.AI OR cat:cs.CL OR cat:cs.CR OR cat:cs.LO OR cat:cs.LG)"
+    },
+    {
+      "id": "broad-code-as-action",
+      "name": "Code as action + agent/LLM (ti/abs)",
+      "theme_hint": "Language Designs & Calculi for LLMs and Agents",
+      "sortBy": "submittedDate",
+      "max_results": 100,
+      "poll_query": "((ti:\"code as action\" OR abs:\"code as action\" OR ti:\"code-as-action\" OR abs:\"code-as-action\" OR ti:\"executable code action\" OR abs:\"executable code action\" OR ti:\"code action\" OR abs:\"code action\") AND (ti:agent OR abs:agent OR ti:LLM OR abs:LLM)) AND (cat:cs.PL OR cat:cs.SE OR cat:cs.AI OR cat:cs.CL OR cat:cs.CR OR cat:cs.LO OR cat:cs.LG)"
+    },
+    {
+      "id": "broad-tool-use-sandbox",
+      "name": "Tool use + sandbox/isolation (ti/abs)",
+      "theme_hint": "Agent Capability, Effect Management, Information-Flow & Sandboxing",
+      "sortBy": "submittedDate",
+      "max_results": 100,
+      "poll_query": "((ti:\"tool use\" OR abs:\"tool use\" OR ti:\"tool-use\" OR abs:\"tool-use\" OR ti:\"tool calling\" OR abs:\"tool calling\" OR ti:MCP OR abs:MCP) AND (ti:sandbox OR abs:sandbox OR ti:sandboxing OR abs:sandboxing)) AND (cat:cs.PL OR cat:cs.SE OR cat:cs.AI OR cat:cs.CL OR cat:cs.CR OR cat:cs.LO OR cat:cs.LG)"
+    },
+    {
+      "id": "broad-prompt-injection-pl-analysis",
+      "name": "Prompt injection + type/program analysis/IFC/taint (ti/abs)",
+      "theme_hint": "Agent Capability, Effect Management, Information-Flow & Sandboxing",
+      "sortBy": "submittedDate",
+      "max_results": 100,
+      "poll_query": "((ti:\"prompt injection\" OR abs:\"prompt injection\") AND (ti:\"program analysis\" OR abs:\"program analysis\" OR ti:\"information flow\" OR abs:\"information flow\" OR ti:IFC OR abs:IFC OR ti:\"type system\" OR abs:\"type system\" OR ti:\"static analysis\" OR abs:\"static analysis\" OR ti:taint OR abs:taint OR ti:capability OR abs:capability)) AND (cat:cs.PL OR cat:cs.SE OR cat:cs.AI OR cat:cs.CL OR cat:cs.CR OR cat:cs.LO OR cat:cs.LG)"
+    },
+    {
+      "id": "broad-structured-generation",
+      "name": "Structured generation (ti/abs)",
+      "theme_hint": "Formal Verification, Type-Directed & Proof-Carrying Agent Coding",
+      "sortBy": "submittedDate",
+      "max_results": 100,
+      "poll_query": "((ti:\"structured generation\" OR abs:\"structured generation\") AND (ti:LLM OR abs:LLM OR ti:\"language model\" OR abs:\"language model\" OR ti:grammar OR abs:grammar)) AND (cat:cs.PL OR cat:cs.SE OR cat:cs.AI OR cat:cs.CL OR cat:cs.CR OR cat:cs.LO OR cat:cs.LG)"
+    },
+    {
+      "id": "broad-constrained-decoding",
+      "name": "Constrained decoding + grammar/code/type (ti/abs)",
+      "theme_hint": "Formal Verification, Type-Directed & Proof-Carrying Agent Coding",
+      "sortBy": "relevance",
+      "max_results": 100,
+      "poll_query": "((ti:\"constrained decoding\" OR abs:\"constrained decoding\") AND (ti:grammar OR abs:grammar OR ti:code OR abs:code OR ti:type OR abs:type OR ti:CFG OR abs:CFG OR ti:syntax OR abs:syntax)) AND (cat:cs.PL OR cat:cs.SE OR cat:cs.AI OR cat:cs.CL OR cat:cs.CR OR cat:cs.LO OR cat:cs.LG)"
     }
   ]
 }

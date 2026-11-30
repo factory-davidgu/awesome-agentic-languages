@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="448" viewBox="0 0 860 448" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="448" viewBox="0 0 880 448" role="img">
   <style>
     .bg { fill: #ffffff; }
     .title { font: 700 18px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #0f172a; }
@@ -7,42 +7,42 @@
     .val { font: 600 12px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #334155; }
     .grid { stroke: #e2e8f0; stroke-width: 1; }
   </style>
-  <rect class="bg" x="0" y="0" width="860" height="448" rx="8"/>
+  <rect class="bg" x="0" y="0" width="880" height="448" rx="8"/>
   <text class="title" x="24" y="32">Awesome Agentic Languages: Total GitHub Stars by Category</text>
-  <text class="sub" x="24" y="52">Live GitHub API star sums across tracked repositories (as of 2026-11-30)</text>
+  <text class="sub" x="24" y="52">Live GitHub API star sums across 424 tracked catalog entries (as of 2026-11-30)</text>
   <line class="grid" x1="240.0" y1="66" x2="240.0" y2="416"/>
-  <line class="grid" x1="372.5" y1="66" x2="372.5" y2="416"/>
-  <line class="grid" x1="505.0" y1="66" x2="505.0" y2="416"/>
-  <line class="grid" x1="637.5" y1="66" x2="637.5" y2="416"/>
-  <line class="grid" x1="770.0" y1="66" x2="770.0" y2="416"/>
+  <line class="grid" x1="376.0" y1="66" x2="376.0" y2="416"/>
+  <line class="grid" x1="512.0" y1="66" x2="512.0" y2="416"/>
+  <line class="grid" x1="648.0" y1="66" x2="648.0" y2="416"/>
+  <line class="grid" x1="784.0" y1="66" x2="784.0" y2="416"/>
   <text class="label" x="228" y="87" text-anchor="end">Constrained Decoding</text>
-  <rect x="240" y="72" width="530.0" height="22" rx="4" fill="#2563eb"/>
-  <text class="val" x="778.0" y="87">180.6k</text>
+  <rect x="240" y="72" width="544.0" height="22" rx="4" fill="#2563eb"/>
+  <text class="val" x="792.0" y="87">181.1k</text>
   <text class="label" x="228" y="121" text-anchor="end">Adjacent Models</text>
-  <rect x="240" y="106" width="217.3" height="22" rx="4" fill="#0d9488"/>
-  <text class="val" x="465.3" y="121">74.0k</text>
+  <rect x="240" y="106" width="261.1" height="22" rx="4" fill="#0d9488"/>
+  <text class="val" x="509.1" y="121">86.9k</text>
   <text class="label" x="228" y="155" text-anchor="end">LLM-Integrated PLs</text>
-  <rect x="240" y="140" width="197.4" height="22" rx="4" fill="#7c3aed"/>
-  <text class="val" x="445.4" y="155">67.3k</text>
-  <text class="label" x="228" y="189" text-anchor="end">PL Design Inspirations</text>
-  <rect x="240" y="174" width="71.1" height="22" rx="4" fill="#db2777"/>
-  <text class="val" x="319.1" y="189">24.2k</text>
-  <text class="label" x="228" y="223" text-anchor="end">Verification Ecosystems</text>
-  <rect x="240" y="208" width="69.3" height="22" rx="4" fill="#ea580c"/>
-  <text class="val" x="317.3" y="223">23.6k</text>
-  <text class="label" x="228" y="257" text-anchor="end">Capability / Effect / Sandbox</text>
-  <rect x="240" y="242" width="56.1" height="22" rx="4" fill="#ca8a04"/>
-  <text class="val" x="304.1" y="257">19.1k</text>
-  <text class="label" x="228" y="291" text-anchor="end">Agentic Workflow DSLs</text>
-  <rect x="240" y="276" width="30.0" height="22" rx="4" fill="#16a34a"/>
-  <text class="val" x="278.0" y="291">10.2k</text>
-  <text class="label" x="228" y="325" text-anchor="end">Token-Efficient / AST-First</text>
-  <rect x="240" y="310" width="21.0" height="22" rx="4" fill="#4f46e5"/>
-  <text class="val" x="269.0" y="325">7.2k</text>
-  <text class="label" x="228" y="359" text-anchor="end">Formally Verifiable</text>
-  <rect x="240" y="344" width="3.6" height="22" rx="4" fill="#0284c7"/>
-  <text class="val" x="251.6" y="359">1.2k</text>
+  <rect x="240" y="140" width="218.1" height="22" rx="4" fill="#7c3aed"/>
+  <text class="val" x="466.1" y="155">72.6k</text>
+  <text class="label" x="228" y="189" text-anchor="end">Formally Verifiable</text>
+  <rect x="240" y="174" width="85.6" height="22" rx="4" fill="#db2777"/>
+  <text class="val" x="333.6" y="189">28.5k</text>
+  <text class="label" x="228" y="223" text-anchor="end">PL Design Inspirations</text>
+  <rect x="240" y="208" width="73.4" height="22" rx="4" fill="#ea580c"/>
+  <text class="val" x="321.4" y="223">24.4k</text>
+  <text class="label" x="228" y="257" text-anchor="end">Verification Ecosystems</text>
+  <rect x="240" y="242" width="71.0" height="22" rx="4" fill="#ca8a04"/>
+  <text class="val" x="319.0" y="257">23.6k</text>
+  <text class="label" x="228" y="291" text-anchor="end">Capability / Effect / Sandbox</text>
+  <rect x="240" y="276" width="61.7" height="22" rx="4" fill="#16a34a"/>
+  <text class="val" x="309.7" y="291">20.5k</text>
+  <text class="label" x="228" y="325" text-anchor="end">Agentic Workflow DSLs</text>
+  <rect x="240" y="310" width="53.1" height="22" rx="4" fill="#4f46e5"/>
+  <text class="val" x="301.1" y="325">17.7k</text>
+  <text class="label" x="228" y="359" text-anchor="end">Token-Efficient / AST-First</text>
+  <rect x="240" y="344" width="30.7" height="22" rx="4" fill="#0284c7"/>
+  <text class="val" x="278.7" y="359">10.2k</text>
   <text class="label" x="228" y="393" text-anchor="end">Classical AOP Lineage</text>
   <rect x="240" y="378" width="2.0" height="22" rx="4" fill="#64748b"/>
-  <text class="val" x="250.0" y="393">478</text>
+  <text class="val" x="250.0" y="393">594</text>
 </svg>

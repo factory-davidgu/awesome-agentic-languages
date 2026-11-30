@@ -1,6 +1,6 @@
 # Taxonomy, Inclusion Criteria & Disambiguation Guide
 
-> **Companion docs:** [README](../README.md) | [Design Ideas](design-ideas.md) | [Comparison Matrices](comparison-matrix.md) | [Annotated Papers & Essays](papers.md)
+> **Companion docs:** [README](../README.md) | [Design Ideas](design-ideas.md) | [Comparison Matrices](comparison-matrix.md) | [Watchlist](watchlist.md) | [arXiv Papers](arxiv.md) | [Annotated Papers & Essays](papers.md)
 
 The agentic programming-language space has expanded rapidly between 2024 and late 2026, producing overlapping terminology, colliding project names, and fast project churn. This document defines our classification axes, inclusion boundaries, name disambiguations, and status changes.
 
@@ -40,7 +40,16 @@ Rather than forcing every project into a single linear spectrum, this repository
 | **Adjacent Programming Models** | Yes (Section 10, labeled) | Host-language libraries (Python/TS) whose programming model acts as a distinct compiler, AST-closure, or signature-optimization paradigm | DSPy, Instructor, TypeChat, Ell, AdalFlow, SymbolicAI |
 | **Classical AOP Lineage** | Yes (Section 11, labeled) | Foundational 1993-2010s AOP languages establishing beliefs, commitments, capacities/skills, and plan-repair semantics | AGENT-0, Jason/JaCaMo, Golog, 2APL, GOAL, SARL |
 | **Generic Agent SDKs & Chat Frameworks** | **No** | Imperative host-language libraries wrapping LLM APIs, tool loops, or prompt strings without a distinct language, grammar, type system, or compiler paradigm | LangGraph, CrewAI, AutoGen, Agno, OpenAI Agents SDK |
+| **Watchlist (Emerging, Dormant & Borderline)** | Yes (`docs/watchlist.md`) | Verified public repos/artifacts meeting domain relevance but below the featured promotion bar (early-stage <15 stars without a peer-reviewed paper or major launch, dormant >12 months, or borderline DSL/protocol overlap) | Stigi, Sever, Memelang, 274 tracked entries |
 | **Unverified / Spec-Only Vaporware** | **No** | Landing pages or announcements without a verifiable public repository, working artifact, specification, or technical paper | *(Excluded)* |
+
+### Two-Tier Model: `featured` vs. `watchlist`
+
+To balance broad ecosystem coverage with a clean, scannable `README.md`, every entry in `data/catalog.json` carries a `tier` field:
+
+- **`featured` (150 entries in `README.md`):** Projects with strong community traction, peer-reviewed academic backing, a canonical public specification/compiler, or distinct architectural significance (e.g., `Bend 2`, `Truss`, `ATC`, `Constrained Diffusion`, `KillSwitch`, `Flint`).
+- **`watchlist` (274 entries in `docs/watchlist.md`):** Verified public projects that are early-stage, lightly starred without a paper or notable community launch (e.g., `Stigi`), dormant for more than 12 months (e.g., `Sever`), or borderline against our language/framework boundary. Weekly GitHub polling (`scripts/poll_github.py`) tracks their activity so rising projects can be promoted cleanly to `featured`.
+- **`seen` (`data/discovery/seen.json`, 1,405 slugs):** Previously reviewed-and-excluded repositories and unreviewed long-tail discovery candidates recorded so `scripts/discover.py` does not repeatedly resurface noise while keeping review history auditable.
 
 ---
 
@@ -50,12 +59,13 @@ Several projects in the 2025-2026 wave share identical or near-identical names. 
 
 | Colliding Name | Project A | Project B (and Others) | Key Difference |
 | :--- | :--- | :--- | :--- |
-| **Tacit / TACIT** | **[Tacit (AST-First)](https://github.com/weetster/tacit)** (`weetster/tacit`, 2026) | **[EPFL TACIT](https://github.com/lampepfl/tacit)** (`lampepfl/tacit`, CAIS '26 Best Paper) | `weetster/tacit` is a standalone AST-first LLVM language with BLAKE3 hashing and dual views; EPFL TACIT is a Scala 3 capture-checking MCP safety harness. |
-| **PACT / Pact** | **[PACT (Agent Backend)](https://github.com/KikotVit/pact-lang)** (`KikotVit/pact-lang`, Apr 2026) | **[Pact (Kadena)](https://github.com/kadena-io/pact)** (`kadena-io/pact`, 2016) | Viktor Kikot's PACT is a single-binary Rust backend language with `intent`/`needs` headers and embedded MCP; Kadena Pact is a Turing-incomplete Lisp smart-contract language with Z3 verification. |
+| **Tacit / TACIT / ATC** | **[Tacit (AST-First)](https://github.com/weetster/tacit)** (`weetster/tacit`, 2026) | **[EPFL TACIT](https://github.com/lampepfl/tacit)** (`lampepfl/tacit`, CAIS '26 Best Paper) & **[ATC](https://github.com/lampepfl/atc)** (`lampepfl/atc`, 2026) | `weetster/tacit` is a standalone AST-first LLVM language with BLAKE3 hashing and dual views; EPFL TACIT is a Scala 3 capture-checking MCP safety harness, and EPFL ATC is its derivative terminal coding agent. |
+| **PACT / Pact** | **[PACT (Agent Backend)](https://github.com/KikotVit/pact-lang)** (`KikotVit/pact-lang`, Apr 2026) | **[Pact (Kadena)](https://github.com/kadena-io/pact)** (`kadena-io/pact`, 2016) & **[Pact (akitaonrails)](https://github.com/akitaonrails/pact-lang)** (`akitaonrails/pact-lang`, 2026) | `KikotVit/pact-lang` is a single-binary Rust backend language with `intent`/`needs` headers and embedded MCP; Kadena Pact is an archived Turing-incomplete Lisp smart-contract language with Z3 verification; `akitaonrails/pact-lang` is Fabio Akita's AI-opinionated machine-first language experiment. |
+| **Aether** | **[Aether (Google Cloud)](https://github.com/GoogleCloudPlatform/aether)** (`GoogleCloudPlatform/aether`, 2025) | Watchlist entries `masonwyatt23/aether` and `sowadalmughni/aether-lang` | Google Cloud's `aether` is an experimental LLM-first systems language, distinct from independent community experiments sharing the Aether name in `docs/watchlist.md`. |
 | **Sigil** | **[Sigil](https://github.com/goodnasubi/sigil)** (`goodnasubi/sigil`, Oct 2026) | **[Sigil-Lang](https://github.com/nichobbs/sigil-lang)** (`nichobbs/sigil-lang`, 2026) | Takashi Ikeda's `goodnasubi/sigil` is a Cranelift-compiled language with exact effect-inference matching and static `Secret` IFC; `nichobbs/sigil-lang` is a separate TypeScript/WASM prototype pairing `.feature` intent specs with S-expression agent implementations. |
 | **Agent Spec / AgentSpec** | **[Open Agent Specification (Agent Spec)](https://github.com/oracle/agent-spec)** (Oracle Labs, 2025) | **[AgentSpec](https://github.com/haoyuwang99/AgentSpec)** (Wang, Poskitt & Sun, ICSE 2026) | Oracle's Open Agent Spec is a portable JSON/YAML workflow/agent IR ("ONNX for agents"); ICSE 2026's AgentSpec is an ANTLR4 event-condition-action DSL for runtime safety enforcement. |
 | **Loom / Lom / Lumen** | **[Lom](https://github.com/lom-lang/lom)** (Aug 2026) | **[B-IR / TBIR / Loom](https://github.com/ImJasonH/ImJasonH/blob/main/articles/llm-programming-language.md)** (Jan 2026) & **[Lumen](https://github.com/alliecatowo/lumen)** (Feb 2026) | `Lom` is a repair-native Rust/Wasm language (`lom fix`); `Loom` is the 3rd iteration of Jason Hall's experimental series; `Lumen` is a Markdown-native `.lm.md` language with algebraic effects and `grants`. |
-| **Codex** | **[Cobblestone / Codex](https://github.com/damiant3/Cobblestone)** (Mar 2026) | OpenAI Codex (coding agent/model) | `Cobblestone / Codex` is a self-hosting literate bare-metal language with dependent/linear/effect types, unrelated to OpenAI's Codex coding agent. |
+| **Codex** | **[Cobblestone / Codex](https://github.com/damiant3/Cobblestone)** (`damiant3/Cobblestone`, Mar 2026) | OpenAI Codex (coding agent/model) | `Cobblestone / Codex` is a self-hosting literate bare-metal language with dependent/linear/effect types (canonical repo `damiant3/Cobblestone`; `damiant3/codex` is 404), unrelated to OpenAI's Codex coding agent. |
 
 ---
 
@@ -66,6 +76,7 @@ Fast churn is a defining feature of nascent 2024-2026 agentic languages. We trac
 - **[GenAIScript](https://github.com/microsoft/genaiscript)** `[Archived]` - Officially archived by Microsoft on July 24, 2026, as focus shifted toward coding agents and GitHub Agentic Workflows (`gh-aw`).
 - **[X07](https://github.com/x07lang/x07)** `[Archived]` - GitHub repository marked archived (last push July 2026), detected by live GitHub polling.
 - **[Pact (Kadena)](https://github.com/kadena-io/pact)** `[Archived]` - GitHub repository marked archived (last push October 2025), detected by live GitHub polling.
+- **[Aether (Google Cloud)](https://github.com/GoogleCloudPlatform/aether)** `[Archived]` - GitHub repository marked archived (last push May 2026), detected by live GitHub polling.
 - **[Microsoft AICI](https://github.com/microsoft/aici)** `[Superseded]` - Research prototype (last commit Jan 2025); its maintainers now point to **[LLGuidance](https://github.com/guidance-ai/llguidance)** as the actively maintained production engine.
 - **[Zerolang](https://github.com/vercel-labs/zerolang)** `(Architectural Shift)` - Evolved from text-first experiments to a graph-native semantic database (`zero.graph`) with bidirectional `.0` text projections.
 - **[Aver](https://github.com/jasisz/aver)** `(Backend Consolidation)` - Previously experimented with a Dafny proof backend, which was removed in favor of Lean 4 proof export bound to WASM-GC artifacts.

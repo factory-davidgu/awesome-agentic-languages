@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Search GitHub for candidate agentic PL repositories not yet in data/catalog.json."""
+"""Search GitHub for candidate agentic PL repositories not yet in data/catalog.json or data/discovery/seen.json."""
 
 from __future__ import annotations
 
@@ -40,7 +40,7 @@ def search_github(query: str, per_page: int, token: Optional[str], timeout: floa
     url = f"https://api.github.com/search/repositories?{params}"
     headers = {
         "Accept": "application/vnd.github+json",
-        "User-Agent": "awesome-agentic-languages-discover/1.0",
+        "User-Agent": "awesome-agentic-languages-discover/1.1",
         "X-GitHub-Api-Version": "2022-11-28",
     }
     if token:
@@ -69,13 +69,27 @@ def search_github(query: str, per_page: int, token: Optional[str], timeout: floa
     return []
 
 
+def load_seen_repos(seen_path: Path) -> Set[str]:
+    if not seen_path.exists():
+        return set()
+    doc = json.loads(seen_path.read_text(encoding="utf-8"))
+    seen: Set[str] = set()
+    for bucket in ("excluded", "longtail"):
+        for slug in doc.get(bucket, []):
+            if isinstance(slug, str) and slug.strip():
+                seen.add(slug.strip().lower())
+    return seen
+
+
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Discover candidate GitHub repos not yet in catalog.json.")
+    parser = argparse.ArgumentParser(description="Discover candidate GitHub repos not yet in catalog.json or seen.json.")
     parser.add_argument("--root", default=".", help="Repository root directory")
     parser.add_argument("--per-query", type=int, default=15, help="Results per query (max 100)")
+    parser.add_argument("--max-queries", type=int, default=0, help="Limit number of queries run (0 = all)")
     parser.add_argument("--min-stars", type=int, default=5, help="Minimum stars filter")
     parser.add_argument("--delay", type=float, default=2.2, help="Seconds between search API calls")
     parser.add_argument("--limit", type=int, default=40, help="Maximum candidates to print")
+    parser.add_argument("--include-seen", action="store_true", help="Do not filter out data/discovery/seen.json slugs")
     parser.add_argument("--json", dest="as_json", action="store_true", help="Output JSON instead of text table")
     args = parser.parse_args()
 
@@ -86,12 +100,16 @@ def main() -> int:
     known_repos: Set[str] = {
         e["repo"].lower() for e in catalog.get("entries", []) if e.get("repo")
     }
+    seen_repos: Set[str] = set() if args.include_seen else load_seen_repos(root / "data" / "discovery" / "seen.json")
+
     token = get_github_token()
     if not token:
         print("[WARN] No GITHUB_TOKEN or `gh auth token`; GitHub Search API rate limit is 10 req/min.", file=sys.stderr)
 
     candidates: Dict[str, Dict[str, Any]] = {}
     queries = queries_doc.get("queries", [])
+    if args.max_queries > 0:
+        queries = queries[: args.max_queries]
 
     for idx, q_obj in enumerate(queries):
         q = q_obj["query"] if isinstance(q_obj, dict) else str(q_obj)
@@ -104,7 +122,7 @@ def main() -> int:
             if not full_name:
                 continue
             key = full_name.lower()
-            if key in known_repos or item.get("archived"):
+            if key in known_repos or key in seen_repos or item.get("archived"):
                 continue
             stars = int(item.get("stargazers_count", 0))
             if stars < args.min_stars:
@@ -126,10 +144,25 @@ def main() -> int:
     ranked = sorted(candidates.values(), key=lambda x: (-x["stars"], x["repo"].lower()))[: args.limit]
 
     if args.as_json:
-        print(json.dumps({"candidates_count": len(ranked), "candidates": ranked}, indent=2, ensure_ascii=False))
+        print(
+            json.dumps(
+                {
+                    "queries_run": len(queries),
+                    "catalog_repos": len(known_repos),
+                    "seen_skipped": len(seen_repos),
+                    "candidates_count": len(ranked),
+                    "candidates": ranked,
+                },
+                indent=2,
+                ensure_ascii=False,
+            )
+        )
         return 0
 
-    print(f"Ran {len(queries)} queries; found {len(candidates)} unique uncataloged candidates (showing top {len(ranked)}):\n")
+    print(
+        f"Ran {len(queries)} queries (skipping {len(known_repos)} cataloged + {len(seen_repos)} seen repos); "
+        f"found {len(candidates)} unique uncataloged candidates (showing top {len(ranked)}):\n"
+    )
     for c in ranked:
         desc = c["description"][:110] + ("..." if len(c["description"]) > 110 else "")
         qs = ", ".join(c["matched_queries"])

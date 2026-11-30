@@ -4,9 +4,11 @@
 from __future__ import annotations
 
 import argparse
+import concurrent.futures
 import datetime as dt
 import json
 import os
+import re
 import subprocess
 import sys
 import time
@@ -14,6 +16,8 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
+
+GITHUB_URL_RE = re.compile(r"^https?://github\.com/([A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+?)(?:\.git)?/?$", re.IGNORECASE)
 
 
 def get_github_token() -> Optional[str]:
@@ -39,7 +43,7 @@ def fetch_repo(repo: str, token: Optional[str], timeout: float = 20.0) -> Tuple[
     url = f"https://api.github.com/repos/{repo}"
     headers = {
         "Accept": "application/vnd.github+json",
-        "User-Agent": "awesome-agentic-languages-poller/1.0",
+        "User-Agent": "awesome-agentic-languages-poller/1.1",
         "X-GitHub-Api-Version": "2022-11-28",
     }
     if token:
@@ -52,7 +56,7 @@ def fetch_repo(repo: str, token: Optional[str], timeout: float = 20.0) -> Tuple[
                 remaining = resp.headers.get("X-RateLimit-Remaining")
                 reset = resp.headers.get("X-RateLimit-Reset")
                 data = json.loads(resp.read().decode("utf-8"))
-                if remaining is not None and int(remaining) <= 2 and reset:
+                if remaining is not None and int(remaining) <= 5 and reset:
                     sleep_s = max(1, min(60, int(reset) - int(time.time()) + 1))
                     time.sleep(sleep_s)
                 return data, getattr(resp, "status", 200), "OK"
@@ -88,7 +92,8 @@ def main() -> int:
     parser = argparse.ArgumentParser(description="Poll live GitHub metrics for catalog.json.")
     parser.add_argument("--root", default=".", help="Repository root directory")
     parser.add_argument("--dry-run", action="store_true", help="Fetch metrics without writing files")
-    parser.add_argument("--update-renames", action="store_true", help="Update repo field when GitHub reports a rename/redirect")
+    parser.add_argument("--update-renames", action="store_true", help="Update repo and GitHub url fields when GitHub reports a rename/redirect")
+    parser.add_argument("--workers", type=int, default=8, help="Concurrent GitHub API workers (default: 8)")
     args = parser.parse_args()
 
     root = Path(args.root).resolve()
@@ -103,22 +108,30 @@ def main() -> int:
     now_iso = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     today_str = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d")
 
-    polled = 0
+    entries = catalog.get("entries", [])
+    repo_entries = [(i, e) for i, e in enumerate(entries) if e.get("repo")]
+    polled = len(repo_entries)
     updated = 0
     redirects: List[str] = []
+    case_renames: List[str] = []
     archived_flips: List[str] = []
     archived_all: List[str] = []
     not_found: List[str] = []
     errors: List[str] = []
-
     snapshot: Dict[str, Dict[str, Any]] = {}
 
-    for entry in catalog.get("entries", []):
-        repo = entry.get("repo")
-        if not repo:
-            continue
-        polled += 1
-        data, code, msg = fetch_repo(repo, token)
+    workers = max(1, min(args.workers, 16))
+    results: Dict[int, Tuple[Optional[Dict[str, Any]], int, str]] = {}
+
+    with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as pool:
+        futs = {pool.submit(fetch_repo, e["repo"], token): i for i, e in repo_entries}
+        for fut in concurrent.futures.as_completed(futs):
+            idx = futs[fut]
+            results[idx] = fut.result()
+
+    for idx, entry in repo_entries:
+        repo = entry["repo"]
+        data, code, msg = results[idx]
         if data is None:
             if code == 404:
                 not_found.append(f"{entry['id']} ({repo})")
@@ -127,10 +140,26 @@ def main() -> int:
             continue
 
         canonical_full_name = data.get("full_name", repo)
+        canonical_html_url = data.get("html_url") or f"https://github.com/{canonical_full_name}"
         if canonical_full_name.lower() != repo.lower():
             redirects.append(f"{entry['id']}: {repo} -> {canonical_full_name}")
             if args.update_renames:
                 entry["repo"] = canonical_full_name
+                if GITHUB_URL_RE.match(entry.get("url", "")):
+                    entry["url"] = canonical_html_url
+        elif canonical_full_name != repo:
+            case_renames.append(f"{entry['id']}: {repo} -> {canonical_full_name} (case change)")
+            if args.update_renames:
+                entry["repo"] = canonical_full_name
+                if GITHUB_URL_RE.match(entry.get("url", "")):
+                    entry["url"] = canonical_html_url
+
+        # Also check if entry.url is a GitHub repo URL whose slug differs from canonical_full_name
+        url_m = GITHUB_URL_RE.match(entry.get("url", ""))
+        if url_m and url_m.group(1).lower() != canonical_full_name.lower():
+            redirects.append(f"{entry['id']} (url mismatch): {url_m.group(1)} -> {canonical_full_name}")
+            if args.update_renames:
+                entry["url"] = canonical_html_url
 
         prev_metrics = entry.get("metrics") or {}
         prev_archived = prev_metrics.get("archived")
@@ -178,13 +207,19 @@ def main() -> int:
         }
         snap_path.write_text(json.dumps(snap_doc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
-    print(f"Polled {polled} GitHub repos: {updated} updated, {len(redirects)} redirects/renames, "
-          f"{len(archived_all)} archived ({len(archived_flips)} status/flip notes), "
-          f"{len(not_found)} 404s, {len(errors)} errors.")
+    print(
+        f"Polled {polled} GitHub repos: {updated} updated, {len(redirects)} redirects/renames "
+        f"(+{len(case_renames)} case-only), {len(archived_all)} archived ({len(archived_flips)} status/flip notes), "
+        f"{len(not_found)} 404s, {len(errors)} errors."
+    )
     if redirects:
         print("\nRedirects / renames:")
         for r in redirects:
             print(f"  [REDIRECT] {r}")
+    if case_renames:
+        print("\nCase-only renames:")
+        for r in case_renames:
+            print(f"  [CASE] {r}")
     if archived_all:
         print("\nArchived repositories:")
         for a in archived_all:
