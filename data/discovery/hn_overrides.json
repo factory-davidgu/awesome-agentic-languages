@@ -1,0 +1,36 @@
+{
+ "_note": "Story ids that the name matcher attributes to the wrong project. Reviewed 2026-11-30.",
+ "reject": {
+  "pdl": [
+   43340779
+  ],
+  "orca": [
+   49126943
+  ],
+  "simplex": [
+   42704160
+  ],
+  "vibelang": [
+   46358987
+  ],
+  "sley": [
+   48563501
+  ],
+  "axion": [
+   48292221
+  ],
+  "anvil": [
+   43506391
+  ],
+  "aura": [
+   47209315
+  ],
+  "weft-lang": [
+   47801174
+  ],
+  "npl": [
+   45054079
+  ]
+ },
+ "reject_all": []
+}

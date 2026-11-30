@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="788" viewBox="0 0 880 788" role="img">
+  <style>
+    .bg { fill: #ffffff; }
+    .title { font: 700 18px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #0f172a; }
+    .sub { font: 400 12px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #475569; }
+    .label { font: 500 13px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #1e293b; }
+    .val { font: 600 12px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #334155; }
+    .grid { stroke: #e2e8f0; stroke-width: 1; }
+  </style>
+  <rect class="bg" x="0" y="0" width="880" height="788" rx="8"/>
+  <text class="title" x="24" y="32">Awesome Agentic Languages: Top 20 Projects by Hacker News Peak Points</text>
+  <text class="sub" x="24" y="52">177/471 catalog entries have HN stories (showing peak story points as of 2026-11-30)</text>
+  <line class="grid" x1="240.0" y1="66" x2="240.0" y2="756"/>
+  <line class="grid" x1="376.0" y1="66" x2="376.0" y2="756"/>
+  <line class="grid" x1="512.0" y1="66" x2="512.0" y2="756"/>
+  <line class="grid" x1="648.0" y1="66" x2="648.0" y2="756"/>
+  <line class="grid" x1="784.0" y1="66" x2="784.0" y2="756"/>
+  <text class="label" x="228" y="87" text-anchor="end">Bend 2</text>
+  <rect x="240" y="72" width="544.0" height="22" rx="4" fill="#2563eb"/>
+  <text class="val" x="792.0" y="87">616 pts</text>
+  <text class="label" x="228" y="121" text-anchor="end">rocq-of-rust</text>
+  <rect x="240" y="106" width="316.2" height="22" rx="4" fill="#0d9488"/>
+  <text class="val" x="564.2" y="121">358 pts</text>
+  <text class="label" x="228" y="155" text-anchor="end">Flint</text>
+  <rect x="240" y="140" width="309.1" height="22" rx="4" fill="#7c3aed"/>
+  <text class="val" x="557.1" y="155">350 pts</text>
+  <text class="label" x="228" y="189" text-anchor="end">Flix</text>
+  <rect x="240" y="174" width="301.1" height="22" rx="4" fill="#db2777"/>
+  <text class="val" x="549.1" y="189">341 pts</text>
+  <text class="label" x="228" y="223" text-anchor="end">jsonformer</text>
+  <rect x="240" y="208" width="300.3" height="22" rx="4" fill="#ea580c"/>
+  <text class="val" x="548.3" y="223">340 pts</text>
+  <text class="label" x="228" y="257" text-anchor="end">ProofOfThought</text>
+  <rect x="240" y="242" width="287.9" height="22" rx="4" fill="#ca8a04"/>
+  <text class="val" x="535.9" y="257">326 pts</text>
+  <text class="label" x="228" y="291" text-anchor="end">Pydantic Monty</text>
+  <rect x="240" y="276" width="285.2" height="22" rx="4" fill="#16a34a"/>
+  <text class="val" x="533.2" y="291">323 pts</text>
+  <text class="label" x="228" y="325" text-anchor="end">CodeSpeak</text>
+  <rect x="240" y="310" width="280.8" height="22" rx="4" fill="#4f46e5"/>
+  <text class="val" x="528.8" y="325">318 pts</text>
+  <text class="label" x="228" y="359" text-anchor="end">MoonBit</text>
+  <rect x="240" y="344" width="276.4" height="22" rx="4" fill="#0284c7"/>
+  <text class="val" x="524.4" y="359">313 pts</text>
+  <text class="label" x="228" y="393" text-anchor="end">Unison</text>
+  <rect x="240" y="378" width="272.0" height="22" rx="4" fill="#64748b"/>
+  <text class="val" x="520.0" y="393">308 pts</text>
+  <text class="label" x="228" y="427" text-anchor="end">Roc</text>
+  <rect x="240" y="412" width="269.4" height="22" rx="4" fill="#2563eb"/>
+  <text class="val" x="517.4" y="427">305 pts</text>
+  <text class="label" x="228" y="461" text-anchor="end">Verus</text>
+  <rect x="240" y="446" width="250.8" height="22" rx="4" fill="#0d9488"/>
+  <text class="val" x="498.8" y="461">284 pts</text>
+  <text class="label" x="228" y="495" text-anchor="end">magentic</text>
+  <rect x="240" y="480" width="249.9" height="22" rx="4" fill="#7c3aed"/>
+  <text class="val" x="497.9" y="495">283 pts</text>
+  <text class="label" x="228" y="529" text-anchor="end">F*</text>
+  <rect x="240" y="514" width="233.1" height="22" rx="4" fill="#db2777"/>
+  <text class="val" x="481.1" y="529">264 pts</text>
+  <text class="label" x="228" y="563" text-anchor="end">NanoLang</text>
+  <rect x="240" y="548" width="204.9" height="22" rx="4" fill="#ea580c"/>
+  <text class="val" x="452.9" y="563">232 pts</text>
+  <text class="label" x="228" y="597" text-anchor="end">Scallop</text>
+  <rect x="240" y="582" width="202.2" height="22" rx="4" fill="#ca8a04"/>
+  <text class="val" x="450.2" y="597">229 pts</text>
+  <text class="label" x="228" y="631" text-anchor="end">SymbolicAI</text>
+  <rect x="240" y="616" width="197.8" height="22" rx="4" fill="#16a34a"/>
+  <text class="val" x="445.8" y="631">224 pts</text>
+  <text class="label" x="228" y="665" text-anchor="end">Vale</text>
+  <rect x="240" y="650" width="193.4" height="22" rx="4" fill="#4f46e5"/>
+  <text class="val" x="441.4" y="665">219 pts</text>
+  <text class="label" x="228" y="699" text-anchor="end">Koka</text>
+  <rect x="240" y="684" width="193.4" height="22" rx="4" fill="#0284c7"/>
+  <text class="val" x="441.4" y="699">219 pts</text>
+  <text class="label" x="228" y="733" text-anchor="end">Microsoft AICI</text>
+  <rect x="240" y="718" width="184.6" height="22" rx="4" fill="#64748b"/>
+  <text class="val" x="432.6" y="733">209 pts</text>
+</svg>

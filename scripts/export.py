@@ -35,6 +35,9 @@ def export_catalog_csv(catalog_path: Path, out_csv: Path) -> int:
         "pushed_at",
         "archived",
         "metrics_fetched_at",
+        "hn_story_count",
+        "hn_max_points",
+        "hn_total_comments",
         "summary",
         "notes",
     ]
@@ -43,6 +46,7 @@ def export_catalog_csv(catalog_path: Path, out_csv: Path) -> int:
         writer.writeheader()
         for e in entries:
             m = e.get("metrics") or {}
+            hn = e.get("hn") or {}
             writer.writerow(
                 {
                     "id": e["id"],
@@ -66,6 +70,9 @@ def export_catalog_csv(catalog_path: Path, out_csv: Path) -> int:
                     "pushed_at": m.get("pushed_at") or "",
                     "archived": m.get("archived", ""),
                     "metrics_fetched_at": m.get("fetched_at") or "",
+                    "hn_story_count": hn.get("story_count", ""),
+                    "hn_max_points": hn.get("max_points", ""),
+                    "hn_total_comments": hn.get("total_comments", ""),
                     "summary": e["summary"],
                     "notes": e.get("notes") or "",
                 }
@@ -90,12 +97,16 @@ def export_papers_csv(papers_path: Path, out_csv: Path) -> int:
         "theme",
         "tags",
         "related",
+        "hn_story_count",
+        "hn_max_points",
+        "hn_total_comments",
         "takeaway",
     ]
     with out_csv.open("w", encoding="utf-8", newline="") as f:
         writer = csv.DictWriter(f, fieldnames=fieldnames)
         writer.writeheader()
         for e in entries:
+            hn = e.get("hn") or {}
             writer.writerow(
                 {
                     "id": e["id"],
@@ -111,6 +122,9 @@ def export_papers_csv(papers_path: Path, out_csv: Path) -> int:
                     "theme": e["theme"],
                     "tags": ";".join(e.get("tags", [])),
                     "related": ";".join(e.get("related", [])),
+                    "hn_story_count": hn.get("story_count", ""),
+                    "hn_max_points": hn.get("max_points", ""),
+                    "hn_total_comments": hn.get("total_comments", ""),
                     "takeaway": e["takeaway"],
                 }
             )

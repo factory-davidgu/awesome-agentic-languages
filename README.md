@@ -7,11 +7,11 @@ Programming languages were historically co-designed for two audiences: human aut
 > **Start Here**
 > - **[Consolidated Library of Design Ideas](docs/design-ideas.md)** - Synthesis of the core patterns, trade-offs, and open problems across token efficiency, vericoding, capabilities/effects/IFC, Code Mode, semantic types, constrained decoding, and the pretraining cold-start problem.
 > - **[Structured Comparison Matrices](docs/comparison-matrix.md)** - Side-by-side tables comparing languages, DSLs, verification backends, capability models, runtimes, licenses, and maturity across five clusters.
-> - **[Watchlist of Emerging & Borderline Projects](docs/watchlist.md)** - 274 early-stage, dormant, and borderline agentic language projects tracked in `data/catalog.json` (`tier: "watchlist"`) and monitored weekly for promotion.
-> - **[arXiv Papers Catalog](docs/arxiv.md)** - Dedicated chronological index of all 288 verified arXiv papers (newest first) with submission dates, primary categories, venues, and automated report-only polling (`scripts/poll_arxiv.py`).
-> - **[Annotated Paper & Essay Bibliography](docs/papers.md)** - All 291 verified academic papers (1993-2026, including 288 on arXiv) and 35 influential essays/manifestos with authors, venues, and key takeaways.
-> - **[Taxonomy, Inclusion Criteria & Disambiguation](docs/taxonomy.md)** - Multi-axis classification, inclusion boundaries, name-collision guide (e.g., `Tacit` vs. `TACIT`, `PACT` vs. `Pact`, `Sigil`), and archived/renamed tracking.
-> - **[Machine-Readable Catalog & Polling Scripts](data/README.md)** - Structured `data/catalog.json`, `data/papers.json`, JSON Schemas, CSV exports, dated GitHub metric snapshots, and stdlib Python polling/discovery/chart scripts.
+> - **[Watchlist of Emerging & Borderline Projects](docs/watchlist.md)** - 303 early-stage, dormant, and borderline agentic language projects tracked in `data/catalog.json` (`tier: "watchlist"`) and monitored weekly for promotion alongside 168 featured entries in this README (471 tracked projects total).
+> - **[arXiv Papers Catalog](docs/arxiv.md)** - Dedicated chronological index of all 393 verified arXiv entries (391 papers and 2 arXiv manifestos, newest first) with submission dates, primary categories, venues, and automated report-only polling (`scripts/poll_arxiv.py`).
+> - **[Annotated Paper & Essay Bibliography](docs/papers.md)** - All 394 verified academic papers (1993-2026, including 391 on arXiv) and 52 influential essays/manifestos (446 total works) with authors, venues, HN discussion counts, and key takeaways.
+> - **[Taxonomy, Inclusion Criteria & Disambiguation](docs/taxonomy.md)** - Multi-axis classification, inclusion boundaries, name-collision guide (e.g., `Tacit` vs. `TACIT`, `PACT` vs. `Pact`, `Marvin` vs. `Marvin (Prefect)`, `Sigil`), and archived/renamed tracking.
+> - **[Machine-Readable Catalog & Polling Scripts](data/README.md)** - Structured `data/catalog.json`, `data/papers.json`, JSON Schemas, CSV exports (with GitHub and Hacker News metrics), dated GitHub snapshots, related-list diffing, and stdlib Python polling/discovery/chart scripts.
 
 ## Contents
 
@@ -28,6 +28,7 @@ Programming languages were historically co-designed for two audiences: human aut
 - [Adjacent Programming Models](#adjacent-programming-models)
 - [Classical Agent-Oriented Programming (AOP) Lineage](#classical-agent-oriented-programming-aop-lineage)
 - [Watchlist (Emerging & Borderline Projects)](docs/watchlist.md)
+- [Related Lists](#related-lists)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -87,6 +88,7 @@ Nascent languages architected around SMT solvers (Z3, CVC5), bounded model check
 - [Bend 2](https://github.com/bendlang/bend) `(2023 / 2026)` - Massively parallel dependently typed language (HVM/CPU/GPU lineage; moved from `HigherOrderCO/Bend`) repositioned to block AI mistakes via `LAWS.bend` invariants that the compiler demands proofs for on every edit.
 - [Truss](https://github.com/finiteloop/truss) `(2026)` - Prototype language by Bret Taylor designed for agent-written software where packages declare formally verified behavioral and effect contracts and providers ship `package.proof` evidence checked during compilation.
 - [Fai](https://github.com/Krzysztof-Cieslak/fai) `(2026)` - Strict pure ML/F#-family language designed for humans and AI agents with explicit effects, contracts, and native compilation.
+- [ProofOfThought](https://github.com/DebarghaG/proofofthought) `(2024)` `[Research]` - Neurosymbolic reasoning DSL and compiler ([arXiv:2409.17270](https://arxiv.org/abs/2409.17270)) translating natural-language problems via LLMs into a JSON-based Z3 specification checked by the Z3 SMT solver.
 
 ---
 
@@ -118,6 +120,7 @@ Languages, type-checked harnesses, and hermetic execution subsets enforcing leas
 - [Guardians](https://github.com/metareflection/guardians) `(2026)` `[Research]` - Reference implementation of Erik Meijer's "Guardians of the Agents" model where an LLM emits a symbolic plan checked by static taint analysis and security-label verifiers before execution.
 - [Zapcode](https://github.com/TheUncharted/zapcode) `(2026)` - Minimal sandboxed TypeScript interpreter written in Rust (~2 microsecond cold start) for executing AI-generated Code Mode tool scripts safely.
 - [ATC (Agent with Tracked Capabilities)](https://github.com/lampepfl/atc) `(2026)` `[Research]` - EPFL LAMP terminal coding agent derived from **EPFL TACIT**: the agent writes Scala 3 snippets against a capability-typed API compiled under capture checking and safe mode before execution.
+- [Endo / SES (Hardened JavaScript)](https://github.com/endojs/endo) `(2019)` - Hardened JavaScript (SES) and Compartment runtime enforcing object-capability confinement for untrusted modules, providing the language-level ocap baseline underlying JavaScript agent sandboxes.
 
 ---
 
@@ -148,6 +151,9 @@ Standalone languages, supersets, and prompt-native DSLs/markup languages where L
 - [MOL](https://github.com/crux-ecosystem/mol-lang) `(2026)` - Cognitive programming language with auto-tracing pipelines designed for AI and RAG workflows.
 - [Sema](https://github.com/sema-lisp/sema) `(2026)` - Rust-implemented Lisp dialect integrating first-class LLM primitives directly into the language evaluator.
 - [Dana](https://github.com/aitomatic/dana) `(2025)` - Domain-Aware Neurosymbolic Agent (Dana): an agent-native programming language combining symbolic workflows with domain-specialized LLM reasoning.
+- [SudoLang](https://github.com/paralleldrive/sudolang) `(2023)` - Natural-language-inspired pseudocode programming language for collaborating with LLMs using interfaces, constraints, and structured state blocks.
+- [LOTUS](https://github.com/lotus-data/lotus) `(2024)` `[Research]` - Stanford/UC Berkeley declarative semantic-operator programming model extending DataFrames with LLM-powered `sem_filter`, `sem_join`, `sem_agg`, and `sem_map` primitives.
+- [LLaMPPL](https://github.com/genlm/llamppl) `(2023)` `[Research]` - MIT Probabilistic Computing language embedded in Python for steering LLM generation with hard constraints and Sequential Monte Carlo inference ([arXiv:2306.03081](https://arxiv.org/abs/2306.03081)); sibling of GenLM Control.
 
 ---
 
@@ -175,6 +181,8 @@ Declarative agent specifications, graph/statechart workflow languages, runtime p
 - [Skillscript](https://github.com/sshwarts/skillscript) `(2026)` - Small declarative language, compiler, and sandboxed runtime for authoring composable AI agent workflows.
 - [Agen](https://github.com/BlinkDL/Agen) `(2026)` `[Experiment]` - Minimalist rule-based language by BlinkDL (RWKV) using compact UTF-8 symbol syntax for agent loops and state machines.
 - [Turn](https://github.com/ekizito96/Turn) `(2026)` `[Research]` - Compiled programming language and sovereign runtime for secure distributed AI agents, backed by [arXiv:2603.08755](https://arxiv.org/abs/2603.08755).
+- [NeMo Guardrails (Colang)](https://github.com/NVIDIA-NeMo/Guardrails) `(2023)` - NVIDIA programmable guardrails toolkit shipping Colang (1.0 and 2.0), an event-driven modeling language for dialog rails, action gating, and multi-agent flows.
+- [GPTScript](https://github.com/gptscript-ai/gptscript) `(2024)` `[Archived]` - Acorn Labs natural-language scripting language mixing plain-English LLM instructions with executable tool blocks, parameter schemas, and CLI invocations.
 
 ---
 
@@ -195,6 +203,9 @@ Token-level grammar, regex, context-free grammar (CFG), probabilistic, and stati
 - [CRANE](https://github.com/uiuc-focal-lab/CRANE) `(2025)` `[Research]` - Adaptive hybrid decoding strategy alternating between unconstrained chain-of-thought reasoning windows and strictly grammar-constrained output segments to preserve reasoning expressivity.
 - [Microsoft AICI](https://github.com/microsoft/aici) `(2024)` `[Superseded]` - *Artificial Intelligence Controller Interface*; pioneered sandboxed WebAssembly controllers running inside inference servers between every token step; superseded in production by LLGuidance.
 - [Constrained Diffusion (ETH SRI)](https://github.com/eth-sri/constrained-diffusion) `(2025)` `[Research]` - ETH SRI research engine enforcing context-free grammar constraints during diffusion LLM generation.
+- [LM Format Enforcer](https://github.com/noamgat/lm-format-enforcer) `(2023)` - Character-level parser and token-masking library enforcing JSON Schema, regex, and CFG constraints across vLLM, TGI, and Hugging Face Transformers.
+- [transformers-CFG](https://github.com/epfl-dlab/transformers-CFG) `(2023)` `[Research]` - EPFL DLAB EBNF context-free grammar constrained decoding extension for Hugging Face Transformers supporting incremental Earley parsing.
+- [GrammarLLM](https://github.com/misaelmongiovi/grammarllm) `(2025)` `[Research]` - Grammar-constrained natural-language and structured generation library backed by an ACL Findings 2025 paper.
 
 *Notable algorithmic landmarks (paper-only): [DOMINO](https://arxiv.org/abs/2403.06988) (ICML 2024, subword-aligned speculative constrained decoding) and [GreatGramma](https://arxiv.org/abs/2502.05111) (2025, 17.7x faster CFG preprocessing via grammar-aware token-prefix indexing).*
 
@@ -202,7 +213,7 @@ Token-level grammar, regex, context-free grammar (CFG), probabilistic, and stati
 
 ## arXiv Papers
 
-This repository maintains a dedicated chronological catalog of **288 verified arXiv papers** across `cs.PL`, `cs.SE`, `cs.AI`, `cs.CL`, `cs.CR`, `cs.LO`, and `cs.LG` in **[docs/arxiv.md](docs/arxiv.md)** (newest first, with submission dates, primary categories, venues, and takeaways), synchronized with [`data/papers.json`](data/papers.json) and monitored via [`scripts/poll_arxiv.py`](scripts/poll_arxiv.py) (43 curated queries).
+This repository maintains a dedicated chronological catalog of **393 verified arXiv entries** (391 academic papers and 2 arXiv manifestos) across `cs.PL`, `cs.SE`, `cs.AI`, `cs.CL`, `cs.CR`, `cs.LO`, and `cs.LG` in **[docs/arxiv.md](docs/arxiv.md)** (newest first, with submission dates, primary categories, venues, and takeaways), synchronized with [`data/papers.json`](data/papers.json) and monitored via [`scripts/poll_arxiv.py`](scripts/poll_arxiv.py) (43 curated queries).
 
 Below are 20 standout arXiv breakthroughs complementing the 20 landmark highlights in the next section:
 
@@ -227,13 +238,13 @@ Below are 20 standout arXiv breakthroughs complementing the 20 landmark highligh
 - [Prompt Orchestration Markup Language](https://arxiv.org/abs/2508.13948) `(2025-08-19, cs.HC)` - Formalizes Microsoft POML, separating structured prompt components, data bindings, and presentation styling for maintainable LLM orchestration.
 - [Executable Code Actions Elicit Better LLM Agents](https://arxiv.org/abs/2402.01030) `(2024-02-01, cs.CL, ICML 2024)` - Introduces CodeAct, unifying agent tool calling into executable Python code actions for up to 20% higher task success over JSON/text formats.
 
-See **[docs/arxiv.md](docs/arxiv.md)** for all **288 verified arXiv papers** grouped by theme (newest first).
+See **[docs/arxiv.md](docs/arxiv.md)** for all **393 verified arXiv entries** grouped by theme (newest first).
 
 ---
 
 ## Core Research Papers (Highlights)
 
-Twenty landmark papers illustrating the major technical trajectories. For the complete **291-paper annotated bibliography** (326 total works including 35 essays), see **[docs/papers.md](docs/papers.md)**; for the chronological **288-paper arXiv catalog**, see **[docs/arxiv.md](docs/arxiv.md)**.
+Twenty landmark papers illustrating the major technical trajectories. For the complete **394-paper annotated bibliography** (446 total works including 52 essays), see **[docs/papers.md](docs/papers.md)**; for the chronological **393-entry arXiv catalog**, see **[docs/arxiv.md](docs/arxiv.md)**.
 
 ### Language Designs & Agent Calculi
 - [The LLMbda Calculus: AI Agents, Conversations, and Information Flow](https://arxiv.org/abs/2602.20064) `(2026)` - Call-by-value agent calculus with first-class conversations, dynamic IFC labels, and a machine-checked Lean noninterference proof over an executable harness blocking 1,294/1,296 prompt-injection attacks.
@@ -267,7 +278,7 @@ Twenty landmark papers illustrating the major technical trajectories. For the co
 
 ## Influential Essays, Manifestos & Meta-Indexes
 
-Selected essays shaping the agentic PL debate. See **[docs/papers.md](docs/papers.md#part-2-essays-manifestos--technical-posts-35-works)** for all 35 verified essays and blog posts.
+Selected essays shaping the agentic PL debate. See **[docs/papers.md](docs/papers.md#part-2-essays-manifestos--technical-posts-52-works)** for all 52 verified essays, manifestos, and technical posts.
 
 - [agentlanguages.dev](https://agentlanguages.dev/) `(2026)` - Community catalog tracking 50+ nascent agent-designed languages across syntactic/representational, verification/semantic, and orchestration camps.
 - [A Language For Agents](https://lucumr.pocoo.org/2026/2/9/a-language-for-agents/) `(Armin Ronacher, Feb 2026)` - Enumerates concrete PL traits coding agents thrive on (local reasoning, greppable context-free syntax, `Result` types, minimal diffs) and traits they fight (heavy macros, implicit re-exports).
@@ -297,6 +308,9 @@ Mature verification languages anchoring the 2024-2026 "vericoding" wave (and ser
 - [Dafny](https://github.com/dafny-lang/dafny) - Auto-active Boogie/Z3 contract language leading LLM vericoding pass rates (82% on Vericoding Benchmark, 96% on DafnyBench) and inspiring Quod's completeness checks.
 - [F\*](https://github.com/FStarLang/FStar) - Unifies dependent types, refinement types, Z3 automation, and Dijkstra monads for effectful verification; theoretical blueprint for combining refinements and effects.
 - [Quint](https://github.com/quint-co/quint) - Typed modern TLA+ specification language and Apalache model checker; Informal Systems ships the Quint LLM Kit and MCP Server for verified distributed protocols.
+- [Rocq (formerly Coq)](https://github.com/rocq-prover/rocq) - Interactive theorem prover and dependently typed functional language widely targeted by LLM proof synthesis, Cobblestone, CoqPilot, and verified Rust pipelines.
+- [TLA+ (TLC & Toolbox)](https://github.com/tlaplus/tlaplus) - Formal specification language and TLC model checker for concurrent and distributed systems, increasingly targeted by LLM spec generation and protocol repair agents.
+- [Isabelle](https://github.com/isabelle-prover/mirror-isabelle) - Generic interactive proof assistant (Isabelle/HOL, [isabelle.in.tum.de](https://isabelle.in.tum.de/)) used as a primary verification backend for whole-proof LLM synthesis systems such as Baldur.
 
 ### PL Design Inspirations
 - [Koka](https://github.com/koka-lang/koka) - Pioneered practical row-polymorphic algebraic effects and handlers; the single most borrowed effect-system blueprint across Vera, Jacquard, AILANG, Nova, and Lumen.
@@ -307,6 +321,7 @@ Mature verification languages anchoring the 2024-2026 "vericoding" wave (and ser
 - [Vale](https://github.com/ValeLang/Vale) - Explores generational references, region borrowing, and "Fearless FFI" isolation as a lower-friction systems memory model for untrusted or agent-authored code.
 - [Pact (Kadena)](https://github.com/kadena-io/pact) `[Archived]` - Turing-incomplete Lisp smart-contract language combining built-in Z3 formal verification with scoped managed capabilities (`defcap`/`require-capability`). *(Distinct from `KikotVit/pact-lang` and `akitaonrails/pact-lang`.)*
 - [KillSwitch](https://github.com/dom96/KillSwitch) `(2026)` `[Counter-Example]` - Deliberately anti-LLM esoteric programming language built to expose model priors and break coding agents; useful design counterexample paired with Dominik Picheta's analysis essay.
+- [Effekt](https://github.com/effekt-lang/effekt) `(2020)` - University of Tübingen research language pairing lexical effect handlers, capability-passing style, and lightweight effect polymorphism; cited alongside Koka and Flix for capability-safe effect tracking.
 
 ---
 
@@ -321,6 +336,10 @@ Mature verification languages anchoring the 2024-2026 "vericoding" wave (and ser
 - [AdalFlow](https://github.com/SylphAI-Inc/AdalFlow) - PyTorch-inspired `Component`/`Parameter` computation-graph model supporting textual auto-differentiation (`LLM-AutoDiff`) across multi-step agent pipelines.
 - [SymbolicAI](https://github.com/ExtensityAI/symbolicai) - Neuro-symbolic Python expression language overloading algebraic and logical operators over `Symbol` objects with `@contract` pre/post-condition verification.
 - [Flint](https://github.com/microsoft/flint-chart) `(2026)` - Microsoft declarative visualization language and MCP server enabling AI agents to author expressive, human-editable chart specifications.
+- [Marvin (Prefect)](https://github.com/PrefectHQ/marvin) `(2023)` - Prefect Python library turning typed function signatures and Pydantic models into LLM-backed AI functions and structured extractors. *(Distinct from the watchlist Marvin language, `Jamination/Marvin`.)*
+- [magentic](https://github.com/jackmpcollins/magentic) `(2023)` - Decorator-based Python programming model (`@prompt`, `@chatprompt`) turning typed function signatures into structured LLM calls and tool-using streams.
+- [TOON](https://github.com/toon-format/toon) `(2025)` - *Token-Oriented Object Notation*; compact indentation-and-tabular data format engineered to cut LLM prompt token usage versus JSON and widely benchmarked in token-efficiency studies.
+- [Scallop](https://github.com/scallop-lang/scallop) `(2023)` `[Research]` - PLDI 2023 neurosymbolic differentiable Datalog programming language combining discrete symbolic reasoning with neural/LLM perception pipelines.
 
 ---
 
@@ -335,6 +354,20 @@ Mature verification languages anchoring the 2024-2026 "vericoding" wave (and ser
 - [GOAL](https://www.goalapl.dev/) `(2000)` - Declarative rule-based cognitive agent language conditioning action-selection rules directly on beliefs and persistent achievement goals with explicit action pre/postconditions.
 - [JADE & Jadex](https://github.com/actoron/jadex) `(1998)` - Industrial FIPA-ACL multi-agent middleware ([JADE](https://gitlab.com/jade-project/jade)) and BDI Active Components runtime (Jadex / [Jadex V](https://github.com/actoron/jadex-v)) standardizing agent discovery and interaction protocols.
 - [SARL](https://github.com/sarl/sarl) `(2014)` - Statically typed JVM agent-oriented language cleanly separating abstract `capacity` interfaces, pluggable `skill` implementations, `event` buses, and holonic `space` contexts.
+
+---
+
+## Related Lists
+
+Curated external catalogs and topic-specific awesome lists that complement this repository (monitored via `data/discovery/related-lists.json` and `scripts/diff_lists.py`):
+
+- [aallan/agentlanguages](https://github.com/aallan/agentlanguages) ([agentlanguages.dev](https://agentlanguages.dev/)) - Community catalog of languages designed for AI agents.
+- [robertdevore/awesome-ai-programming-languages](https://github.com/robertdevore/awesome-ai-programming-languages) - Curated index of AI programming languages, DSLs, and adjacent programming models.
+- [Saibo-creator/Awesome-LLM-Constrained-Decoding](https://github.com/Saibo-creator/Awesome-LLM-Constrained-Decoding) - Papers and libraries on grammar-guided and constrained LLM decoding.
+- [JGalego/awesome-vericoding](https://github.com/JGalego/awesome-vericoding) - Formally verified code authored by humans and AI agents: provers, tools, and papers.
+- [dckc/awesome-ocap](https://github.com/dckc/awesome-ocap) - Canonical list of object-capability languages, runtimes, and capability security resources.
+- [imaurer/awesome-llm-json](https://github.com/imaurer/awesome-llm-json) - Reference index of structured JSON generation libraries and constrained models for LLMs.
+- [arjan/awesome-agent-sandboxes](https://github.com/arjan/awesome-agent-sandboxes) - Code-execution sandboxes, microVMs, and Wasm runtimes for AI agents.
 
 ---
 

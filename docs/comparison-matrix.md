@@ -2,7 +2,7 @@
 
 > **Companion docs:** [README](../README.md) | [Design Ideas](design-ideas.md) | [Watchlist](watchlist.md) | [arXiv Papers](arxiv.md) | [Annotated Papers & Essays](papers.md) | [Taxonomy & Disambiguation](taxonomy.md)
 
-Side-by-side comparison of the 123 core featured nascent programming languages, DSLs, sandboxed subsets, and constrained-decoding engines cataloged in `README.md`, grouped into five scannable clusters. An additional 274 emerging, dormant, and borderline projects are tracked in [docs/watchlist.md](watchlist.md). All facts, licenses, and maturity labels were verified from primary sources as of November 30, 2026.
+Side-by-side comparison of the 133 core featured nascent programming languages, DSLs, sandboxed subsets, and constrained-decoding engines cataloged in `README.md`, grouped into five scannable clusters. An additional 303 emerging, dormant, and borderline projects are tracked in [docs/watchlist.md](watchlist.md). All facts, licenses, and maturity labels were verified from primary sources as of November 30, 2026.
 
 ## Contents
 
@@ -68,6 +68,7 @@ Side-by-side comparison of the 123 core featured nascent programming languages, 
 | [Bend 2](https://github.com/bendlang/bend) | 2023 | Dependent type checker (`LAWS.bend`) | Compiler demands proofs of `LAWS.bend` invariants on every edit | Pure functional parallelism | HVM / CPU / GPU | Apache-2.0 | Active |
 | [Truss](https://github.com/finiteloop/truss) | 2026 | Compile-time proof-bundle verification | Packages declare behavioral contracts; providers ship `package.proof` | Explicit package effect contracts | Truss compiler | Apache-2.0 | Experimental |
 | [Fai](https://github.com/Krzysztof-Cieslak/fai) | 2026 | Static contract & strict ML/F# type checking | Explicit function contracts & pure core | Explicit algebraic/declared effects | Native compilation | MIT | Alpha |
+| [ProofOfThought](https://github.com/DebarghaG/proofofthought) | 2024 | Z3 SMT solver | LLM-synthesized JSON Z3 DSL verified before acceptance | Solver-checked symbolic reasoning | Python / Z3 | MIT | Research / Active |
 
 ---
 
@@ -99,6 +100,7 @@ Side-by-side comparison of the 123 core featured nascent programming languages, 
 | [Dogwood](https://github.com/dogwood-policy/dogwood) | 2026 | Cedar-compatible agent governance policy language | Temporal policy conditions (`since`, `formerly`, `once`) & aggregations | Deterministic pre-action policy evaluation | Policy runtime / SDK | Apache-2.0 | Active |
 | [Guardians](https://github.com/metareflection/guardians) | 2026 | Symbolic plan verification before execution | Static taint analysis & security-label IFC | Blocks tainted/unsafe plans prior to tool execution | Reference runtime | MIT | Research |
 | [Zapcode](https://github.com/TheUncharted/zapcode) | 2026 | ~2us cold-start Rust TypeScript sandbox interpreter | Zero ambient authority; host-exposed Code Mode tools | Isolated execution for LLM-generated TS scripts | Rust VM / TS subset | MIT | Active |
+| [Endo / SES (Hardened JavaScript)](https://github.com/endojs/endo) | 2019 | Hardened JS (SES) object-capability Compartments | Frozen primordials + explicit attenuated module endowments | Confinement of untrusted guest code | Node.js / Browser JS | Apache-2.0 | Production / Active |
 
 ---
 
@@ -129,6 +131,9 @@ Side-by-side comparison of the 123 core featured nascent programming languages, 
 | [Sema](https://github.com/sema-lisp/sema) | 2026 | LLM-Integrated PL | Rust Lisp dialect with native LLM primitives | Dynamic Lisp + structured LLM calls | Evaluator-integrated LLM execution | Rust Lisp VM | MIT | Active |
 | [Dana](https://github.com/aitomatic/dana) | 2025 | LLM-Integrated PL | Domain-Aware Neurosymbolic Agent language | Symbolic workflow + domain types | Hybrid symbolic & LLM reasoning runtime | Python / Dana runtime | Unspecified | Active |
 | [Convo-Lang](https://github.com/convo-lang/convo-lang) | 2024 | LLM-Integrated PL | Conversational multi-turn prompt language | Typed roles, tools & variables | Runtime execution with VS Code tooling | Node.js / TypeScript | GPL-3.0 | Active |
+| [SudoLang](https://github.com/paralleldrive/sudolang) | 2023 | LLM-Integrated PL | Natural-language pseudocode PL for LLMs | Declarative interfaces, constraints & state | Prompt-level constraint & state guidance | Any LLM | MIT | Active |
+| [LOTUS](https://github.com/lotus-data/lotus) | 2024 | LLM-Integrated PL | Declarative semantic operators over DataFrames | Typed `sem_filter`/`sem_join`/`sem_agg` ops | Accuracy-guaranteed proxy optimization (VLDB) | Python / Pandas | MIT | Active / Research |
+| [LLaMPPL](https://github.com/genlm/llamppl) | 2023 | LLM-Integrated PL | Embedded probabilistic PL for LLM steering | Token/predicate constraints & SMC particles | Sequential Monte Carlo posterior inference | Python (HF / vLLM) | Apache-2.0 | Research / Active |
 | [GitHub Agentic Workflows](https://github.com/github/gh-aw) | 2025 | Agent Workflow DSL | Markdown + YAML frontmatter for CI Continuous AI | Strict frontmatter schema (permissions, MCP, safe outputs) | Static compilation (`gh aw compile`), read-only defaults | GitHub Actions `.yml` | MIT | Production (GA Oct 2026) |
 | [Fabro](https://github.com/fabro-sh/fabro) | 2026 | Agent Workflow DSL | Graphviz DOT `digraph` + CSS model-routing sheets | Node-shape handler typing & edge conditions | Graph validation, sandboxed runs, full traces | Single Rust binary + React UI | MIT | Active |
 | [StrongDM Attractor](https://github.com/strongdm/attractor) | 2026 | Agent Workflow DSL | `NLSpec` specs-as-source + DOT pipeline DSL | Structured Markdown contracts & DOT schemas | Conformance-oriented spec validation | Implementation-agnostic specs | Apache-2.0 | Active Spec |
@@ -149,6 +154,8 @@ Side-by-side comparison of the 123 core featured nascent programming languages, 
 | [Skillscript](https://github.com/sshwarts/skillscript) | 2026 | Agent Workflow DSL | Declarative composable agent workflow language | Compiled workflow schemas | Compiler + sandboxed workflow execution | Sandboxed runtime | MIT | Active |
 | [Agen](https://github.com/BlinkDL/Agen) | 2026 | Agent Workflow DSL | Minimalist UTF-8 symbol rule language (BlinkDL) | Compact rule & state syntax | Lightweight agent loop / state-machine eval | Minimal runtime | Apache-2.0 | Experimental |
 | [Turn](https://github.com/ekizito96/Turn) | 2026 | Agent Workflow DSL | Compiled actor-based language (arXiv:2603.08755) | Static schema types, dynamic values | Sovereign runtime for secure distributed agents | Compiled Turn runtime | MIT | Research |
+| [NeMo Guardrails (Colang)](https://github.com/NVIDIA-NeMo/Guardrails) | 2023 | Agent Workflow DSL | Colang 1.0/2.0 event-driven dialog & rail DSL | Typed flows, events & action guards | Programmable guardrail enforcement at runtime | Python / NVIDIA NeMo | Apache-2.0 | Production / Active |
+| [GPTScript](https://github.com/gptscript-ai/gptscript) | 2024 | Agent Workflow DSL | Plain-English instructions + executable tool blocks | Tool parameter schemas & context scopes | CLI / tool-graph execution | Go binary / CLI | Apache-2.0 | Archived |
 
 ---
 
@@ -169,3 +176,6 @@ Side-by-side comparison of the 123 core featured nascent programming languages, 
 | [CRANE](https://github.com/uiuc-focal-lab/CRANE) | 2025 | Adaptive hybrid unconstrained + constrained decoding | Augmented CFGs with reasoning/output delimiters | Preserves constant-depth LLM CoT reasoning expressivity | Python research wrapper | MIT | Research |
 | [Microsoft AICI](https://github.com/microsoft/aici) | 2024 | Sandboxed Wasm controllers in token loop | Arbitrary programmable masks, regex, JSON, Yacc CFGs | `fork`, backtracking, dynamic prompt edits | Wasmtime in vLLM / rLLM / llama.cpp | MIT | Superseded (by LLGuidance) |
 | [Constrained Diffusion (ETH SRI)](https://github.com/eth-sri/constrained-diffusion) | 2025 | Grammar-constrained diffusion sampling | Context-free grammars (CFGs) | Enforces CFG validity during non-autoregressive diffusion decoding | Python research engine (ETH SRI) | MIT | Research |
+| [LM Format Enforcer](https://github.com/noamgat/lm-format-enforcer) | 2023 | Character-level parser + token prefix filter | JSON Schema, regex, character-level CFGs | Integrates with beam search & logit processors | vLLM, TGI, Transformers, llama.cpp | MIT | Active |
+| [transformers-CFG](https://github.com/epfl-dlab/transformers-CFG) | 2023 | Incremental Earley parser for EBNF CFGs | Context-free grammars (EBNF) | Logit processor masking invalid next tokens | Python / Hugging Face Transformers | MIT | Research / Active |
+| [GrammarLLM](https://github.com/misaelmongiovi/grammarllm) | 2025 | Grammar-constrained NL & structured decoding | Formal CFGs (ACL Findings 2025) | Constrained token masking for structured NL | Python / Transformers | MIT | Research / Active |

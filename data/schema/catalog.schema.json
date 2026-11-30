@@ -269,6 +269,87 @@
             "string",
             "null"
           ]
+        },
+        "hn": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/HNData"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "HNStory": {
+      "type": "object",
+      "required": [
+        "id",
+        "title",
+        "url",
+        "points",
+        "num_comments",
+        "created_at"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "title": {
+          "type": "string"
+        },
+        "url": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "points": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "num_comments": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "created_at": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "HNData": {
+      "type": "object",
+      "required": [
+        "story_count",
+        "max_points",
+        "total_comments",
+        "stories"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "story_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "max_points": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "total_comments": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "stories": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/HNStory"
+          }
         }
       }
     }

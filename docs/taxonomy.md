@@ -26,7 +26,7 @@ Rather than forcing every project into a single linear spectrum, this repository
 - **Runtime Policy & ECA Guardrails:** Declarative trigger-check-enforce rules, budgets, and human approval gates (**AgentSpec**, **Lugh**, **Progent**).
 
 ### Axis D: Historical Lineage
-- **Established Verification & PL Ancestors:** Pre-LLM languages serving as proof backends (**Lean 4**, **Verus**, **Dafny**, **F\***, **Quint**) or architectural blueprints (**Koka**, **Unison**, **Roc**, **Austral**, **Flix**, **Vale**, **Kadena Pact**).
+- **Established Verification & PL Ancestors:** Pre-LLM languages serving as proof backends (**Lean 4**, **Verus**, **Dafny**, **F\***, **Quint**, **Rocq**, **TLA+**, **Isabelle**) or architectural blueprints (**Koka**, **Effekt**, **Unison**, **Roc**, **Austral**, **Flix**, **Vale**, **Endo / SES**, **Kadena Pact**).
 - **Classical Agent-Oriented Programming (AOP, 1993-2010s):** Pre-LLM mentalistic, BDI, situation-calculus, and holonic agent languages (**AGENT-0**, **AgentSpeak(L)/Jason/JaCaMo**, **Golog**, **3APL/2APL**, **GOAL**, **JADE/Jadex**, **SARL**).
 
 ---
@@ -40,16 +40,16 @@ Rather than forcing every project into a single linear spectrum, this repository
 | **Adjacent Programming Models** | Yes (Section 10, labeled) | Host-language libraries (Python/TS) whose programming model acts as a distinct compiler, AST-closure, or signature-optimization paradigm | DSPy, Instructor, TypeChat, Ell, AdalFlow, SymbolicAI |
 | **Classical AOP Lineage** | Yes (Section 11, labeled) | Foundational 1993-2010s AOP languages establishing beliefs, commitments, capacities/skills, and plan-repair semantics | AGENT-0, Jason/JaCaMo, Golog, 2APL, GOAL, SARL |
 | **Generic Agent SDKs & Chat Frameworks** | **No** | Imperative host-language libraries wrapping LLM APIs, tool loops, or prompt strings without a distinct language, grammar, type system, or compiler paradigm | LangGraph, CrewAI, AutoGen, Agno, OpenAI Agents SDK |
-| **Watchlist (Emerging, Dormant & Borderline)** | Yes (`docs/watchlist.md`) | Verified public repos/artifacts meeting domain relevance but below the featured promotion bar (early-stage <15 stars without a peer-reviewed paper or major launch, dormant >12 months, or borderline DSL/protocol overlap) | Stigi, Sever, Memelang, 274 tracked entries |
+| **Watchlist (Emerging, Dormant & Borderline)** | Yes (`docs/watchlist.md`) | Verified public repos/artifacts meeting domain relevance but below the featured promotion bar (early-stage <15 stars without a peer-reviewed paper or major launch, dormant >12 months, or borderline DSL/protocol overlap) | Stigi, Sever, Memelang, 303 tracked entries |
 | **Unverified / Spec-Only Vaporware** | **No** | Landing pages or announcements without a verifiable public repository, working artifact, specification, or technical paper | *(Excluded)* |
 
 ### Two-Tier Model: `featured` vs. `watchlist`
 
 To balance broad ecosystem coverage with a clean, scannable `README.md`, every entry in `data/catalog.json` carries a `tier` field:
 
-- **`featured` (150 entries in `README.md`):** Projects with strong community traction, peer-reviewed academic backing, a canonical public specification/compiler, or distinct architectural significance (e.g., `Bend 2`, `Truss`, `ATC`, `Constrained Diffusion`, `KillSwitch`, `Flint`).
-- **`watchlist` (274 entries in `docs/watchlist.md`):** Verified public projects that are early-stage, lightly starred without a paper or notable community launch (e.g., `Stigi`), dormant for more than 12 months (e.g., `Sever`), or borderline against our language/framework boundary. Weekly GitHub polling (`scripts/poll_github.py`) tracks their activity so rising projects can be promoted cleanly to `featured`.
-- **`seen` (`data/discovery/seen.json`, 1,405 slugs):** Previously reviewed-and-excluded repositories and unreviewed long-tail discovery candidates recorded so `scripts/discover.py` does not repeatedly resurface noise while keeping review history auditable.
+- **`featured` (168 entries in `README.md`):** Projects with strong community traction, peer-reviewed academic backing, a canonical public specification/compiler, or distinct architectural significance (e.g., `Bend 2`, `Truss`, `ATC`, `ProofOfThought`, `Scallop`, `SudoLang`, `NeMo Guardrails (Colang)`, `Rocq`, `TLA+`).
+- **`watchlist` (303 entries in `docs/watchlist.md`):** Verified public projects that are early-stage, lightly starred without a paper or notable community launch (e.g., `Stigi`, `Ken`), dormant for more than 12 months (e.g., `Sever`, `jsonformer`), or borderline against our language/framework boundary. Weekly GitHub polling (`scripts/poll_github.py`) and Hacker News mining (`scripts/hn_mine.py`) track their activity so rising projects (such as `ProofOfThought` and `Scallop`) can be promoted cleanly to `featured`.
+- **`seen` (`data/discovery/seen.json`, 1,411 slugs):** Previously reviewed-and-excluded repositories (92) and unreviewed long-tail discovery candidates (1,319) recorded so `scripts/discover.py` and `scripts/diff_lists.py` do not repeatedly resurface noise while keeping review history auditable.
 
 ---
 
@@ -66,6 +66,7 @@ Several projects in the 2025-2026 wave share identical or near-identical names. 
 | **Agent Spec / AgentSpec** | **[Open Agent Specification (Agent Spec)](https://github.com/oracle/agent-spec)** (Oracle Labs, 2025) | **[AgentSpec](https://github.com/haoyuwang99/AgentSpec)** (Wang, Poskitt & Sun, ICSE 2026) | Oracle's Open Agent Spec is a portable JSON/YAML workflow/agent IR ("ONNX for agents"); ICSE 2026's AgentSpec is an ANTLR4 event-condition-action DSL for runtime safety enforcement. |
 | **Loom / Lom / Lumen** | **[Lom](https://github.com/lom-lang/lom)** (Aug 2026) | **[B-IR / TBIR / Loom](https://github.com/ImJasonH/ImJasonH/blob/main/articles/llm-programming-language.md)** (Jan 2026) & **[Lumen](https://github.com/alliecatowo/lumen)** (Feb 2026) | `Lom` is a repair-native Rust/Wasm language (`lom fix`); `Loom` is the 3rd iteration of Jason Hall's experimental series; `Lumen` is a Markdown-native `.lm.md` language with algebraic effects and `grants`. |
 | **Codex** | **[Cobblestone / Codex](https://github.com/damiant3/Cobblestone)** (`damiant3/Cobblestone`, Mar 2026) | OpenAI Codex (coding agent/model) | `Cobblestone / Codex` is a self-hosting literate bare-metal language with dependent/linear/effect types (canonical repo `damiant3/Cobblestone`; `damiant3/codex` is 404), unrelated to OpenAI's Codex coding agent. |
+| **Marvin** | **[Marvin (Prefect)](https://github.com/PrefectHQ/marvin)** (`PrefectHQ/marvin`, 2023, featured) | **[Marvin](https://github.com/Jamination/Marvin)** (`Jamination/Marvin`, watchlist) | Prefect's `Marvin (Prefect)` (`id: "prefect-marvin"`) is a Python library for typed AI functions and structured extraction in `adjacent-programming-model`; `Jamination/Marvin` (`id: "marvin"`) is an independent experimental language tracked on `docs/watchlist.md`. |
 
 ---
 
@@ -77,6 +78,8 @@ Fast churn is a defining feature of nascent 2024-2026 agentic languages. We trac
 - **[X07](https://github.com/x07lang/x07)** `[Archived]` - GitHub repository marked archived (last push July 2026), detected by live GitHub polling.
 - **[Pact (Kadena)](https://github.com/kadena-io/pact)** `[Archived]` - GitHub repository marked archived (last push October 2025), detected by live GitHub polling.
 - **[Aether (Google Cloud)](https://github.com/GoogleCloudPlatform/aether)** `[Archived]` - GitHub repository marked archived (last push May 2026), detected by live GitHub polling.
+- **[GPTScript](https://github.com/gptscript-ai/gptscript)** `[Archived]` - Acorn Labs natural-language scripting language; upstream repository is marked archived on GitHub (last push May 2026).
+- **[B-IR / TBIR / Loom](https://github.com/ImJasonH/ImJasonH/blob/main/articles/llm-programming-language.md)** `(Companion Repo Linked)` - Companion prototype repository [`imjasonh/loom`](https://github.com/imjasonh/loom) linked in `data/catalog.json`.
 - **[Microsoft AICI](https://github.com/microsoft/aici)** `[Superseded]` - Research prototype (last commit Jan 2025); its maintainers now point to **[LLGuidance](https://github.com/guidance-ai/llguidance)** as the actively maintained production engine.
 - **[Zerolang](https://github.com/vercel-labs/zerolang)** `(Architectural Shift)` - Evolved from text-first experiments to a graph-native semantic database (`zero.graph`) with bidirectional `.0` text projections.
 - **[Aver](https://github.com/jasisz/aver)** `(Backend Consolidation)` - Previously experimented with a Dafny proof backend, which was removed in favor of Lean 4 proof export bound to WASM-GC artifacts.

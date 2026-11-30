@@ -40,10 +40,47 @@ SKIP_README_SECTIONS = {
     "Core Research Papers (Highlights)",
     "arXiv Papers",
     "Influential Essays, Manifestos & Meta-Indexes",
+    "Related Lists",
     "Contributing",
     "License",
     "Machine-Readable Data & Automation",
 }
+
+
+def validate_hn(hn: Any, ctx: str, errors: List[str]) -> None:
+    if hn is None:
+        return
+    if not isinstance(hn, dict):
+        errors.append(f"{ctx}: hn must be an object")
+        return
+    req = {"story_count", "max_points", "total_comments", "stories"}
+    if set(hn.keys()) != req:
+        errors.append(f"{ctx}: hn keys mismatch {sorted(hn.keys())}")
+        return
+    for k in ("story_count", "max_points", "total_comments"):
+        v = hn[k]
+        if not isinstance(v, int) or isinstance(v, bool) or v < 0:
+            errors.append(f"{ctx}: hn.{k} must be a non-negative int")
+    stories = hn["stories"]
+    if not isinstance(stories, list):
+        errors.append(f"{ctx}: hn.stories must be a list")
+        return
+    req_s = {"id", "title", "url", "points", "num_comments", "created_at"}
+    for si, st in enumerate(stories):
+        if not isinstance(st, dict) or set(st.keys()) != req_s:
+            errors.append(f"{ctx}: hn.stories[{si}] keys mismatch")
+            continue
+        if not isinstance(st["id"], int) or isinstance(st["id"], bool) or st["id"] < 1:
+            errors.append(f"{ctx}: hn.stories[{si}].id must be positive int")
+        if not isinstance(st["title"], str) or not st["title"].strip():
+            errors.append(f"{ctx}: hn.stories[{si}].title must be non-empty string")
+        if st["url"] is not None and not isinstance(st["url"], str):
+            errors.append(f"{ctx}: hn.stories[{si}].url must be string or null")
+        for k in ("points", "num_comments"):
+            if not isinstance(st[k], int) or isinstance(st[k], bool) or st[k] < 0:
+                errors.append(f"{ctx}: hn.stories[{si}].{k} must be non-negative int")
+        if not isinstance(st["created_at"], str) or not st["created_at"]:
+            errors.append(f"{ctx}: hn.stories[{si}].created_at must be non-empty string")
 
 
 def norm_url(url: str) -> str:
@@ -231,6 +268,9 @@ def validate_catalog(
                     if not isinstance(metrics["fetched_at"], str) or not metrics["fetched_at"]:
                         errors.append(f"{ctx}: metrics.fetched_at must be non-empty string")
 
+        if "hn" in item:
+            validate_hn(item.get("hn"), ctx, errors)
+
     return ids, by_url
 
 
@@ -348,6 +388,9 @@ def validate_papers(
             if not isinstance(v, str) or not v.strip():
                 errors.append(f"{ctx}: field '{sfield}' must be non-empty string")
 
+        if "hn" in item:
+            validate_hn(item.get("hn"), ctx, errors)
+
     return ids, by_url
 
 
@@ -429,6 +472,36 @@ def main() -> int:
         seen_doc = load_json(seen_path)
         if not isinstance(seen_doc.get("excluded"), list) or not isinstance(seen_doc.get("longtail"), list):
             errors.append("data/discovery/seen.json: excluded and longtail must be lists")
+
+    # Check data/discovery/hn_overrides.json
+    hn_ov_path = root / "data" / "discovery" / "hn_overrides.json"
+    if not hn_ov_path.exists():
+        errors.append("data/discovery/hn_overrides.json: file is missing")
+    else:
+        hn_ov_doc = load_json(hn_ov_path)
+        if not isinstance(hn_ov_doc.get("reject"), dict) or not isinstance(hn_ov_doc.get("reject_all"), list):
+            errors.append("data/discovery/hn_overrides.json: reject must be object and reject_all must be list")
+
+    # Check data/discovery/related-lists.json
+    rel_lists_path = root / "data" / "discovery" / "related-lists.json"
+    if not rel_lists_path.exists():
+        errors.append("data/discovery/related-lists.json: file is missing")
+    else:
+        rl_doc = load_json(rel_lists_path)
+        rl_items = rl_doc.get("lists")
+        if not isinstance(rl_items, list) or not rl_items:
+            errors.append("data/discovery/related-lists.json: lists must be a non-empty list")
+        else:
+            seen_rl: Set[str] = set()
+            for rli, item in enumerate(rl_items):
+                if not isinstance(item, dict) or not REPO_RE.match(str(item.get("repo", ""))):
+                    errors.append(f"data/discovery/related-lists.json[{rli}]: invalid repo")
+                elif item["repo"].lower() in seen_rl:
+                    errors.append(f"data/discovery/related-lists.json[{rli}]: duplicate repo '{item['repo']}'")
+                else:
+                    seen_rl.add(item["repo"].lower())
+                if item.get("role") not in ("related", "discovery"):
+                    errors.append(f"data/discovery/related-lists.json[{rli}]: role must be 'related' or 'discovery'")
 
     # Check docs/papers.md <-> papers.json 1-to-1 parity
     papers_md_entries = extract_papers_md_entries(papers_md_path)

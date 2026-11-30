@@ -9,7 +9,7 @@
   </style>
   <rect class="bg" x="0" y="0" width="880" height="448" rx="8"/>
   <text class="title" x="24" y="32">Awesome Agentic Languages: Total GitHub Stars by Category</text>
-  <text class="sub" x="24" y="52">Live GitHub API star sums across 424 tracked catalog entries (as of 2026-11-30)</text>
+  <text class="sub" x="24" y="52">Live GitHub API star sums across 471 tracked catalog entries (as of 2026-11-30)</text>
   <line class="grid" x1="240.0" y1="66" x2="240.0" y2="416"/>
   <line class="grid" x1="376.0" y1="66" x2="376.0" y2="416"/>
   <line class="grid" x1="512.0" y1="66" x2="512.0" y2="416"/>
@@ -17,31 +17,31 @@
   <line class="grid" x1="784.0" y1="66" x2="784.0" y2="416"/>
   <text class="label" x="228" y="87" text-anchor="end">Constrained Decoding</text>
   <rect x="240" y="72" width="544.0" height="22" rx="4" fill="#2563eb"/>
-  <text class="val" x="792.0" y="87">181.1k</text>
+  <text class="val" x="792.0" y="87">188.7k</text>
   <text class="label" x="228" y="121" text-anchor="end">Adjacent Models</text>
-  <rect x="240" y="106" width="261.1" height="22" rx="4" fill="#0d9488"/>
-  <text class="val" x="509.1" y="121">86.9k</text>
+  <rect x="240" y="106" width="369.1" height="22" rx="4" fill="#0d9488"/>
+  <text class="val" x="617.1" y="121">128.0k</text>
   <text class="label" x="228" y="155" text-anchor="end">LLM-Integrated PLs</text>
-  <rect x="240" y="140" width="218.1" height="22" rx="4" fill="#7c3aed"/>
-  <text class="val" x="466.1" y="155">72.6k</text>
-  <text class="label" x="228" y="189" text-anchor="end">Formally Verifiable</text>
-  <rect x="240" y="174" width="85.6" height="22" rx="4" fill="#db2777"/>
-  <text class="val" x="333.6" y="189">28.5k</text>
-  <text class="label" x="228" y="223" text-anchor="end">PL Design Inspirations</text>
-  <rect x="240" y="208" width="73.4" height="22" rx="4" fill="#ea580c"/>
-  <text class="val" x="321.4" y="223">24.4k</text>
-  <text class="label" x="228" y="257" text-anchor="end">Verification Ecosystems</text>
-  <rect x="240" y="242" width="71.0" height="22" rx="4" fill="#ca8a04"/>
-  <text class="val" x="319.0" y="257">23.6k</text>
-  <text class="label" x="228" y="291" text-anchor="end">Capability / Effect / Sandbox</text>
-  <rect x="240" y="276" width="61.7" height="22" rx="4" fill="#16a34a"/>
-  <text class="val" x="309.7" y="291">20.5k</text>
-  <text class="label" x="228" y="325" text-anchor="end">Agentic Workflow DSLs</text>
-  <rect x="240" y="310" width="53.1" height="22" rx="4" fill="#4f46e5"/>
-  <text class="val" x="301.1" y="325">17.7k</text>
+  <rect x="240" y="140" width="221.4" height="22" rx="4" fill="#7c3aed"/>
+  <text class="val" x="469.4" y="155">76.8k</text>
+  <text class="label" x="228" y="189" text-anchor="end">Verification Ecosystems</text>
+  <rect x="240" y="174" width="135.9" height="22" rx="4" fill="#db2777"/>
+  <text class="val" x="383.9" y="189">47.1k</text>
+  <text class="label" x="228" y="223" text-anchor="end">Agentic Workflow DSLs</text>
+  <rect x="240" y="208" width="82.4" height="22" rx="4" fill="#ea580c"/>
+  <text class="val" x="330.4" y="223">28.6k</text>
+  <text class="label" x="228" y="257" text-anchor="end">Formally Verifiable</text>
+  <rect x="240" y="242" width="82.3" height="22" rx="4" fill="#ca8a04"/>
+  <text class="val" x="330.3" y="257">28.5k</text>
+  <text class="label" x="228" y="291" text-anchor="end">PL Design Inspirations</text>
+  <rect x="240" y="276" width="72.2" height="22" rx="4" fill="#16a34a"/>
+  <text class="val" x="320.2" y="291">25.0k</text>
+  <text class="label" x="228" y="325" text-anchor="end">Capability / Effect / Sandbox</text>
+  <rect x="240" y="310" width="65.5" height="22" rx="4" fill="#4f46e5"/>
+  <text class="val" x="313.5" y="325">22.7k</text>
   <text class="label" x="228" y="359" text-anchor="end">Token-Efficient / AST-First</text>
-  <rect x="240" y="344" width="30.7" height="22" rx="4" fill="#0284c7"/>
-  <text class="val" x="278.7" y="359">10.2k</text>
+  <rect x="240" y="344" width="29.5" height="22" rx="4" fill="#0284c7"/>
+  <text class="val" x="277.5" y="359">10.2k</text>
   <text class="label" x="228" y="393" text-anchor="end">Classical AOP Lineage</text>
   <rect x="240" y="378" width="2.0" height="22" rx="4" fill="#64748b"/>
   <text class="val" x="250.0" y="393">594</text>

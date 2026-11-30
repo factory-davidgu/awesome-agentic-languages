@@ -1,0 +1,341 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-11-30",
+  "note": "37 curated external awesome lists and catalogs surveyed in research/related-lists.md: 7 linked in README.md ('related') and 30 tracked as periodic discovery feeds ('discovery'). Used by scripts/diff_lists.py (report-only).",
+  "lists": [
+    {
+      "repo": "aallan/agentlanguages",
+      "url": "https://github.com/aallan/agentlanguages",
+      "homepage": "https://agentlanguages.dev/",
+      "role": "related",
+      "scope": "Languages designed for AI agents (powers agentlanguages.dev; YAML frontmatter under src/content/languages)",
+      "stars_at_survey": 29,
+      "last_push_at_survey": "2026-11-30",
+      "extra_paths": ["src/content/languages"]
+    },
+    {
+      "repo": "robertdevore/awesome-ai-programming-languages",
+      "url": "https://github.com/robertdevore/awesome-ai-programming-languages",
+      "homepage": null,
+      "role": "related",
+      "scope": "AI programming languages, DSLs, and adjacent programming models",
+      "stars_at_survey": 1,
+      "last_push_at_survey": "2026-11-19"
+    },
+    {
+      "repo": "Saibo-creator/Awesome-LLM-Constrained-Decoding",
+      "url": "https://github.com/Saibo-creator/Awesome-LLM-Constrained-Decoding",
+      "homepage": null,
+      "role": "related",
+      "scope": "Constrained decoding papers and grammar-guided generation libraries",
+      "stars_at_survey": 378,
+      "last_push_at_survey": "2026-07-27"
+    },
+    {
+      "repo": "JGalego/awesome-vericoding",
+      "url": "https://github.com/JGalego/awesome-vericoding",
+      "homepage": "https://jgalego.github.io/awesome-vericoding",
+      "role": "related",
+      "scope": "Formally verified code authored by humans and AI agents: provers, tools, and papers",
+      "stars_at_survey": 11,
+      "last_push_at_survey": "2026-11-17"
+    },
+    {
+      "repo": "dckc/awesome-ocap",
+      "url": "https://github.com/dckc/awesome-ocap",
+      "homepage": null,
+      "role": "related",
+      "scope": "Object-capability languages, runtimes, and capability security resources",
+      "stars_at_survey": 417,
+      "last_push_at_survey": "2026-11-29"
+    },
+    {
+      "repo": "imaurer/awesome-llm-json",
+      "url": "https://github.com/imaurer/awesome-llm-json",
+      "homepage": null,
+      "role": "related",
+      "scope": "Structured JSON generation with LLMs: libraries, schemas, and constrained models",
+      "stars_at_survey": 2169,
+      "last_push_at_survey": "2025-02-18"
+    },
+    {
+      "repo": "arjan/awesome-agent-sandboxes",
+      "url": "https://github.com/arjan/awesome-agent-sandboxes",
+      "homepage": null,
+      "role": "related",
+      "scope": "Code-execution sandboxes, microVMs, and Wasm runtimes for AI agents",
+      "stars_at_survey": 59,
+      "last_push_at_survey": "2026-11-17"
+    },
+    {
+      "repo": "ai-boost/awesome-harness-engineering",
+      "url": "https://github.com/ai-boost/awesome-harness-engineering",
+      "homepage": null,
+      "role": "discovery",
+      "scope": "Agent harness engineering: tools, patterns, evals, and MCP",
+      "stars_at_survey": 5272,
+      "last_push_at_survey": "2026-11-30"
+    },
+    {
+      "repo": "appcypher/awesome-wasm-langs",
+      "url": "https://github.com/appcypher/awesome-wasm-langs",
+      "homepage": null,
+      "role": "discovery",
+      "scope": "Programming languages compiling to WebAssembly",
+      "stars_at_survey": 4456,
+      "last_push_at_survey": "2026-05-22"
+    },
+    {
+      "repo": "codefuse-ai/Awesome-Code-LLM",
+      "url": "https://github.com/codefuse-ai/Awesome-Code-LLM",
+      "homepage": null,
+      "role": "discovery",
+      "scope": "Code LLM research (TMLR survey bibliography)",
+      "stars_at_survey": 3455,
+      "last_push_at_survey": "2026-05-20"
+    },
+    {
+      "repo": "ChessMax/awesome-programming-languages",
+      "url": "https://github.com/ChessMax/awesome-programming-languages",
+      "homepage": null,
+      "role": "discovery",
+      "scope": "General list of notable programming languages",
+      "stars_at_survey": 848,
+      "last_push_at_survey": "2026-11-09"
+    },
+    {
+      "repo": "Puliczek/awesome-mcp-security",
+      "url": "https://github.com/Puliczek/awesome-mcp-security",
+      "homepage": null,
+      "role": "discovery",
+      "scope": "MCP security tools and papers",
+      "stars_at_survey": 751,
+      "last_push_at_survey": "2026-11-30"
+    },
+    {
+      "repo": "tldrsec/prompt-injection-defenses",
+      "url": "https://github.com/tldrsec/prompt-injection-defenses",
+      "homepage": null,
+      "role": "discovery",
+      "scope": "Practical and research prompt-injection defenses",
+      "stars_at_survey": 742,
+      "last_push_at_survey": "2025-02-22"
+    },
+    {
+      "repo": "restyler/awesome-sandbox",
+      "url": "https://github.com/restyler/awesome-sandbox",
+      "homepage": null,
+      "role": "discovery",
+      "scope": "Code sandboxing infrastructure for AI",
+      "stars_at_survey": 620,
+      "last_push_at_survey": "2026-11-27"
+    },
+    {
+      "repo": "Gloriaameng/Awesome-Agent-Harness",
+      "url": "https://github.com/Gloriaameng/Awesome-Agent-Harness",
+      "homepage": null,
+      "role": "discovery",
+      "scope": "Agent harness survey references",
+      "stars_at_survey": 458,
+      "last_push_at_survey": "2026-11-20"
+    },
+    {
+      "repo": "newca12/awesome-rust-formalized-reasoning",
+      "url": "https://github.com/newca12/awesome-rust-formalized-reasoning",
+      "homepage": null,
+      "role": "discovery",
+      "scope": "Rust tools and libraries for automated and formal reasoning",
+      "stars_at_survey": 404,
+      "last_push_at_survey": "2026-11-21"
+    },
+    {
+      "repo": "rocq-community/awesome-coq",
+      "url": "https://github.com/rocq-community/awesome-coq",
+      "homepage": null,
+      "role": "discovery",
+      "scope": "Rocq/Coq libraries, plugins, and tooling",
+      "stars_at_survey": 396,
+      "last_push_at_survey": "2026-06-05"
+    },
+    {
+      "repo": "LAMDA-NeSy/Awesome-LLM-Reasoning-with-NeSy",
+      "url": "https://github.com/LAMDA-NeSy/Awesome-LLM-Reasoning-with-NeSy",
+      "homepage": null,
+      "role": "discovery",
+      "scope": "Neuro-symbolic reasoning with LLMs",
+      "stars_at_survey": 335,
+      "last_push_at_survey": "2025-06-19"
+    },
+    {
+      "repo": "gendotnew/programming-languages",
+      "url": "https://github.com/gendotnew/programming-languages",
+      "homepage": null,
+      "role": "discovery",
+      "scope": "General programming languages list",
+      "stars_at_survey": 335,
+      "last_push_at_survey": "2024-07-09"
+    },
+    {
+      "repo": "LLMSecurity/awesome-agent-skills-security",
+      "url": "https://github.com/LLMSecurity/awesome-agent-skills-security",
+      "homepage": null,
+      "role": "discovery",
+      "scope": "Agent skills security attacks, defenses, and papers",
+      "stars_at_survey": 299,
+      "last_push_at_survey": "2026-11-23"
+    },
+    {
+      "repo": "robertmuth/awesome-low-level-programming-languages",
+      "url": "https://github.com/robertmuth/awesome-low-level-programming-languages",
+      "homepage": null,
+      "role": "discovery",
+      "scope": "Low-level systems programming languages",
+      "stars_at_survey": 289,
+      "last_push_at_survey": "2026-10-17"
+    },
+    {
+      "repo": "zhaoyu-li/DL4TP",
+      "url": "https://github.com/zhaoyu-li/DL4TP",
+      "homepage": null,
+      "role": "discovery",
+      "scope": "Deep learning for theorem proving (COLM 2024 survey)",
+      "stars_at_survey": 231,
+      "last_push_at_survey": "2025-05-28"
+    },
+    {
+      "repo": "ElNiak/awesome-formal-verification",
+      "url": "https://github.com/ElNiak/awesome-formal-verification",
+      "homepage": null,
+      "role": "discovery",
+      "scope": "Formal verification techniques and tools",
+      "stars_at_survey": 215,
+      "last_push_at_survey": "2026-11-11"
+    },
+    {
+      "repo": "tlaplus/awesome-tlaplus",
+      "url": "https://github.com/tlaplus/awesome-tlaplus",
+      "homepage": null,
+      "role": "discovery",
+      "scope": "Canonical TLA+ community resource list",
+      "stars_at_survey": 204,
+      "last_push_at_survey": "2026-03-10"
+    },
+    {
+      "repo": "34j/best-of-lean4",
+      "url": "https://github.com/34j/best-of-lean4",
+      "homepage": null,
+      "role": "discovery",
+      "scope": "Lean 4 ecosystem projects",
+      "stars_at_survey": 155,
+      "last_push_at_survey": "2026-11-27"
+    },
+    {
+      "repo": "wang2226/Awesome-LLM-Decoding",
+      "url": "https://github.com/wang2226/Awesome-LLM-Decoding",
+      "homepage": null,
+      "role": "discovery",
+      "scope": "Decoding methods for LLMs and LVLMs",
+      "stars_at_survey": 77,
+      "last_push_at_survey": "2026-11-24"
+    },
+    {
+      "repo": "ucsb-mlsec/Awesome-Agent-Security",
+      "url": "https://github.com/ucsb-mlsec/Awesome-Agent-Security",
+      "homepage": null,
+      "role": "discovery",
+      "scope": "AI agent security papers",
+      "stars_at_survey": 74,
+      "last_push_at_survey": "2026-06-24"
+    },
+    {
+      "repo": "kagnlp/Awesome-Agentic-Security",
+      "url": "https://github.com/kagnlp/Awesome-Agentic-Security",
+      "homepage": null,
+      "role": "discovery",
+      "scope": "Agentic security papers (TMLR 2026 survey)",
+      "stars_at_survey": 73,
+      "last_push_at_survey": "2026-11-11"
+    },
+    {
+      "repo": "jxzhangjhu/awesome-LLM-controlled-decoding-generation",
+      "url": "https://github.com/jxzhangjhu/awesome-LLM-controlled-decoding-generation",
+      "homepage": null,
+      "role": "discovery",
+      "scope": "Controlled and constrained text generation papers",
+      "stars_at_survey": 59,
+      "last_push_at_survey": "2026-10-24"
+    },
+    {
+      "repo": "webcoyote/awesome-AI-sandbox",
+      "url": "https://github.com/webcoyote/awesome-AI-sandbox",
+      "homepage": null,
+      "role": "discovery",
+      "scope": "Safer execution environments for AI agents",
+      "stars_at_survey": 47,
+      "last_push_at_survey": "2026-11-05"
+    },
+    {
+      "repo": "fhiltscher/awesome-ai-coding-sandboxes",
+      "url": "https://github.com/fhiltscher/awesome-ai-coding-sandboxes",
+      "homepage": null,
+      "role": "discovery",
+      "scope": "Coding-agent sandboxes ranked by isolation",
+      "stars_at_survey": 33,
+      "last_push_at_survey": "2026-11-23"
+    },
+    {
+      "repo": "hohieuai/awesome-formal-verification",
+      "url": "https://github.com/hohieuai/awesome-formal-verification",
+      "homepage": null,
+      "role": "discovery",
+      "scope": "Formal verification tools, verified systems, and papers",
+      "stars_at_survey": 28,
+      "last_push_at_survey": "2026-11-20"
+    },
+    {
+      "repo": "AI4Maths/awesome-interactive-theorem-assistants",
+      "url": "https://github.com/AI4Maths/awesome-interactive-theorem-assistants",
+      "homepage": null,
+      "role": "discovery",
+      "scope": "Interactive theorem provers",
+      "stars_at_survey": 25,
+      "last_push_at_survey": "2026-10-22"
+    },
+    {
+      "repo": "dloss/awesome-agent-sandboxes",
+      "url": "https://github.com/dloss/awesome-agent-sandboxes",
+      "homepage": null,
+      "role": "discovery",
+      "scope": "Sandboxing solutions for AI agents",
+      "stars_at_survey": 19,
+      "last_push_at_survey": "2026-08-19"
+    },
+    {
+      "repo": "alleyxd/awesome-llm-extraction",
+      "url": "https://github.com/alleyxd/awesome-llm-extraction",
+      "homepage": null,
+      "role": "discovery",
+      "scope": "Document-to-structured-data tools including constrained decoding",
+      "stars_at_survey": 2,
+      "last_push_at_survey": "2026-11-29"
+    },
+    {
+      "repo": "gautierdag/awesome-constrained-decoding",
+      "url": "https://github.com/gautierdag/awesome-constrained-decoding",
+      "homepage": null,
+      "role": "discovery",
+      "scope": "Open-source constrained decoding projects",
+      "stars_at_survey": 1,
+      "last_push_at_survey": "2024-03-28"
+    },
+    {
+      "repo": "Smfakhoury/awesome-llm-specifications",
+      "url": "https://github.com/Smfakhoury/awesome-llm-specifications",
+      "homepage": null,
+      "role": "discovery",
+      "scope": "LLM-based formal specification inference and generation papers, benchmarks, and tools",
+      "stars_at_survey": 0,
+      "last_push_at_survey": "2026-10-15"
+    }
+  ]
+}

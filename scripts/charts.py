@@ -302,7 +302,26 @@ def main() -> int:
         encoding="utf-8",
     )
 
-    print(f"Rendered 3 SVG charts in {out_dir.relative_to(root)}/.")
+    hn_entries = [
+        (e["name"], int((e.get("hn") or {}).get("max_points") or 0), int((e.get("hn") or {}).get("story_count") or 0))
+        for e in entries
+        if isinstance(e.get("hn"), dict) and int((e.get("hn") or {}).get("max_points") or 0) > 0
+    ]
+    hn_entries.sort(key=lambda x: (-x[1], -x[2], x[0]))
+    hn_top = hn_entries[:20]
+    hn_rows = [(name, pts) for name, pts, _ in hn_top]
+    hn_matched = sum(1 for e in entries if isinstance(e.get("hn"), dict) and (e.get("hn") or {}).get("story_count", 0) > 0)
+    (out_dir / "hn-top-discussed.svg").write_text(
+        render_horizontal_bar_svg(
+            "Awesome Agentic Languages: Top 20 Projects by Hacker News Peak Points",
+            f"{hn_matched}/{len(entries)} catalog entries have HN stories (showing peak story points as of {gen_date})",
+            hn_rows,
+            value_formatter=lambda v: f"{v} pts",
+        ),
+        encoding="utf-8",
+    )
+
+    print(f"Rendered 4 SVG charts in {out_dir.relative_to(root)}/.")
     return 0
 
 

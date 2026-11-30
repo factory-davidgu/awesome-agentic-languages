@@ -48,6 +48,31 @@ jobs:
             echo '```'
           } | tee -a "$GITHUB_STEP_SUMMARY"
 
+      - name: Poll Hacker News discussions (report-only)
+        continue-on-error: true
+        run: |
+          SINCE_DATE=$(date -u -d '30 days ago' +%Y-%m-%d)
+          {
+            echo "## Weekly Hacker News Candidate Report (Review Required)"
+            echo ""
+            echo '```text'
+            python3 scripts/hn_mine.py . --since "$SINCE_DATE" --topic-pages 1 --max-topic-threads 25 --skip-papers --workers 6 --delay 0.08 --report-summary --limit 15
+            echo '```'
+          } | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Diff related awesome lists (report-only)
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          {
+            echo "## Weekly Related Awesome Lists Diff (Review Required)"
+            echo ""
+            echo '```text'
+            python3 scripts/diff_lists.py --role related --limit 20
+            echo '```'
+          } | tee -a "$GITHUB_STEP_SUMMARY"
+
       - name: Commit updated metrics and snapshots
         run: |
           if [ -n "$(git status --porcelain data/ docs/charts/)" ]; then
