@@ -25,6 +25,7 @@ Repository guide for AI coding agents working in `awesome-agentic-languages`.
 - `data/catalog.csv` and `data/papers.csv` <- `python3 scripts/export.py`
 - `docs/charts/*.svg` <- `python3 scripts/charts.py`
 - `site/data/explorer.json` <- `python3 scripts/build_site.py`
+- Deterministic project ordering in `README.md`, `docs/watchlist.md`, and `docs/comparison-matrix.md` <- `python3 scripts/sort_markdown.py` (activity bands: `<=30d`, `<=90d`, `<=1y`, non-GitHub `no-repo`, `stale`, `archived`/`superseded`, then stars descending; Classical AOP stays chronological).
 
 ## Documentation Boundary Rule
 
@@ -49,12 +50,14 @@ Repository guide for AI coding agents working in `awesome-agentic-languages`.
 ## Exact Commands
 
 ```bash
-# Refresh derived artifacts (offline, deterministic)
+# Refresh derived artifacts and deterministic listing order (offline)
+python3 scripts/sort_markdown.py
 python3 scripts/build_site.py
 python3 scripts/export.py
 python3 scripts/charts.py
 
-# Validate data integrity, site logic, and links
+# Validate data integrity, sort order, site logic, and links
+python3 scripts/sort_markdown.py --check
 python3 scripts/validate_data.py
 python3 scripts/verify_links.py --offline
 python3 scripts/verify_links.py              # Full live HTTP check

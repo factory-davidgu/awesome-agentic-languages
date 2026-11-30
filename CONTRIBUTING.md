@@ -76,13 +76,26 @@ python3 scripts/poll_arxiv.py                # Poll arXiv API (43 queries) for u
 python3 scripts/export.py                    # Regenerate data/catalog.csv and data/papers.csv
 python3 scripts/charts.py                    # Regenerate SVG summary charts under docs/charts/
 python3 scripts/build_site.py                # Regenerate site/data/explorer.json for the GitHub Pages explorer
+python3 scripts/sort_markdown.py             # Re-sort README.md, docs/watchlist.md, and docs/comparison-matrix.md by activity band then stars (pass --check to verify)
 ```
+
+## Listing Sort Order
+
+All project sections in `README.md`, `docs/watchlist.md`, and `docs/comparison-matrix.md` (except Classical AOP Lineage, which stays chronological by founding year) are sorted deterministically by `scripts/sort_markdown.py` using the same activity bands as the Interactive Explorer:
+
+1. Active within 30 days (`active-30d`): GitHub stars descending, last push descending, name A-Z
+2. Active within 31-90 days (`active-90d`): GitHub stars descending, last push descending, name A-Z
+3. Active within 91-365 days (`active-1y`): GitHub stars descending, last push descending, name A-Z
+4. Non-GitHub active/research entries (`no-repo`): year descending, peak HN points descending, name A-Z
+5. Stale (>365 days since last push): GitHub stars descending, last push descending, name A-Z
+6. Archived or superseded: GitHub stars descending, name A-Z
 
 ## Verification Before Opening a Pull Request
 
 Run from the repository root:
 
 ```bash
+python3 scripts/sort_markdown.py --check
 python3 scripts/build_site.py
 python3 scripts/export.py
 python3 scripts/charts.py
